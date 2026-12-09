@@ -1,7 +1,7 @@
 [
     {
         "Item": "",
-        "LocationName": "Seeking Nep Bull",
+        "LocationName": "[Rank D] Seeking Nep Bull",
         "Region": [
             "Quest"
         ],
@@ -16,7 +16,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Idling My Start",
+        "LocationName": "[Rank D] Idling My Start",
         "Region": [
             "Quest"
         ],
@@ -31,7 +31,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Training Regimen",
+        "LocationName": "[Rank D]Training Regimen",
         "Region": [
             "Quest"
         ],
@@ -46,7 +46,7 @@
     },
     {
         "Item": "",
-        "LocationName": "I'll Never Stop!",
+        "LocationName": "[Rank D] I'll Never Stop!",
         "Region": [
             "Quest"
         ],
@@ -61,7 +61,7 @@
     },
     {
         "Item": "",
-        "LocationName": "[Hunt] Super Strategy - Spa Lord",
+        "LocationName": "[Rank E] [Hunt] Super Strategy - Spa Lord",
         "Region": [
             "Quest"
         ],
@@ -76,7 +76,7 @@
     },
     {
         "Item": "",
-        "LocationName": "For Her Sake",
+        "LocationName": "[Rank E] For Her Sake",
         "Region": [
             "Quest"
         ],
@@ -91,7 +91,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Emergency Hunting Request",
+        "LocationName": "[Rank E] Emergency Hunting Request",
         "Region": [
             "Quest"
         ],
@@ -106,7 +106,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Request From Histy",
+        "LocationName": "[Rank E] Request From Histy",
         "Region": [
             "Quest"
         ],
@@ -121,7 +121,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Protect Neptune",
+        "LocationName": "[Rank E] Protect Neptune",
         "Region": [
             "Quest"
         ],
@@ -136,7 +136,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Avenge My Cousin!",
+        "LocationName": "[Rank C] Avenge My Cousin!",
         "Region": [
             "Quest"
         ],
@@ -151,7 +151,7 @@
     },
     {
         "Item": "",
-        "LocationName": "For Me, Please?",
+        "LocationName": "[Rank S] For Me, Please?",
         "Region": [
             "Quest"
         ],
@@ -166,7 +166,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Blub, Bub",
+        "LocationName": "[Rank A] Blub, Bub",
         "Region": [
             "Quest"
         ],
@@ -181,7 +181,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Schoolgirl Battlers",
+        "LocationName": "[Rank A] Schoolgirl Battlers",
         "Region": [
             "Quest"
         ],
@@ -196,7 +196,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Jutsu Tools",
+        "LocationName": "[Rank B] Jutsu Tools",
         "Region": [
             "Quest"
         ],
@@ -691,7 +691,7 @@
     },
     {
         "Item": "",
-        "LocationName": "God Eaters",
+        "LocationName": "[Rank C] God Eaters",
         "Region": [
             "Quest"
         ],
@@ -721,7 +721,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Slay the Dragon",
+        "LocationName": "[Rank C] Slay the Dragon",
         "Region": [
             "Quest"
         ],
@@ -736,7 +736,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Fiery Mane",
+        "LocationName": "[Rank C] Fiery Mane",
         "Region": [
             "Quest"
         ],
@@ -751,7 +751,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Seeking Big Business",
+        "LocationName": "[Rank C] Seeking Big Business",
         "Region": [
             "Quest"
         ],
@@ -766,7 +766,7 @@
     },
     {
         "Item": "",
-        "LocationName": "A New Challenger!",
+        "LocationName": "[Rank A] A New Challenger!",
         "Region": [
             "Quest"
         ],
@@ -976,7 +976,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Anti-Social Roar",
+        "LocationName": "[Rank C] Anti-Social Roar",
         "Region": [
             "Quest"
         ],
@@ -991,7 +991,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Ruler of Dreams",
+        "LocationName": "[Rank C] Ruler of Dreams",
         "Region": [
             "Quest"
         ],
@@ -1201,7 +1201,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Urgent Quest",
+        "LocationName": "[Rank C] Urgent Quest",
         "Region": [
             "Quest"
         ],
@@ -1216,7 +1216,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Performance Test!",
+        "LocationName": "[Rank S] Performance Test!",
         "Region": [
             "Quest"
         ],
@@ -1276,7 +1276,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Steeeeee-rike!",
+        "LocationName": "[Rank S] Steeeeee-rike!",
         "Region": [
             "Quest"
         ],
@@ -1471,7 +1471,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Tale of the Magic Wolf",
+        "LocationName": "[Rank C] Tale of the Magic Wolf",
         "Region": [
             "Quest"
         ],
@@ -1501,7 +1501,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Removal of Contact Restrictions",
+        "LocationName": "[Rank C] Removal of Contact Restrictions",
         "Region": [
             "Quest"
         ],
