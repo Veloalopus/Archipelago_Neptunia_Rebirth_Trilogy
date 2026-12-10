@@ -1,0 +1,441 @@
+[
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 1 in Powerlevel Island ItemID:732",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HANDSOME_MAN",
+        "LocationName": "Farm Gatherspot 1 in Powerlevel Island ItemID:4163",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 2 in Powerlevel Island ItemID:723",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BONE_FRAGMENT",
+        "LocationName": "Farm Gatherspot 2 in Powerlevel Island ItemID:935",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FANTASY",
+        "LocationName": "Farm Gatherspot 2 in Powerlevel Island ItemID:4198",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 3 in Powerlevel Island ItemID:702",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WOLF_FUR",
+        "LocationName": "Farm Gatherspot 3 in Powerlevel Island ItemID:941",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPORTS",
+        "LocationName": "Farm Gatherspot 3 in Powerlevel Island ItemID:4116",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 4 in Powerlevel Island ItemID:702",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLOODY_BOOMERANG",
+        "LocationName": "Farm Gatherspot 4 in Powerlevel Island ItemID:958",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VOICE_ACTOR",
+        "LocationName": "Farm Gatherspot 4 in Powerlevel Island ItemID:4162",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 5 in Powerlevel Island ItemID:732",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WICKED_HEART",
+        "LocationName": "Farm Gatherspot 5 in Powerlevel Island ItemID:938",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MIDDLE_SCHOOL",
+        "LocationName": "Farm Gatherspot 5 in Powerlevel Island ItemID:4234",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BONE_FRAGMENT",
+        "LocationName": "[Change Items] Farm Gather 1 in Powerlevel Island ItemID:935",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HANDSOME_MAN",
+        "LocationName": "[Change Items] Farm Gather 1 in Powerlevel Island ItemID:4163",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "[Change Items] Farm Gather 2 in Powerlevel Island ItemID:723",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FANTASY",
+        "LocationName": "[Change Items] Farm Gather 2 in Powerlevel Island ItemID:4198",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WOLF_FUR",
+        "LocationName": "[Change Items] Farm Gather 3 in Powerlevel Island ItemID:941",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPORTS",
+        "LocationName": "[Change Items] Farm Gather 3 in Powerlevel Island ItemID:4116",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "[Change Items] Farm Gather 4 in Powerlevel Island ItemID:702",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VOICE_ACTOR",
+        "LocationName": "[Change Items] Farm Gather 4 in Powerlevel Island ItemID:4162",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "[Change Items] Farm Gather 5 in Powerlevel Island ItemID:732",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MIDDLE_SCHOOL",
+        "LocationName": "[Change Items] Farm Gather 5 in Powerlevel Island ItemID:4234",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RUMBLE",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Powerlevel Island ItemID:4225",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LIMITED_EDITION",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Powerlevel Island ItemID:4230",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Powerlevel Island ItemID:732",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PUZZLE_LOGIC",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Powerlevel Island ItemID:4129",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEA_BEAD",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Powerlevel Island ItemID:733",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LAN_PARTY",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Powerlevel Island ItemID:4152",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TIAMAT_HORN",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Powerlevel Island ItemID:734",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FAMOUS_CREATOR",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in Powerlevel Island ItemID:4251",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEA_BEAD",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in Powerlevel Island ItemID:733",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 30 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

@@ -1,0 +1,191 @@
+[
+    {
+        "Item": "FARM_MAONI_BASE",
+        "LocationName": "Farm Gatherspot 1 in Graveyard Depths ItemID:730",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_CONCRETE",
+        "LocationName": "Farm Gatherspot 1 in Graveyard Depths ItemID:725",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LIGHT_GUN",
+        "LocationName": "Farm Gatherspot 1 in Graveyard Depths ItemID:4114",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LING_BASE",
+        "LocationName": "Farm Gatherspot 2 in Graveyard Depths ItemID:731",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_CONCRETE",
+        "LocationName": "Farm Gatherspot 2 in Graveyard Depths ItemID:725",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OLDER_MAN",
+        "LocationName": "Farm Gatherspot 2 in Graveyard Depths ItemID:4169",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAONI_BASE",
+        "LocationName": "Farm Gatherspot 3 in Graveyard Depths ItemID:730",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LING_BASE",
+        "LocationName": "Farm Gatherspot 3 in Graveyard Depths ItemID:731",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LOVE",
+        "LocationName": "Farm Gatherspot 3 in Graveyard Depths ItemID:4245",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LING_BASE",
+        "LocationName": "[Change Items] Farm Gather 1 in Graveyard Depths ItemID:731",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 24 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LIGHT_GUN",
+        "LocationName": "[Change Items] Farm Gather 1 in Graveyard Depths ItemID:4114",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 24 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLD_TREE_LEAF",
+        "LocationName": "[Change Items] Farm Gather 2 in Graveyard Depths ItemID:705",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 24 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OLDER_MAN",
+        "LocationName": "[Change Items] Farm Gather 2 in Graveyard Depths ItemID:4169",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 24 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLD_TREE_LEAF",
+        "LocationName": "[Change Items] Farm Gather 3 in Graveyard Depths ItemID:705",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 24 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LOVE",
+        "LocationName": "[Change Items] Farm Gather 3 in Graveyard Depths ItemID:4245",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 24 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

@@ -1,0 +1,380 @@
+[
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 1 in Sublie Road ItemID:703",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 1 in Sublie Road ItemID:706",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FAN_DISC",
+        "LocationName": "Farm Gatherspot 1 in Sublie Road ItemID:4139",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "Farm Gatherspot 2 in Sublie Road ItemID:704",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 2 in Sublie Road ItemID:703",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROBOT",
+        "LocationName": "Farm Gatherspot 2 in Sublie Road ItemID:4160",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 3 in Sublie Road ItemID:706",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GAEA_STONE",
+        "LocationName": "Farm Gatherspot 3 in Sublie Road ItemID:722",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PRETTY_3D_CG",
+        "LocationName": "Farm Gatherspot 3 in Sublie Road ItemID:4186",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "Farm Gatherspot 4 in Sublie Road ItemID:704",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 4 in Sublie Road ItemID:728",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DLC",
+        "LocationName": "Farm Gatherspot 4 in Sublie Road ItemID:4226",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 5 in Sublie Road ItemID:706",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 5 in Sublie Road ItemID:728",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MALE_ORIENTED",
+        "LocationName": "Farm Gatherspot 5 in Sublie Road ItemID:4240",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 6 in Sublie Road ItemID:703",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "Farm Gatherspot 6 in Sublie Road ItemID:704",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DEATH_IS_THE_END",
+        "LocationName": "Farm Gatherspot 6 in Sublie Road ItemID:4277",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "[Change Items] Farm Gather 1 in Sublie Road ItemID:728",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FAN_DISC",
+        "LocationName": "[Change Items] Farm Gather 1 in Sublie Road ItemID:4139",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GAEA_STONE",
+        "LocationName": "[Change Items] Farm Gather 2 in Sublie Road ItemID:722",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROBOT",
+        "LocationName": "[Change Items] Farm Gather 2 in Sublie Road ItemID:4160",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "[Change Items] Farm Gather 3 in Sublie Road ItemID:728",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PRETTY_3D_CG",
+        "LocationName": "[Change Items] Farm Gather 3 in Sublie Road ItemID:4186",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "[Change Items] Farm Gather 4 in Sublie Road ItemID:703",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DLC",
+        "LocationName": "[Change Items] Farm Gather 4 in Sublie Road ItemID:4226",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "[Change Items] Farm Gather 5 in Sublie Road ItemID:703",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MALE_ORIENTED",
+        "LocationName": "[Change Items] Farm Gather 5 in Sublie Road ItemID:4240",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GAEA_STONE",
+        "LocationName": "[Change Items] Farm Gather 6 in Sublie Road ItemID:722",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DEATH_IS_THE_END",
+        "LocationName": "[Change Items] Farm Gather 6 in Sublie Road ItemID:4277",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 34 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

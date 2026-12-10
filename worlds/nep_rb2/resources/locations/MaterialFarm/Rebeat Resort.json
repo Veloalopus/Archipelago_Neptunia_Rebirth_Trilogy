@@ -1,0 +1,317 @@
+[
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 1 in Rebeat Resort ItemID:732",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 1 in Rebeat Resort ItemID:702",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VOICE_ACTOR",
+        "LocationName": "Farm Gatherspot 1 in Rebeat Resort ItemID:4162",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 2 in Rebeat Resort ItemID:723",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 2 in Rebeat Resort ItemID:702",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ADVENTURE",
+        "LocationName": "Farm Gatherspot 2 in Rebeat Resort ItemID:4121",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 3 in Rebeat Resort ItemID:702",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 3 in Rebeat Resort ItemID:732",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STUPID_GAME",
+        "LocationName": "Farm Gatherspot 3 in Rebeat Resort ItemID:4207",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 4 in Rebeat Resort ItemID:702",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GANG_MASK",
+        "LocationName": "Farm Gatherspot 4 in Rebeat Resort ItemID:930",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PARAMETER_TWEAK",
+        "LocationName": "Farm Gatherspot 4 in Rebeat Resort ItemID:4222",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 5 in Rebeat Resort ItemID:732",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 5 in Rebeat Resort ItemID:723",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NON_RPG_GROWTH",
+        "LocationName": "Farm Gatherspot 5 in Rebeat Resort ItemID:4212",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CARDBOARD",
+        "LocationName": "[Change Items] Farm Gather 1 in Rebeat Resort ItemID:832",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VOICE_ACTOR",
+        "LocationName": "[Change Items] Farm Gather 1 in Rebeat Resort ItemID:4162",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "[Change Items] Farm Gather 2 in Rebeat Resort ItemID:732",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ADVENTURE",
+        "LocationName": "[Change Items] Farm Gather 2 in Rebeat Resort ItemID:4121",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GREEN_PLATE",
+        "LocationName": "[Change Items] Farm Gather 3 in Rebeat Resort ItemID:819",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STUPID_GAME",
+        "LocationName": "[Change Items] Farm Gather 3 in Rebeat Resort ItemID:4207",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GANG_MASK",
+        "LocationName": "[Change Items] Farm Gather 4 in Rebeat Resort ItemID:930",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PARAMETER_TWEAK",
+        "LocationName": "[Change Items] Farm Gather 4 in Rebeat Resort ItemID:4222",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FISH_SKELETON",
+        "LocationName": "[Change Items] Farm Gather 5 in Rebeat Resort ItemID:903",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NON_RPG_GROWTH",
+        "LocationName": "[Change Items] Farm Gather 5 in Rebeat Resort ItemID:4212",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 4 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

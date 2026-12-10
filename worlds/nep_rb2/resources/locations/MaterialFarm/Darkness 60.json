@@ -1,0 +1,318 @@
+[
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 1 in Darkness 60 ItemID:706",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOT_ANTENNA",
+        "LocationName": "Farm Gatherspot 1 in Darkness 60 ItemID:813",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPORTS",
+        "LocationName": "Farm Gatherspot 1 in Darkness 60 ItemID:4116",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 2 in Darkness 60 ItemID:723",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 2 in Darkness 60 ItemID:729",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_KINDA_PERVY",
+        "LocationName": "Farm Gatherspot 2 in Darkness 60 ItemID:4197",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 3 in Darkness 60 ItemID:723",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 3 in Darkness 60 ItemID:706",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ARCADE",
+        "LocationName": "Farm Gatherspot 3 in Darkness 60 ItemID:4136",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 4 in Darkness 60 ItemID:729",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RAG",
+        "LocationName": "Farm Gatherspot 4 in Darkness 60 ItemID:849",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_RIBBON",
+        "LocationName": "[Change Items] Farm Gather 1 in Darkness 60 ItemID:856",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_CHIP",
+        "LocationName": "[Change Items] Farm Gather 2 in Darkness 60 ItemID:909",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPORTS",
+        "LocationName": "[Change Items] Farm Gather 2 in Darkness 60 ItemID:4116",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOT_ANTENNA",
+        "LocationName": "[Change Items] Farm Gather 3 in Darkness 60 ItemID:813",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_KINDA_PERVY",
+        "LocationName": "[Change Items] Farm Gather 3 in Darkness 60 ItemID:4197",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_CHIP",
+        "LocationName": "[Change Items] Farm Gather 4 in Darkness 60 ItemID:909",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ARCADE",
+        "LocationName": "[Change Items] Farm Gather 4 in Darkness 60 ItemID:4136",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ADVENTURE",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Darkness 60 ItemID:4121",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRYSTAL_SKULL",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Darkness 60 ItemID:934",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GORILLA",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Darkness 60 ItemID:4164",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RED_GEL_FEELER",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Darkness 60 ItemID:810",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPECIAL_PERIPHERAL",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Darkness 60 ItemID:4189",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HISTORY",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Darkness 60 ItemID:4264",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 2 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

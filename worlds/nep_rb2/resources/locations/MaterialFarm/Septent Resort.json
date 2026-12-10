@@ -1,0 +1,437 @@
+[
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 1 in Septent Resort ItemID:732",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 1 in Septent Resort ItemID:702",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOARD_GAMES",
+        "LocationName": "Farm Gatherspot 1 in Septent Resort ItemID:4126",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEA_BEAD",
+        "LocationName": "Farm Gatherspot 2 in Septent Resort ItemID:733",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 2 in Septent Resort ItemID:723",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TOUGH_YET_QUIET",
+        "LocationName": "Farm Gatherspot 2 in Septent Resort ItemID:4172",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 3 in Septent Resort ItemID:732",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_PETAL",
+        "LocationName": "Farm Gatherspot 3 in Septent Resort ItemID:865",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CASUAL_ORIENTED",
+        "LocationName": "Farm Gatherspot 3 in Septent Resort ItemID:4238",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 4 in Septent Resort ItemID:723",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 4 in Septent Resort ItemID:702",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIGHT",
+        "LocationName": "Farm Gatherspot 4 in Septent Resort ItemID:4263",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEA_BEAD",
+        "LocationName": "Farm Gatherspot 5 in Septent Resort ItemID:733",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 5 in Septent Resort ItemID:732",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ANIMAL",
+        "LocationName": "Farm Gatherspot 5 in Septent Resort ItemID:4177",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WATER_SOLUBLE_CLOTH",
+        "LocationName": "[Change Items] Farm Gather 1 in Septent Resort ItemID:851",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOARD_GAMES",
+        "LocationName": "[Change Items] Farm Gather 1 in Septent Resort ItemID:4126",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PINK_RIBBON",
+        "LocationName": "[Change Items] Farm Gather 2 in Septent Resort ItemID:858",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TOUGH_YET_QUIET",
+        "LocationName": "[Change Items] Farm Gather 2 in Septent Resort ItemID:4172",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_PETAL",
+        "LocationName": "[Change Items] Farm Gather 3 in Septent Resort ItemID:865",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CASUAL_ORIENTED",
+        "LocationName": "[Change Items] Farm Gather 3 in Septent Resort ItemID:4238",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEA_BEAD",
+        "LocationName": "[Change Items] Farm Gather 4 in Septent Resort ItemID:733",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIGHT",
+        "LocationName": "[Change Items] Farm Gather 4 in Septent Resort ItemID:4263",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FISH_SKELETON",
+        "LocationName": "[Change Items] Farm Gather 5 in Septent Resort ItemID:903",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ANIMAL",
+        "LocationName": "[Change Items] Farm Gather 5 in Septent Resort ItemID:4177",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FAMOUS_ARTIST",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Septent Resort ItemID:4252",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COOL_BOXBIRD_WING",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Septent Resort ItemID:883",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TOUCH_CONTROLS",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Septent Resort ItemID:4216",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PARTY",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Septent Resort ItemID:4130",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SLIPPERY_WING",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Septent Resort ItemID:963",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TRAIN",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Septent Resort ItemID:4181",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_POISONOUS_PETAL",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Septent Resort ItemID:956",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COMBINED",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in Septent Resort ItemID:4196",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 7 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

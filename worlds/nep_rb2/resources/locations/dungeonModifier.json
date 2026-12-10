@@ -1,0 +1,847 @@
+[
+    {
+        "Item": "CHANGE_LOOT_DUNGEON1",
+        "LocationName": "Virtua Forest - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_VIRTUA_FOREST&& Material RADISHER_LEAF"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON2",
+        "LocationName": "Darkness 60 - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_DARKNESS_60 && Material MAGIC_STONE && Material PURPLE_BLOCK"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON2",
+        "LocationName": "Darkness 60 - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_DARKNESS_60 && Material ILLEGAL_CHIP"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON3",
+        "LocationName": "Virtua Forest Depths - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_VIRTUA_FOREST_DEPTHS && Material BLAZE_CLAWS && Material ILLEGAL_ROM"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON3",
+        "LocationName": "Virtua Forest Depths - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_VIRTUA_FOREST_DEPTHS && Material PIRANHA_PETAL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON4",
+        "LocationName": "Rebeat Resort - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "False && Material OLD_DRAGON_ORB"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 1
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON4",
+        "LocationName": "Rebeat Resort - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_REBEAT_RESORT && Material EARTH_RIPPER && Material DOT_ANTENNA && Material FUNGUSS_SPORES"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON4",
+        "LocationName": "Rebeat Resort - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_REBEAT_RESORT && Material GREEN_PLATE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON5",
+        "LocationName": "Endless Zone - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "False && Material GOD_SOUL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 2
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON5",
+        "LocationName": "Endless Zone - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_ENDLESS_ZONE && Material LARGE_PINCER && Material FISH_SKELETON && Material BOMB_FUSE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON5",
+        "LocationName": "Endless Zone - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_ENDLESS_ZONE && Material BOMB_FUSE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON6",
+        "LocationName": "Midcompany - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_MIDCOMPANY && Item Material PROXYON_PLAY 1 && Material PACHIMON_CIRCUIT && Material HORSEBIRD_TAIL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON6",
+        "LocationName": "Midcompany - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_MIDCOMPANY && Material SHAMPURU_EAR && Material SMALL_CONDUCTOR && Material ORANGE_JELLY"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON6",
+        "LocationName": "Midcompany - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_MIDCOMPANY && Material BLOCK_NOSE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON7",
+        "LocationName": "Septent Resort - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_SEPTENT_RESORT && Material ANCIENT_SHELL && Material INVISIBLE_RIBBON"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON7",
+        "LocationName": "Septent Resort - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_SEPTENT_RESORT && Material PREMIUM_JELLY && Material BLOCK_NOSE && Material WATER_SOLUBLE_CLOTH"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON7",
+        "LocationName": "Septent Resort - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_SEPTENT_RESORT && Material BLUE_PETAL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON8",
+        "LocationName": "Lowee Global Expo - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_LOWEE_GLOBAL_EXPO && Item Material TWO_WIN_STICK && Material PHANTOM_WING && Material BOMB_FUSE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON8",
+        "LocationName": "Lowee Global Expo - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_LOWEE_GLOBAL_EXPO && Material PACHIMON_CIRCUIT && Material PINK_RIBBON && Material DOT_EARS"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON8",
+        "LocationName": "Lowee Global Expo - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_LOWEE_GLOBAL_EXPO && Material KUPOKITTY_CLAWS"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON10",
+        "LocationName": "World Labyrinth - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_WORLD_LABYRINTH && Material BEHEMOTH_CLAWS && Material LOST_HOLY_CLOTH"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON10",
+        "LocationName": "World Labyrinth - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_WORLD_LABYRINTH && Material FREEZING_CLAWS && Material CRYSTAL_SKULL && Material TOKIMEKI"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON10",
+        "LocationName": "World Labyrinth - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_WORLD_LABYRINTH && Material ROUND_ANTENNA"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON12",
+        "LocationName": "Gapain Field - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_GAPAIN_FIELD && Material OLD_DRAGON_HORN && Material FLAMIN_BONE && Material WHIRLING_TAIL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON12",
+        "LocationName": "Gapain Field - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_GAPAIN_FIELD && Material DRAGON_SOUL && Material BLOODY_BOOMERANG && Material PUMPKIN_LANTERN"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON12",
+        "LocationName": "Gapain Field - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_GAPAIN_FIELD && Material BIRDS_BRONZE_CROWN"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON13",
+        "LocationName": "Underverse - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_UNDERVERSE && Material SOUL_CONTRACT && Material STINKY_MUD"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON13",
+        "LocationName": "Underverse - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_UNDERVERSE && Material IRON_SHELL && Material SUNFLOWERY_SEED && Material PLUMINDIGO_PIECE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON13",
+        "LocationName": "Underverse - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_UNDERVERSE && Material HEAT_CLOTH"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON15",
+        "LocationName": "Severed Dimension - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_SEVERED_DIMENSION && Item Material FLASH_CARD && Material DISC_SHARD"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON15",
+        "LocationName": "Severed Dimension - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_SEVERED_DIMENSION && Material ASCII_BOND && Material BOMB_LIPS"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON15",
+        "LocationName": "Severed Dimension - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_SEVERED_DIMENSION && Material HEART_FRAMES"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON17",
+        "LocationName": "Iris Field - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "False && Material MAGIC_SHELL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 3
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON17",
+        "LocationName": "Iris Field - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_IRIS_FIELD && Material EVIL_RIPPER && Material HERETICAL_JELLY && Material MEOW_CLAWS"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON17",
+        "LocationName": "Iris Field - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_IRIS_FIELD && Material SOCCER_BALL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON18",
+        "LocationName": "Atari Marsh - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_ATARI_MARSH && Material HOLY_WHALE_BALL && Material RAINBOW_WING && Material HELMET"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON18",
+        "LocationName": "Atari Marsh - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_ATARI_MARSH && Material MATANGOS_SPORES"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON20",
+        "LocationName": "Gamindustri Graveyard - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_GAMINDUSTRI_GRAVEYARD && Material DISC_SHARD && Material PHANTOM_WING && Material MAGICAL_STONE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON20",
+        "LocationName": "Gamindustri Graveyard - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_GAMINDUSTRI_GRAVEYARD && Material VENOM_RIBBON"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON21",
+        "LocationName": "Arfoire's Factory - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_ARFOIRES_FACTORY && Material ALLOY_PLATE && Material MYSTERIOUS_PETAL && Material CALICO_WHISKER"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON21",
+        "LocationName": "Arfoire's Factory - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_ARFOIRES_FACTORY && Material RAINBOW_PETAL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON22",
+        "LocationName": "LAN Castle - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_LAN_CASTLE && Material COOL_BOXBIRD_WING && Material RED_BLOCK"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON22",
+        "LocationName": "LAN Castle - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_LAN_CASTLE && Material SIXFOLD_MAGIC_DAMP && Material FIRE_CRYSTAL && Material SHADOW_RIBBON"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON22",
+        "LocationName": "LAN Castle - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_LAN_CASTLE && Material WHIRLING_TAIL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON25",
+        "LocationName": "LAN Castle - Underground - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_LAN_CASTLE_UNDERGROUND && Material SMALL_WHALE_BALL && Material METAL_JELLY && Material LETHAL_SPIDER_WEB"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON25",
+        "LocationName": "LAN Castle - Underground - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_LAN_CASTLE_UNDERGROUND && Material LETHAL_SPIDER_WEB"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON26",
+        "LocationName": "Icicle Pathway - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_ICICLE_PATHWAY && Material ANCIENT_SHELL && Material SLIPPERY_WING && Material BIRDS_KINGLY_CROWN"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON26",
+        "LocationName": "Icicle Pathway - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_ICICLE_PATHWAY && Material BIRDS_KINGLY_CROWN && Material NEWLY_LAID_EGG"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON27",
+        "LocationName": "Infinite Corridor - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_INFINITE_CORRIDOR && Material LAVA_ROCK_SHELL && Material CELL_ANTENNA && Material BLUE_PLATE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON27",
+        "LocationName": "Infinite Corridor - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_INFINITE_CORRIDOR && Material RED_BLOCK"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON28",
+        "LocationName": "Junk Box - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_JUNK_BOX && Material PLAM_MET_PIECE && Material INVISIBLE_CLOTH && Material QUALITY_DOLPHIN_TAIL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON28",
+        "LocationName": "Junk Box - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_JUNK_BOX && Material STALKING_STALK"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_DUNGEON_DUNGEON30",
+        "LocationName": "Powerlevel Island - Change Dungeon",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_DUNGEON_POWERLEVEL_ISLAND && Material HORSEBIRD_MANE && Material NICE_ANTENNA"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON30",
+        "LocationName": "Powerlevel Island - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_POWERLEVEL_ISLAND && Material CRAB_SHELL && Material MAGIC_STONE && Material WATERMELON_SKIN"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON30",
+        "LocationName": "Powerlevel Island - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_POWERLEVEL_ISLAND && Material WICKED_HEART"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON31",
+        "LocationName": "Panan Jungle - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_PANAN_JUNGLE && Material MEGATON_SHELL && Material RED_BLOCK && Material HORSEBIRD_MANE"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON31",
+        "LocationName": "Panan Jungle - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_PANAN_JUNGLE && Material SPACE_ANTENNA"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON32",
+        "LocationName": "Lost Ruins - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_LOST_RUINS && Material HELLS_MANE && Material FIRM_BLOCK_NOSE && Material CAT_GLOVES"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON32",
+        "LocationName": "Lost Ruins - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_LOST_RUINS && Material NICE_ANTENNA"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON33",
+        "LocationName": "Hellfire Hollow - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_HELLFIRE_HOLLOW && Material OLD_DRAGON_BALL && Material BOMB_BEARDS"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON33",
+        "LocationName": "Hellfire Hollow - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_HELLFIRE_HOLLOW && Material BOMB_BEARDS"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON34",
+        "LocationName": "Sublie Road - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_SUBLIE_ROAD && Material RARE_PLATE && Material PRONGED_MAGIC_DAMP"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON34",
+        "LocationName": "Sublie Road - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_SUBLIE_ROAD && Material STAGE_EDITOR"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_ENEMIES_DUNGEON35",
+        "LocationName": "Trinity Marsh - Change Enemies",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan ADD_ENEMIES_TRINITY_MARSH && Material MAGIC_SHELL && Material OLD_DRAGON_BALL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "CHANGE_LOOT_DUNGEON35",
+        "LocationName": "Trinity Marsh - Change Gather Spots",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan CHANGE_ITEMS_TRINITY_MARSH && Material OLD_DRAGON_ORB"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

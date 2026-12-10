@@ -1,0 +1,150 @@
+[
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 1 in Virtua Forest ItemID:701",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOGOO_JELLY",
+        "LocationName": "Farm Gatherspot 1 in Virtua Forest ItemID:801",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 2 in Virtua Forest ItemID:723",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YELLOW_PETAL",
+        "LocationName": "Farm Gatherspot 2 in Virtua Forest ItemID:863",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 3 in Virtua Forest ItemID:723",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RADISHER_LEAF",
+        "LocationName": "Farm Gatherspot 3 in Virtua Forest ItemID:873",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 4 in Virtua Forest ItemID:701",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 4 in Virtua Forest ItemID:723",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YELLOW_PETAL",
+        "LocationName": "[Change Items] Farm Gather 1 in Virtua Forest ItemID:863",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 1 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RADISHER_LEAF",
+        "LocationName": "[Change Items] Farm Gather 2 in Virtua Forest ItemID:873",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 1 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOGOO_JELLY",
+        "LocationName": "[Change Items] Farm Gather 3 in Virtua Forest ItemID:801",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 1 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HORSEBIRD_WING",
+        "LocationName": "[Change Items] Farm Gather 4 in Virtua Forest ItemID:906",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 1 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

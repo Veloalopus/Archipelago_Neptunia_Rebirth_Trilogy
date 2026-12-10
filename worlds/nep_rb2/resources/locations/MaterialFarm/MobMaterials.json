@@ -1,0 +1,2538 @@
+[
+    {
+        "Item": "FARM_DOGOO_JELLY",
+        "LocationName": "Farm DOGOO_JELLY",
+        "Region": [
+            "Enemy - Dogoo",
+            "Enemy - Dogoo France"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GRAND_JELLY",
+        "LocationName": "Farm GRAND_JELLY",
+        "Region": [
+            "Enemy - Grandogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YELLOW_PETAL",
+        "LocationName": "Farm YELLOW_PETAL",
+        "Region": [
+            "Enemy - Tulip"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SQUARE_EYEGLASSES",
+        "LocationName": "Farm SQUARE_EYEGLASSES",
+        "Region": [
+            "Enemy - Real Gamer"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HORSEBIRD_WING",
+        "LocationName": "Farm HORSEBIRD_WING",
+        "Region": [
+            "Enemy - Horsebird Leader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RADISHER_LEAF",
+        "LocationName": "Farm RADISHER_LEAF",
+        "Region": [
+            "Enemy - Radisher"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOT_ANTENNA",
+        "LocationName": "Farm DOT_ANTENNA",
+        "Region": [
+            "Enemy - Pixelvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RAG",
+        "LocationName": "Farm RAG",
+        "Region": [
+            "Enemy - Clyde"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_RIBBON",
+        "LocationName": "Farm BLUE_RIBBON",
+        "Region": [
+            "Enemy - Ms. Clyde"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_CHIP",
+        "LocationName": "Farm ILLEGAL_CHIP",
+        "Region": [
+            "Enemy - M-3"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRYSTAL_SKULL",
+        "LocationName": "Farm CRYSTAL_SKULL",
+        "Region": [
+            "Enemy - Crystal Golem",
+            "Enemy - Viral Crystal Golem"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RED_GEL_FEELER",
+        "LocationName": "Farm RED_GEL_FEELER",
+        "Region": [
+            "Enemy - Healing Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FUNGUSS_SPORES",
+        "LocationName": "Farm FUNGUSS_SPORES",
+        "Region": [
+            "Enemy - Fungus",
+            "Enemy - Viral Fungus"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HOININ_TENTACLES",
+        "LocationName": "Farm HOININ_TENTACLES",
+        "Region": [
+            "Enemy - Hoinin"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PIRANHA_PETAL",
+        "LocationName": "Farm PIRANHA_PETAL",
+        "Region": [
+            "Enemy - Piranha Flower"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPIDER_WEB",
+        "LocationName": "Farm SPIDER_WEB",
+        "Region": [
+            "Enemy - Spider",
+            "Enemy - Killer Spider"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_EARTH_RIPPER",
+        "LocationName": "Farm EARTH_RIPPER",
+        "Region": [
+            "Enemy - Fenrisulfr"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RAINBOW_WING",
+        "LocationName": "Farm RAINBOW_WING",
+        "Region": [
+            "Enemy - Paradise Avian",
+            "Enemy - Viral Paradise Avian"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGICAL_FRAGMENT",
+        "LocationName": "Farm MAGICAL_FRAGMENT",
+        "Region": [
+            "Enemy - Heavy Dragoon",
+            "Enemy - Viral Heavy Dragoon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MYSTERIOUS_RED_BALL",
+        "LocationName": "Farm MYSTERIOUS_RED_BALL",
+        "Region": [
+            "Enemy - Lightbulb Angel"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GREEN_PLATE",
+        "LocationName": "Farm GREEN_PLATE",
+        "Region": [
+            "Enemy - Babyvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GANG_MASK",
+        "LocationName": "Farm GANG_MASK",
+        "Region": [
+            "Enemy - Delinquent Cat"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CARDBOARD",
+        "LocationName": "Farm CARDBOARD",
+        "Region": [
+            "Enemy - Frog-in-the-box"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FISH_SKELETON",
+        "LocationName": "Farm FISH_SKELETON",
+        "Region": [
+            "Enemy - Fish Zombie",
+            "Enemy - Viral Fish Zombie"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LARGE_PINCER",
+        "LocationName": "Farm LARGE_PINCER",
+        "Region": [
+            "Enemy - King Crab"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHAMPURU_EAR",
+        "LocationName": "Farm SHAMPURU_EAR",
+        "Region": [
+            "Enemy - Crazy Buff Shampuru"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SMALL_CONDUCTOR",
+        "LocationName": "Farm SMALL_CONDUCTOR",
+        "Region": [
+            "Enemy - Bit"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOMB_FUSE",
+        "LocationName": "Farm BOMB_FUSE",
+        "Region": [
+            "Enemy - Bomb-omburai"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PREMIUM_JELLY",
+        "LocationName": "Farm PREMIUM_JELLY",
+        "Region": [
+            "Enemy - Huge Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ORANGE_JELLY",
+        "LocationName": "Farm ORANGE_JELLY",
+        "Region": [
+            "Enemy - Red Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLOCK_NOSE",
+        "LocationName": "Farm BLOCK_NOSE",
+        "Region": [
+            "Enemy - Elephantvader",
+            "Enemy - Viral Elephantvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_MEMORY",
+        "LocationName": "Farm ILLEGAL_MEMORY",
+        "Region": [
+            "Enemy - R-4",
+            "Enemy - R-4 Custom"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGIC_STONE",
+        "LocationName": "Farm MAGIC_STONE",
+        "Region": [
+            "Enemy - R4i-SDHC",
+            "Enemy - Armor Shell"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PACHIMON_CIRCUIT",
+        "LocationName": "Farm PACHIMON_CIRCUIT",
+        "Region": [
+            "Enemy - Killmochine"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOXBIRD_WING",
+        "LocationName": "Farm BOXBIRD_WING",
+        "Region": [
+            "Enemy - Boxbird"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PHANTOM_WING",
+        "LocationName": "Farm PHANTOM_WING",
+        "Region": [
+            "Enemy - Fairyfly",
+            "Enemy - Viral Fairyfly"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_ROM",
+        "LocationName": "Farm ILLEGAL_ROM",
+        "Region": [
+            "Enemy - SDHC",
+            "Enemy - A2 - i",
+            "Enemy - EDGE",
+            "Enemy - Auto Surveillance"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ENERGY_PACK",
+        "LocationName": "Farm ENERGY_PACK",
+        "Region": [
+            "Enemy - Tough R4i-SDHC"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_PETAL",
+        "LocationName": "Farm BLUE_PETAL",
+        "Region": [
+            "Enemy - West Point",
+            "Enemy - Viral West Point",
+            "Enemy - Apeldoom",
+            "Enemy - Viral Apeldoom"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WATER_SOLUBLE_CLOTH",
+        "LocationName": "Farm WATER_SOLUBLE_CLOTH",
+        "Region": [
+            "Enemy - Bashful"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PINK_RIBBON",
+        "LocationName": "Farm PINK_RIBBON",
+        "Region": [
+            "Enemy - Ms. Bashful"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOLPHIN_TAIL",
+        "LocationName": "Farm DOLPHIN_TAIL",
+        "Region": [
+            "Enemy - Dolphin"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WHALE_BALL",
+        "LocationName": "Farm WHALE_BALL",
+        "Region": [
+            "Enemy - Whale"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TURTLE_SHELL",
+        "LocationName": "Farm TURTLE_SHELL",
+        "Region": [
+            "Enemy - Turtle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COOL_BOXBIRD_WING",
+        "LocationName": "Farm COOL_BOXBIRD_WING",
+        "Region": [
+            "Enemy - King Boxbird"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SLIPPERY_WING",
+        "LocationName": "Farm SLIPPERY_WING",
+        "Region": [
+            "Enemy - Penguin"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_POISONOUS_PETAL",
+        "LocationName": "Farm POISONOUS_PETAL",
+        "Region": [
+            "Enemy - Rafflesia",
+            "Enemy - Viral Rafflesia"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_QUALITY_DOLPHIN_TAIL",
+        "LocationName": "Farm QUALITY_DOLPHIN_TAIL",
+        "Region": [
+            "Enemy - 1000 Year Dolphin"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LAVA_ROCK_SHELL",
+        "LocationName": "Farm LAVA_ROCK_SHELL",
+        "Region": [
+            "Enemy - Volcano Turtle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_KUPOKITTY_CLAWS",
+        "LocationName": "Farm KUPOKITTY_CLAWS",
+        "Region": [
+            "Enemy - Kupokitty"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOT_EARS",
+        "LocationName": "Farm DOT_EARS",
+        "Region": [
+            "Enemy - Bunnyvader",
+            "Enemy - Viral Bunnyvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PURPLE_BLOCK",
+        "LocationName": "Farm PURPLE_BLOCK",
+        "Region": [
+            "Enemy - Terits"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FREEZING_CLAWS",
+        "LocationName": "Farm FREEZING_CLAWS",
+        "Region": [
+            "Enemy - Ice Fenrir"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLACK_BOX_SET",
+        "LocationName": "Farm BLACK_BOX_SET",
+        "Region": [
+            "Enemy - Fetigal"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CAT_WHISKER",
+        "LocationName": "Farm CAT_WHISKER",
+        "Region": [
+            "Enemy - Lean Tuna"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ICE_SKELETON",
+        "LocationName": "Farm ICE_SKELETON",
+        "Region": [
+            "Enemy - Frozen Skull"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MOTTLED_ANTENNA",
+        "LocationName": "Farm MOTTLED_ANTENNA",
+        "Region": [
+            "Enemy - Minivader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_POLYHEDRON",
+        "LocationName": "Farm POLYHEDRON",
+        "Region": [
+            "Enemy - Bear Balancer"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_CONDUCTOR",
+        "LocationName": "Farm ILLEGAL_CONDUCTOR",
+        "Region": [
+            "Enemy - DSTT",
+            "Enemy - Custom Bit"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ICE_CRYSTAL",
+        "LocationName": "Farm ICE_CRYSTAL",
+        "Region": [
+            "Enemy - Ice Golem",
+            "Enemy - Viral Ice Golem"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLACK_GEL_FEELER",
+        "LocationName": "Farm BLACK_GEL_FEELER",
+        "Region": [
+            "Enemy - High Heal Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGICAL_STONE",
+        "LocationName": "Farm MAGICAL_STONE",
+        "Region": [
+            "Enemy - Magic Stone"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROUND_ANTENNA",
+        "LocationName": "Farm ROUND_ANTENNA",
+        "Region": [
+            "Enemy - Poxvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_BLOCK",
+        "LocationName": "Farm BLUE_BLOCK",
+        "Region": [
+            "Enemy - Tetsri"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TOKIMEKI",
+        "LocationName": "Farm TOKIMEKI",
+        "Region": [
+            "Enemy - Tokimeki Sister"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PHOENIX_WING",
+        "LocationName": "Farm PHOENIX_WING",
+        "Region": [
+            "Enemy - Phoenix"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DRAGON_SOUL",
+        "LocationName": "Farm DRAGON_SOUL",
+        "Region": [
+            "Enemy - Sealed Calamity"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HARD_MET_PIECE",
+        "LocationName": "Farm HARD_MET_PIECE",
+        "Region": [
+            "Enemy - Dogone"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGICAL_CONTRACT",
+        "LocationName": "Farm MAGICAL_CONTRACT",
+        "Region": [
+            "Enemy - Hachibei"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CAT_PAW",
+        "LocationName": "Farm CAT_PAW",
+        "Region": [
+            "Enemy - Tom"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LIONS_MANE",
+        "LocationName": "Farm LIONS_MANE",
+        "Region": [
+            "Enemy - Lionvader",
+            "Enemy - Viral Lionvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GREEN_BLOCK",
+        "LocationName": "Farm GREEN_BLOCK",
+        "Region": [
+            "Enemy - Terist"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PLUM_MET_PIECE",
+        "LocationName": "Farm PLUM_MET_PIECE",
+        "Region": [
+            "Enemy - Plum-met"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STELLAR_FRAMES",
+        "LocationName": "Farm STELLAR_FRAMES",
+        "Region": [
+            "Enemy - Super FX Professor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGICAL_BEAK",
+        "LocationName": "Farm MAGICAL_BEAK",
+        "Region": [
+            "Enemy - Nue",
+            "Enemy - Viral Nue"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SOFT_WOLF_FUR",
+        "LocationName": "Farm SOFT_WOLF_FUR",
+        "Region": [
+            "Enemy - Gray Wolf",
+            "Enemy - Viral Gray Wolf"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RED_PETAL",
+        "LocationName": "Farm RED_PETAL",
+        "Region": [
+            "Enemy - Alfred",
+            "Enemy - Moulin Rouge",
+            "Enemy - Viral Moulin Rouge",
+            "Enemy - Floristan"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STRONG_THREAD",
+        "LocationName": "Farm STRONG_THREAD",
+        "Region": [
+            "Enemy - Black Spider"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BIRDS_BRONZE_CROWN",
+        "LocationName": "Farm BIRDS_BRONZE_CROWN",
+        "Region": [
+            "Enemy - Cardbird"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SUNFLOWERY_SEED",
+        "LocationName": "Farm SUNFLOWERY_SEED",
+        "Region": [
+            "Enemy - Sunflowery",
+            "Enemy - Viral Sunflowery"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PUMPKIN_LANTERN",
+        "LocationName": "Farm PUMPKIN_LANTERN",
+        "Region": [
+            "Enemy - Pumpkimon",
+            "Enemy - Viral Pumpkimon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DRAGON_CLAWS",
+        "LocationName": "Farm DRAGON_CLAWS",
+        "Region": [
+            "Enemy - Elemental Dragon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NEWBIE_NURSE_CAP",
+        "LocationName": "Farm NEWBIE_NURSE_CAP",
+        "Region": [
+            "Enemy - Nurse Binder"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JET_BLACK_SCALE",
+        "LocationName": "Farm JET_BLACK_SCALE",
+        "Region": [
+            "Enemy - Death Stalker",
+            "Enemy - Viral Death Stalker"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TINY_OUTFIT",
+        "LocationName": "Farm TINY_OUTFIT",
+        "Region": [
+            "Enemy - Speckle",
+            "Enemy - Viral Speckle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OLD_DRAGON_HUH",
+        "LocationName": "Farm OLD_DRAGON_HUH",
+        "Region": [
+            "Enemy - Crescent Dragon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SMALL_WHALE_BALL",
+        "LocationName": "Farm SMALL_WHALE_BALL",
+        "Region": [
+            "Enemy - Saint Whale"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PLUMINDIGO_PIECE",
+        "LocationName": "Farm PLUMINDIGO_PIECE",
+        "Region": [
+            "Enemy - Plumindigo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PINK_PLATE",
+        "LocationName": "Farm PINK_PLATE",
+        "Region": [
+            "Enemy - Red Babyvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEAT_CLOTH",
+        "LocationName": "Farm HEAT_CLOTH",
+        "Region": [
+            "Enemy - Blinky",
+            "Enemy - Magma Boy"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLACK_RIBBON",
+        "LocationName": "Farm BLACK_RIBBON",
+        "Region": [
+            "Enemy - Ms. Blinky",
+            "Enemy - Magma Girl"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLAZE_CLAWS",
+        "LocationName": "Farm BLAZE_CLAWS",
+        "Region": [
+            "Enemy - Flame Fenrir"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIRE_CRYSTAL",
+        "LocationName": "Farm FIRE_CRYSTAL",
+        "Region": [
+            "Enemy - Blaze Golem",
+            "Enemy - Viral Blaze Golem"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VERY_LARGE_BEAK",
+        "LocationName": "Farm VERY_LARGE_BEAK",
+        "Region": [
+            "Enemy - Rukh",
+            "Enemy - Viral Rukh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FLAMIN_BONE",
+        "LocationName": "Farm FLAMIN_BONE",
+        "Region": [
+            "Enemy - Flame Skeleton"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOMB_LIPS",
+        "LocationName": "Farm BOMB_LIPS",
+        "Region": [
+            "Enemy - Ms. Bomb-omburai"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BUFF_STONE",
+        "LocationName": "Farm BUFF_STONE",
+        "Region": [
+            "Enemy - Pal Shell"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLAZING_ORE",
+        "LocationName": "Farm BLAZING_ORE",
+        "Region": [
+            "Enemy - Volcano Crab"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ELASTIC_THREAD",
+        "LocationName": "Farm ELASTIC_THREAD",
+        "Region": [
+            "Enemy - Mega Spider"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NUMB_JELLY",
+        "LocationName": "Farm NUMB_JELLY",
+        "Region": [
+            "Enemy - Numb Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_I_FLUTE",
+        "LocationName": "Farm I_FLUTE",
+        "Region": [
+            "Enemy - Weirdo Shadow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VIOLIN",
+        "LocationName": "Farm VIOLIN",
+        "Region": [
+            "Enemy - Sicko Shadow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CELLO",
+        "LocationName": "Farm CELLO",
+        "Region": [
+            "Enemy - Greedy Shadow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ASCII_BOND",
+        "LocationName": "Farm ASCII_BOND",
+        "Region": [
+            "Enemy - ASCII Orchestra"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEART_FRAMES",
+        "LocationName": "Farm HEART_FRAMES",
+        "Region": [
+            "Enemy - Super FX Doctor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_EVIL_RIPPER",
+        "LocationName": "Farm EVIL_RIPPER",
+        "Region": [
+            "Enemy - Demonic Fenrir"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PHANTOM_BIRD_WING",
+        "LocationName": "Farm PHANTOM_BIRD_WING",
+        "Region": [
+            "Enemy - Roc",
+            "Enemy - Fire Phoenix"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OLD_MANS_PATHOS",
+        "LocationName": "Farm OLD_MANS_PATHOS",
+        "Region": [
+            "Enemy - Old Man Deus"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SOUL_CONTRACT",
+        "LocationName": "Farm SOUL_CONTRACT",
+        "Region": [
+            "Enemy - Cuberial"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MYSTERIOUS_PETAL",
+        "LocationName": "Farm MYSTERIOUS_PETAL",
+        "Region": [
+            "Enemy - Aluna",
+            "Enemy - Viral Aluna"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERETICAL_JELLY",
+        "LocationName": "Farm HERETICAL_JELLY",
+        "Region": [
+            "Enemy - Heretical Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HOODLUM_MASK",
+        "LocationName": "Farm HOODLUM_MASK",
+        "Region": [
+            "Enemy - Ruffian Cat"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHARP_FANG",
+        "LocationName": "Farm SHARP_FANG",
+        "Region": [
+            "Enemy - Wild Dog",
+            "Enemy - Viral Wild Dog"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STINKY_MUD",
+        "LocationName": "Farm STINKY_MUD",
+        "Region": [
+            "Enemy - Rebirth Hand"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SOCCER_BALL",
+        "LocationName": "Farm SOCCER_BALL",
+        "Region": [
+            "Enemy - Rabbit Balancer"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RED_SEED",
+        "LocationName": "Farm RED_SEED",
+        "Region": [
+            "Enemy - Moulin Rouge",
+            "Enemy - Viral Moulin Rouge"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEOW_CLAWS",
+        "LocationName": "Farm MEOW_CLAWS",
+        "Region": [
+            "Enemy - Meow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WOOD_SHELL",
+        "LocationName": "Farm WOOD_SHELL",
+        "Region": [
+            "Enemy - Forest Turtle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HOLY_WHALE_BALL",
+        "LocationName": "Farm HOLY_WHALE_BALL",
+        "Region": [
+            "Enemy - Child Whale"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BIG_BOOM_SHELL",
+        "LocationName": "Farm BIG_BOOM_SHELL",
+        "Region": [
+            "Enemy - Panzer"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEOWVADER_WHISKER",
+        "LocationName": "Farm MEOWVADER_WHISKER",
+        "Region": [
+            "Enemy - Meowvader",
+            "Enemy - Viral Meowvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HELMET",
+        "LocationName": "Farm HELMET",
+        "Region": [
+            "Enemy - Met Froggy"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MATANGOS_SPORES",
+        "LocationName": "Farm MATANGOS_SPORES",
+        "Region": [
+            "Enemy - Matango",
+            "Enemy - Viral Matango"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PLAID_DOLPHIN_TAIL",
+        "LocationName": "Farm PLAID_DOLPHIN_TAIL",
+        "Region": [
+            "Enemy - Plaid Dolphin"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PRIME_CUT_DOGOO",
+        "LocationName": "Farm PRIME_CUT_DOGOO",
+        "Region": [
+            "Enemy - Obese Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WHITE_EARS",
+        "LocationName": "Farm WHITE_EARS",
+        "Region": [
+            "Enemy - Harevader",
+            "Enemy - Viral Harevader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_EGGPLANTER_PIT",
+        "LocationName": "Farm EGGPLANTER_PIT",
+        "Region": [
+            "Enemy - Eggplanter"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VENOMOUS_SPIDER_WEB",
+        "LocationName": "Farm VENOMOUS_SPIDER_WEB",
+        "Region": [
+            "Enemy - Tarantula"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HORSEBIRD_TAIL",
+        "LocationName": "Farm HORSEBIRD_TAIL",
+        "Region": [
+            "Enemy - Fat Horsebird",
+            "Enemy - Poison Horsebird"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WRIGGLING_TAIL",
+        "LocationName": "Farm WRIGGLING_TAIL",
+        "Region": [
+            "Enemy - Swinevader",
+            "Enemy - Viral Swinevader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VENOMOUS_CLOTH",
+        "LocationName": "Farm VENOMOUS_CLOTH",
+        "Region": [
+            "Enemy - Inky"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VENOM_RIBBON",
+        "LocationName": "Farm VENOM_RIBBON",
+        "Region": [
+            "Enemy - Ms. Inky"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DISC_SHARD",
+        "LocationName": "Farm DISC_SHARD",
+        "Region": [
+            "Enemy - Disc"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ALLOY_PLATE",
+        "LocationName": "Farm ALLOY_PLATE",
+        "Region": [
+            "Enemy - Rival Craft"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CALICO_WHISKER",
+        "LocationName": "Farm CALICO_WHISKER",
+        "Region": [
+            "Enemy - Calicovader",
+            "Enemy - Viral Calicovader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RAINBOW_PETAL",
+        "LocationName": "Farm RAINBOW_PETAL",
+        "Region": [
+            "Enemy - Aimable"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GANGLORD_MASK",
+        "LocationName": "Farm GANGLORD_MASK",
+        "Region": [
+            "Enemy - Ganglord Panther"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YELLOW_SEED",
+        "LocationName": "Farm YELLOW_SEED",
+        "Region": [
+            "Enemy - Lady Sun",
+            "Enemy - Viral Lady Sun"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_UNEXPLODED_SHELL",
+        "LocationName": "Farm UNEXPLODED_SHELL",
+        "Region": [
+            "Enemy - Self-Defense System",
+            "Enemy - Heavy Tank"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SIXFOLD_MAGIC_DAMP",
+        "LocationName": "Farm SIXFOLD_MAGIC_DAMP",
+        "Region": [
+            "Enemy - Deus Ex Machina"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WHIRLING_TAIL",
+        "LocationName": "Farm WHIRLING_TAIL",
+        "Region": [
+            "Enemy - Baconvader",
+            "Enemy - Viral Baconvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MOONLIGHT_SHADOW",
+        "LocationName": "Farm MOONLIGHT_SHADOW",
+        "Region": [
+            "Enemy - Speedy"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHADOW_RIBBON",
+        "LocationName": "Farm SHADOW_RIBBON",
+        "Region": [
+            "Enemy - Ms. Speedy"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LEOS_MANE",
+        "LocationName": "Farm LEOS_MANE",
+        "Region": [
+            "Enemy - Leovader",
+            "Enemy - Viral Leovader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OLD_DRAGON_HORN",
+        "LocationName": "Farm OLD_DRAGON_HORN",
+        "Region": [
+            "Enemy - Nidhogg"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SUPER_HARD_SCALE",
+        "LocationName": "Farm SUPER_HARD_SCALE",
+        "Region": [
+            "Enemy - Dinosauroid",
+            "Enemy - Viral Dinosauroid"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGICAL_JELLY",
+        "LocationName": "Farm MAGICAL_JELLY",
+        "Region": [
+            "Enemy - Magic Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NEGATIVE_ROOT",
+        "LocationName": "Farm NEGATIVE_ROOT",
+        "Region": [
+            "Enemy - Sentientree",
+            "Enemy - Viral Sentientree"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ANCIENT_THING",
+        "LocationName": "Farm ANCIENT_THING",
+        "Region": [
+            "Enemy - Lost Dragon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_SEED",
+        "LocationName": "Farm BLUE_SEED",
+        "Region": [
+            "Enemy - Blue Sun",
+            "Enemy - Viral Blue Sun"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PARALYSIS_WEB",
+        "LocationName": "Farm PARALYSIS_WEB",
+        "Region": [
+            "Enemy - Numbing Spider"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_METAL_JELLY",
+        "LocationName": "Farm METAL_JELLY",
+        "Region": [
+            "Enemy - Metal Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LOST_HOLY_CLOTH",
+        "LocationName": "Farm LOST_HOLY_CLOTH",
+        "Region": [
+            "Enemy - Lost Boy"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LOST_RIBBON",
+        "LocationName": "Farm LOST_RIBBON",
+        "Region": [
+            "Enemy - Lost Girl"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MITHRIL_ORE",
+        "LocationName": "Farm MITHRIL_ORE",
+        "Region": [
+            "Enemy - Missile Golem",
+            "Enemy - Viral Missile Golem"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CONNECTING_HOOK",
+        "LocationName": "Farm CONNECTING_HOOK",
+        "Region": [
+            "Enemy - Shimamo's Brother"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BIRDS_SILVER_CROWN",
+        "LocationName": "Farm BIRDS_SILVER_CROWN",
+        "Region": [
+            "Enemy - Prince Cardbird"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHATTERED_DISC",
+        "LocationName": "Farm SHATTERED_DISC",
+        "Region": [
+            "Enemy - Dark Disc"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_S_PLUM_MET_PIECE",
+        "LocationName": "Farm S_PLUM_MET_PIECE",
+        "Region": [
+            "Enemy - Spotted Plum-met"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOLPHIN_CHECK_TAIL",
+        "LocationName": "Farm DOLPHIN_CHECK_TAIL",
+        "Region": [
+            "Enemy - Dolichorhynchops"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NEW_MAGIC_DAMPENER",
+        "LocationName": "Farm NEW_MAGIC_DAMPENER",
+        "Region": [
+            "Enemy - Killachine Mk-2"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ANCIENT_SHELL",
+        "LocationName": "Farm ANCIENT_SHELL",
+        "Region": [
+            "Enemy - 1000-Year Turtle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LETHAL_SPIDER_WEB",
+        "LocationName": "Farm LETHAL_SPIDER_WEB",
+        "Region": [
+            "Enemy - Deadly Spider",
+            "Enemy - Nemesis Spider"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_INVISIBLE_CLOTH",
+        "LocationName": "Farm INVISIBLE_CLOTH",
+        "Region": [
+            "Enemy - Pinky"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_INVISIBLE_RIBBON",
+        "LocationName": "Farm INVISIBLE_RIBBON",
+        "Region": [
+            "Enemy - Ms. Pinky"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ELECTRIC_SWITCH",
+        "LocationName": "Farm ELECTRIC_SWITCH",
+        "Region": [
+            "Enemy - Cat Knight"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BIRDS_KINGLY_CROWN",
+        "LocationName": "Farm BIRDS_KINGLY_CROWN",
+        "Region": [
+            "Enemy - King Cardbird"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NEWLY_LAID_EGG",
+        "LocationName": "Farm NEWLY_LAID_EGG",
+        "Region": [
+            "Enemy - Shrotamon",
+            "Enemy - Viral Shirotamon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLACK_DIE",
+        "LocationName": "Farm BLACK_DIE",
+        "Region": [
+            "Enemy - Monkey Balancer"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BEHEMOTH_CLAWS",
+        "LocationName": "Farm BEHEMOTH_CLAWS",
+        "Region": [
+            "Enemy - Vanargandr"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PEACE_BADGE",
+        "LocationName": "Farm PEACE_BADGE",
+        "Region": [
+            "Enemy - Thunderbird"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_PLATE",
+        "LocationName": "Farm BLUE_PLATE",
+        "Region": [
+            "Enemy - Betavader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RED_BLOCK",
+        "LocationName": "Farm RED_BLOCK",
+        "Region": [
+            "Enemy - Tesrit"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PLOM_MET_PIECE",
+        "LocationName": "Farm PLOM_MET_PIECE",
+        "Region": [
+            "Enemy - Plom-met"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DRAGON_FANG",
+        "LocationName": "Farm DRAGON_FANG",
+        "Region": [
+            "Enemy - Guardragon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CELL_ANTENNA",
+        "LocationName": "Farm CELL_ANTENNA",
+        "Region": [
+            "Enemy - Nanovader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STALKING_STALK",
+        "LocationName": "Farm STALKING_STALK",
+        "Region": [
+            "Enemy - Stalking Sister"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PLAM_MET_PIECE",
+        "LocationName": "Farm PLAM_MET_PIECE",
+        "Region": [
+            "Enemy - Plam-met"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YELLOW_BLOCK",
+        "LocationName": "Farm YELLOW_BLOCK",
+        "Region": [
+            "Enemy - Testri",
+            "Enemy - Tote",
+            "Enemy - Tempo",
+            "Enemy - Empole",
+            "Enemy - Pole",
+            "Enemy - Totempole"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEGATON_SHELL",
+        "LocationName": "Farm MEGATON_SHELL",
+        "Region": [
+            "Enemy - Tank Type-99"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIRM_BLOCK_NOSE",
+        "LocationName": "Farm FIRM_BLOCK_NOSE",
+        "Region": [
+            "Enemy - Rigvader",
+            "Enemy - Viral Rigvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TEPPACHI",
+        "LocationName": "Farm TEPPACHI",
+        "Region": [
+            "Enemy - Sergeant Froggy"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WATERMELON_SKIN",
+        "LocationName": "Farm WATERMELON_SKIN",
+        "Region": [
+            "Enemy - Watermemon",
+            "Enemy - Viral Watermemon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FISH_FOSSIL",
+        "LocationName": "Farm FISH_FOSSIL",
+        "Region": [
+            "Enemy - Coelacanth",
+            "Enemy - Viral Coelacanth"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ELECTRIC_FIN",
+        "LocationName": "Farm ELECTRIC_FIN",
+        "Region": [
+            "Enemy - Cyber Dolphin"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HELLS_MANE",
+        "LocationName": "Farm HELLS_MANE",
+        "Region": [
+            "Enemy - Cerberus"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BONE_FRAGMENT",
+        "LocationName": "Farm BONE_FRAGMENT",
+        "Region": [
+            "Enemy - Skeleton"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WOLF_FUR",
+        "LocationName": "Farm WOLF_FUR",
+        "Region": [
+            "Enemy - Child Wolf",
+            "Enemy - Viral Child Wolf"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLOODY_BOOMERANG",
+        "LocationName": "Farm BLOODY_BOOMERANG",
+        "Region": [
+            "Enemy - Boomerang"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WICKED_HEART",
+        "LocationName": "Farm WICKED_HEART",
+        "Region": [
+            "Enemy - Strange Person"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_SHELL",
+        "LocationName": "Farm IRON_SHELL",
+        "Region": [
+            "Enemy - Mega Turtle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CARROTEER_LEAF",
+        "LocationName": "Farm CARROTEER_LEAF",
+        "Region": [
+            "Enemy - Carroteer"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPACE_ANTENNA",
+        "LocationName": "Farm SPACE_ANTENNA",
+        "Region": [
+            "Enemy - Spacevader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HORSEBIRD_MANE",
+        "LocationName": "Farm HORSEBIRD_MANE",
+        "Region": [
+            "Enemy - Tricky Horsebird",
+            "Enemy - Blazing Horsebird"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRAB_SHELL",
+        "LocationName": "Farm CRAB_SHELL",
+        "Region": [
+            "Enemy - Forest Crab"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NICE_ANTENNA",
+        "LocationName": "Farm NICE_ANTENNA",
+        "Region": [
+            "Enemy - Malvader"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CAT_GLOVES",
+        "LocationName": "Farm CAT_GLOVES",
+        "Region": [
+            "Enemy - Boxer Cat"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PRONGED_MAGIC_DAMP",
+        "LocationName": "Farm PRONGED_MAGIC_DAMP",
+        "Region": [
+            "Enemy - Antares"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OLD_DRAGON_BALL",
+        "LocationName": "Farm OLD_DRAGON_BALL",
+        "Region": [
+            "Enemy - Ruins Dragon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOMB_BEARDS",
+        "LocationName": "Farm BOMB_BEARDS",
+        "Region": [
+            "Enemy - Bushidama"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RARE_PLATE",
+        "LocationName": "Farm RARE_PLATE",
+        "Region": [
+            "Enemy - Opportune"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GOD_SOUL",
+        "LocationName": "Farm GOD_SOUL",
+        "Region": [
+            "Enemy - Yayozu Hinokami"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGIC_SHELL",
+        "LocationName": "Farm MAGIC_SHELL",
+        "Region": [
+            "Enemy - Dominance Machine"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OLD_DRAGON_ORB",
+        "LocationName": "Farm OLD_DRAGON_ORB",
+        "Region": [
+            "Enemy - Royal Dragon"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FANCY_JELLY",
+        "LocationName": "Farm FANCY_JELLY",
+        "Region": [
+            "Enemy - Unplanned Dogoo"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_PIPE",
+        "LocationName": "Farm IRON_PIPE",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PIRATE_BALL",
+        "LocationName": "Farm PIRATE_BALL",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGIC_DAMPENER",
+        "LocationName": "Farm MAGIC_DAMPENER",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HARD_COVER",
+        "LocationName": "Farm HARD_COVER",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PROXYON_PLAY",
+        "LocationName": "Farm PROXYON_PLAY",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TWO_WIN_STICK",
+        "LocationName": "Farm TWO_WIN_STICK",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FISHING_CONTROLLER",
+        "LocationName": "Farm FISHING_CONTROLLER",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FLASH_CARD",
+        "LocationName": "Farm FLASH_CARD",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HUGE_PIRATE_BALL",
+        "LocationName": "Farm HUGE_PIRATE_BALL",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RACE_CONTROLLER",
+        "LocationName": "Farm RACE_CONTROLLER",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DARK_SOUL",
+        "LocationName": "Farm DARK_SOUL",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_D_CAST_GUN",
+        "LocationName": "Farm D_CAST_GUN",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ARFOIRE_CRYSTAL",
+        "LocationName": "Farm ARFOIRE_CRYSTAL",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEA_GOD_TAIL",
+        "LocationName": "Farm SEA_GOD_TAIL",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ORICHALCUM_PLATE",
+        "LocationName": "Farm ORICHALCUM_PLATE",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DANCING_CONTROLLER",
+        "LocationName": "Farm DANCING_CONTROLLER",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GUITAR_CONTROLLER",
+        "LocationName": "Farm GUITAR_CONTROLLER",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VISUAL_MEMORY_8X",
+        "LocationName": "Farm VISUAL_MEMORY_8X",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VISUAL_MEMORY_16X",
+        "LocationName": "Farm VISUAL_MEMORY_16X",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TOUGH_REPLAY",
+        "LocationName": "Farm TOUGH_REPLAY",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REACTION_PLAY",
+        "LocationName": "Farm REACTION_PLAY",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DELPHINUS_CRYSTAL",
+        "LocationName": "Farm DELPHINUS_CRYSTAL",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEMORY_OF_THAT_DAY",
+        "LocationName": "Farm MEMORY_OF_THAT_DAY",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_EVIL_EYE",
+        "LocationName": "Farm EVIL_EYE",
+        "Region": [],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

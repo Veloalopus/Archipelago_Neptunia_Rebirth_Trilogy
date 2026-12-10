@@ -1,0 +1,463 @@
+[
+    {
+        "Name": "Menu",
+        "DungeonID": 0,
+        "Connections": [
+            {
+                "Exit": "Virtua Forest",
+                "Method": "Dungeon - VIRTUA_FOREST"
+            },
+            {
+                "Exit": "Monster Cave",
+                "Method": "Dungeon - MONSTER_CAVE"
+            },
+            {
+                "Exit": "West Wind Valley",
+                "Method": "Dungeon - WEST_WIND_VALLEY"
+            },
+            {
+                "Exit": "Thelad Sanctuary",
+                "Method": "Dungeon - THELAD_SANCTUARY"
+            },
+            {
+                "Exit": "Avenir Storage No.3",
+                "Method": "Dungeon - AVENIR_STORAGE_NO3"
+            },
+            {
+                "Exit": "MS Mountain",
+                "Method": "Dungeon - MS_MOUNTAIN"
+            },
+            {
+                "Exit": "Marubaco Forest",
+                "Method": "Dungeon - MARUBACO_FOREST"
+            },
+            {
+                "Exit": "Halo Mountain",
+                "Method": "Dungeon - HALO_MOUNTAIN"
+            },
+            {
+                "Exit": "Lowee Snowfield",
+                "Method": "Dungeon - LOWEE_SNOWFIELD"
+            },
+            {
+                "Exit": "Avenir Storage No.4",
+                "Method": "Dungeon - AVENIR_STORAGE_NO4"
+            },
+            {
+                "Exit": "Hyrarule Snowfield",
+                "Method": "Dungeon - HYRARULE_SNOWFIELD"
+            },
+            {
+                "Exit": "Stella Plains",
+                "Method": "Dungeon - STELLA_PLAINS"
+            },
+            {
+                "Exit": "Soulsac Cave",
+                "Method": "Dungeon - SOULSAC_CAVE"
+            },
+            {
+                "Exit": "Fantasy Zone",
+                "Method": "Dungeon - FANTASY_ZONE"
+            },
+            {
+                "Exit": "Neo-Geofront",
+                "Method": "Dungeon - NEO_GEOFront"
+            },
+            {
+                "Exit": "Factory No.459",
+                "Method": "Dungeon - FACTORY_NO459"
+            },
+            {
+                "Exit": "M-Frontier Cave",
+                "Method": "Dungeon - M_FRONTIER_CAVE"
+            },
+            {
+                "Exit": "Gheytz Forest",
+                "Method": "Dungeon - GHEYTZ_FOREST"
+            },
+            {
+                "Exit": "Road to Celestia",
+                "Method": "Dungeon - ROAD_TO_CELESTIA"
+            },
+            {
+                "Exit": "MS Mountain Peak",
+                "Method": "Dungeon - MS_MOUNTAIN_PEAK"
+            },
+            {
+                "Exit": "Zeca Ruins No.1",
+                "Method": "Dungeon - ZECA_RUINS_NO1"
+            },
+            {
+                "Exit": "Mechtro Factory",
+                "Method": "Dungeon - MECHTRO_FACTORY"
+            },
+            {
+                "Exit": "Ortan Fields",
+                "Method": "Dungeon - ORTAN_FIELDS"
+            },
+            {
+                "Exit": "Toh-Kiden Cave",
+                "Method": "Dungeon - TOH_KIDEN_CAVE"
+            },
+            {
+                "Exit": "Gravidaze Ruins",
+                "Method": "Dungeon - GRAVIDAZE_RUINS"
+            },
+            {
+                "Exit": "Gunbreak Underground Cavern",
+                "Method": "Dungeon - GUNBREAK_UNDERGROUND_CAVERN"
+            },
+            {
+                "Exit": "Duty Space",
+                "Method": "Dungeon - DUTY_SPACE"
+            },
+            {
+                "Exit": "Donkong Ruins",
+                "Method": "Dungeon - DONKONG_RUINS"
+            },
+            {
+                "Exit": "Naasne Volcano",
+                "Method": "Dungeon - NAASNE_VOLCANO"
+            },
+            {
+                "Exit": "Millenium Labryinth",
+                "Method": "Dungeon - MILLENIUM_LABYRINTH"
+            },
+            {
+                "Exit": "Kinest Range",
+                "Method": "Dungeon - KINEST_RANGE"
+            },
+            {
+                "Exit": "Yukawa Ruins",
+                "Method": "Dungeon - YUKAWA_RUINS"
+            },
+            {
+                "Exit": "Adjiten Forest Pass",
+                "Method": "Dungeon - ADJITEN_FOREST_PASS"
+            },
+            {
+                "Exit": "Uwii Ruins",
+                "Method": "Dungeon - UWII_RUINS"
+            },
+            {
+                "Exit": "Zeca Ruins No.2",
+                "Method": "Dungeon - ZECA_RUINS_NO2"
+            },
+            {
+                "Exit": "Dees Snow Forest",
+                "Method": "Dungeon - DEES_SNOW_FOREST"
+            },
+            {
+                "Exit": "Graphic Pass",
+                "Method": "Dungeon - GRAPHIC_PASS"
+            },
+            {
+                "Exit": "Naasne Volcano Depths",
+                "Method": "Dungeon - NAASNE_VOLCANO_DEPTHS"
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Virtua Forest",
+        "DungeonID": 1,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Monster Cave",
+        "DungeonID": 2,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "West Wind Valley",
+        "DungeonID": 3,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Thelad Sanctuary",
+        "DungeonID": 5,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Avenir Storage No.3",
+        "DungeonID": 6,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "MS Mountain",
+        "DungeonID": 8,
+        "Connections": [
+            {
+                "Exit": "MS Mountain Peak",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Marubaco Forest",
+        "DungeonID": 9,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Halo Mountain",
+        "DungeonID": 10,
+        "Connections": [
+            {
+                "Exit": "Halo Mountain Peak",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Halo Mountain Peak",
+        "DungeonID": 11,
+        "Connections": [
+            {
+                "Exit": "Halo Mountain",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Lowee Snowfield",
+        "DungeonID": 12,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Avenir Storage No.4",
+        "DungeonID": 13,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Hyrarule Snowfield",
+        "DungeonID": 14,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Stella Plains",
+        "DungeonID": 15,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Soulsac Cave",
+        "DungeonID": 16,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Fantasy Zone",
+        "DungeonID": 17,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Neo-Geofront",
+        "DungeonID": 18,
+        "Connections": [
+            {
+                "Exit": "Neo-Geofront Depths",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Neo-Geofront Depths",
+        "DungeonID": 19,
+        "Connections": [
+            {
+                "Exit": "Neo-Geofront",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Factory No.459",
+        "DungeonID": 20,
+        "Connections": [
+            {
+                "Exit": "Factory No.459 Depths",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Factory No.459 Depths",
+        "DungeonID": 21,
+        "Connections": [
+            {
+                "Exit": "Factory No.459",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "M-Frontier Cave",
+        "DungeonID": 22,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Gheytz Forest",
+        "DungeonID": 23,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Road to Celestia",
+        "DungeonID": 25,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "MS Mountain Peak",
+        "DungeonID": 26,
+        "Connections": [
+            {
+                "Exit": "MS Mountain",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Zeca Ruins No.1",
+        "DungeonID": 101,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Mechtro Factory",
+        "DungeonID": 102,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Ortan Fields",
+        "DungeonID": 103,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Toh-Kiden Cave",
+        "DungeonID": 104,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Gravidaze Ruins",
+        "DungeonID": 106,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Gunbreak Underground Cavern",
+        "DungeonID": 107,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Duty Space",
+        "DungeonID": 109,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Donkong Ruins",
+        "DungeonID": 110,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Naasne Volcano",
+        "DungeonID": 112,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Millenium Labryinth",
+        "DungeonID": 113,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Kinest Range",
+        "DungeonID": 114,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Yukawa Ruins",
+        "DungeonID": 116,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Adjiten Forest Pass",
+        "DungeonID": 117,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Uwii Ruins",
+        "DungeonID": 118,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Zeca Ruins No.2",
+        "DungeonID": 120,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Dees Snow Forest",
+        "DungeonID": 121,
+        "Connections": [],
+        "DLC": 0
+    },
+    {
+        "Name": "Graphic Pass",
+        "DungeonID": 123,
+        "Connections": [
+            {
+                "Exit": "Graphic Pass Peak",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Graphic Pass Peak",
+        "DungeonID": 124,
+        "Connections": [
+            {
+                "Exit": "Graphic Pass",
+                "Method": ""
+            }
+        ],
+        "DLC": 0
+    },
+    {
+        "Name": "Naasne Volcano Depths",
+        "DungeonID": 128,
+        "Connections": [],
+        "DLC": 0
+    }
+]

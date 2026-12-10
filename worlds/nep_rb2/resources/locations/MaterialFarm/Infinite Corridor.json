@@ -1,0 +1,317 @@
+[
+    {
+        "Item": "FARM_CREST_STONE",
+        "LocationName": "Farm Gatherspot 1 in Infinite Corridor ItemID:721",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in Infinite Corridor ItemID:727",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JAPANESE_TASTE",
+        "LocationName": "Farm Gatherspot 1 in Infinite Corridor ItemID:4214",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 2 in Infinite Corridor ItemID:728",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CREST_STONE",
+        "LocationName": "Farm Gatherspot 2 in Infinite Corridor ItemID:721",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_KILLER_AIM",
+        "LocationName": "Farm Gatherspot 2 in Infinite Corridor ItemID:4255",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 3 in Infinite Corridor ItemID:727",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GAEA_STONE",
+        "LocationName": "Farm Gatherspot 3 in Infinite Corridor ItemID:722",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DRILL",
+        "LocationName": "Farm Gatherspot 3 in Infinite Corridor ItemID:4283",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GAEA_STONE",
+        "LocationName": "Farm Gatherspot 4 in Infinite Corridor ItemID:722",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 4 in Infinite Corridor ItemID:727",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MO",
+        "LocationName": "Farm Gatherspot 4 in Infinite Corridor ItemID:4154",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CREST_STONE",
+        "LocationName": "Farm Gatherspot 5 in Infinite Corridor ItemID:721",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 5 in Infinite Corridor ItemID:728",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIGHTING",
+        "LocationName": "Farm Gatherspot 5 in Infinite Corridor ItemID:4148",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CREST_STONE",
+        "LocationName": "[Change Items] Farm Gather 1 in Infinite Corridor ItemID:721",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JAPANESE_TASTE",
+        "LocationName": "[Change Items] Farm Gather 1 in Infinite Corridor ItemID:4214",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GAEA_STONE",
+        "LocationName": "[Change Items] Farm Gather 2 in Infinite Corridor ItemID:722",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_KILLER_AIM",
+        "LocationName": "[Change Items] Farm Gather 2 in Infinite Corridor ItemID:4255",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "[Change Items] Farm Gather 3 in Infinite Corridor ItemID:728",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DRILL",
+        "LocationName": "[Change Items] Farm Gather 3 in Infinite Corridor ItemID:4283",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "[Change Items] Farm Gather 4 in Infinite Corridor ItemID:727",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MO",
+        "LocationName": "[Change Items] Farm Gather 4 in Infinite Corridor ItemID:4154",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GAEA_STONE",
+        "LocationName": "[Change Items] Farm Gather 5 in Infinite Corridor ItemID:722",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIGHTING",
+        "LocationName": "[Change Items] Farm Gather 5 in Infinite Corridor ItemID:4148",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 27 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

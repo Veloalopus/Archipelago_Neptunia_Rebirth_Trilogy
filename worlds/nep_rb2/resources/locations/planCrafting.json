@@ -1,0 +1,15 @@
+[
+    {
+        "Item": "CRAFT_NEP_BULL",
+        "LocationName": "Crafting - Nep Bull",
+        "Region": ["Plan"],
+        "Requirement": [
+            {
+                "Method": "Item Plan PLAN_NEP_BULL && Material HERB && Material DOGOO_JELLY && Material YELLOW_PETAL"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

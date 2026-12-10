@@ -1,0 +1,306 @@
+[
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 1 in Atari Marsh ItemID:723",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SYMBOL_ENCOUNTER",
+        "LocationName": "Farm Gatherspot 1 in Atari Marsh ItemID:4219",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 2 in Atari Marsh ItemID:702",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 2 in Atari Marsh ItemID:723",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BURNIN_MOE",
+        "LocationName": "Farm Gatherspot 2 in Atari Marsh ItemID:4171",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 3 in Atari Marsh ItemID:703",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MATANGOS_SPORES",
+        "LocationName": "Farm Gatherspot 3 in Atari Marsh ItemID:872",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BASEBALL",
+        "LocationName": "Farm Gatherspot 3 in Atari Marsh ItemID:4120",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 4 in Atari Marsh ItemID:723",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 4 in Atari Marsh ItemID:703",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LAUNCH",
+        "LocationName": "Farm Gatherspot 4 in Atari Marsh ItemID:4232",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 5 in Atari Marsh ItemID:702",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "Farm Gatherspot 5 in Atari Marsh ItemID:704",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CONSOLE_PACK_IN",
+        "LocationName": "Farm Gatherspot 5 in Atari Marsh ItemID:4262",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MATANGOS_SPORES",
+        "LocationName": "[Change Items] Farm Gather 1 in Atari Marsh ItemID:872",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SYMBOL_ENCOUNTER",
+        "LocationName": "[Change Items] Farm Gather 1 in Atari Marsh ItemID:4219",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "[Change Items] Farm Gather 2 in Atari Marsh ItemID:704",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BURNIN_MOE",
+        "LocationName": "[Change Items] Farm Gather 2 in Atari Marsh ItemID:4171",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HELMET",
+        "LocationName": "[Change Items] Farm Gather 3 in Atari Marsh ItemID:833",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BASEBALL",
+        "LocationName": "[Change Items] Farm Gather 3 in Atari Marsh ItemID:4120",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "[Change Items] Farm Gather 4 in Atari Marsh ItemID:704",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LAUNCH",
+        "LocationName": "[Change Items] Farm Gather 4 in Atari Marsh ItemID:4232",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEOWVADER_WHISKER",
+        "LocationName": "[Change Items] Farm Gather 5 in Atari Marsh ItemID:824",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CONSOLE_PACK_IN",
+        "LocationName": "[Change Items] Farm Gather 5 in Atari Marsh ItemID:4262",
+        "Region": [
+            "Atari Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 18 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

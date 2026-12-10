@@ -1,0 +1,317 @@
+[
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 1 in Hellfire Hollow ItemID:723",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILVER_ORE",
+        "LocationName": "Farm Gatherspot 1 in Hellfire Hollow ItemID:708",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CANT_GRIND",
+        "LocationName": "Farm Gatherspot 1 in Hellfire Hollow ItemID:4271",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIMSON_STONE",
+        "LocationName": "Farm Gatherspot 2 in Hellfire Hollow ItemID:712",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIERODITE",
+        "LocationName": "Farm Gatherspot 2 in Hellfire Hollow ItemID:713",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ALL_ATTACKS",
+        "LocationName": "Farm Gatherspot 2 in Hellfire Hollow ItemID:4215",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 3 in Hellfire Hollow ItemID:723",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILVER_ORE",
+        "LocationName": "Farm Gatherspot 3 in Hellfire Hollow ItemID:708",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STAGE_EDITOR",
+        "LocationName": "Farm Gatherspot 3 in Hellfire Hollow ItemID:4195",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILVER_ORE",
+        "LocationName": "Farm Gatherspot 4 in Hellfire Hollow ItemID:708",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 4 in Hellfire Hollow ItemID:723",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIME_ACTION",
+        "LocationName": "Farm Gatherspot 4 in Hellfire Hollow ItemID:4149",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIMSON_STONE",
+        "LocationName": "Farm Gatherspot 5 in Hellfire Hollow ItemID:712",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ORICHALCUM",
+        "LocationName": "Farm Gatherspot 5 in Hellfire Hollow ItemID:710",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAIDEN_GAME",
+        "LocationName": "Farm Gatherspot 5 in Hellfire Hollow ItemID:4124",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIMSON_STONE",
+        "LocationName": "[Change Items] Farm Gather 1 in Hellfire Hollow ItemID:712",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CANT_GRIND",
+        "LocationName": "[Change Items] Farm Gather 1 in Hellfire Hollow ItemID:4271",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ORICHALCUM",
+        "LocationName": "[Change Items] Farm Gather 2 in Hellfire Hollow ItemID:710",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ALL_ATTACKS",
+        "LocationName": "[Change Items] Farm Gather 2 in Hellfire Hollow ItemID:4215",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIERODITE",
+        "LocationName": "[Change Items] Farm Gather 3 in Hellfire Hollow ItemID:713",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STAGE_EDITOR",
+        "LocationName": "[Change Items] Farm Gather 3 in Hellfire Hollow ItemID:4195",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIMSON_STONE",
+        "LocationName": "[Change Items] Farm Gather 4 in Hellfire Hollow ItemID:712",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIME_ACTION",
+        "LocationName": "[Change Items] Farm Gather 4 in Hellfire Hollow ItemID:4149",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIERODITE",
+        "LocationName": "[Change Items] Farm Gather 5 in Hellfire Hollow ItemID:713",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAIDEN_GAME",
+        "LocationName": "[Change Items] Farm Gather 5 in Hellfire Hollow ItemID:4124",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 33 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

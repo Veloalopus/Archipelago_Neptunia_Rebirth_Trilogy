@@ -1,0 +1,359 @@
+[
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 1 in Lowee Global Expo - East ItemID:729",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ICE_STONE",
+        "LocationName": "Farm Gatherspot 1 in Lowee Global Expo - East ItemID:714",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GOLF",
+        "LocationName": "Farm Gatherspot 1 in Lowee Global Expo - East ItemID:4117",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ICE_STONE",
+        "LocationName": "Farm Gatherspot 2 in Lowee Global Expo - East ItemID:714",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 2 in Lowee Global Expo - East ItemID:701",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WESTERN_GAME",
+        "LocationName": "Farm Gatherspot 2 in Lowee Global Expo - East ItemID:4209",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 3 in Lowee Global Expo - East ItemID:701",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ICE_STONE",
+        "LocationName": "Farm Gatherspot 3 in Lowee Global Expo - East ItemID:714",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WAHAHAHAHA",
+        "LocationName": "Farm Gatherspot 3 in Lowee Global Expo - East ItemID:4243",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ICE_STONE",
+        "LocationName": "Farm Gatherspot 4 in Lowee Global Expo - East ItemID:714",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 4 in Lowee Global Expo - East ItemID:729",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OPEN_ENDED",
+        "LocationName": "Farm Gatherspot 4 in Lowee Global Expo - East ItemID:4269",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PURPLE_BLOCK",
+        "LocationName": "[Change Items] Farm Gather 1 in Lowee Global Expo - East ItemID:838",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GOLF",
+        "LocationName": "[Change Items] Farm Gather 1 in Lowee Global Expo - East ItemID:4117",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DOT_EARS",
+        "LocationName": "[Change Items] Farm Gather 2 in Lowee Global Expo - East ItemID:826",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WESTERN_GAME",
+        "LocationName": "[Change Items] Farm Gather 2 in Lowee Global Expo - East ItemID:4209",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_KUPOKITTY_CLAWS",
+        "LocationName": "[Change Items] Farm Gather 3 in Lowee Global Expo - East ItemID:926",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WAHAHAHAHA",
+        "LocationName": "[Change Items] Farm Gather 3 in Lowee Global Expo - East ItemID:4243",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ICE_STONE",
+        "LocationName": "[Change Items] Farm Gather 4 in Lowee Global Expo - East ItemID:714",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OPEN_ENDED",
+        "LocationName": "[Change Items] Farm Gather 4 in Lowee Global Expo - East ItemID:4269",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NOVEL",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Lowee Global Expo - East ItemID:4122",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YANDERE",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Lowee Global Expo - East ItemID:4167",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLACK_BOX_SET",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Lowee Global Expo - East ItemID:889",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DL_ONLY",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Lowee Global Expo - East ItemID:4229",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CAT_WHISKER",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Lowee Global Expo - East ItemID:928",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HOVER_MOVEMENT",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Lowee Global Expo - East ItemID:4213",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ICE_SKELETON",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Lowee Global Expo - East ItemID:936",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 8 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

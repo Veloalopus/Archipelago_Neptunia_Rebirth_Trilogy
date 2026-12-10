@@ -1,9 +1,9 @@
 import logging
+import json
 import os
 import pkgutil
 import typing
 import settings
-from .items import dungeonItemList, filler_items, useful_items,characterItemList, enemyDungeonList
 from typing import Set, Dict, Any, Callable, Optional
 
 from BaseClasses import CollectionState, Region
@@ -11,13 +11,12 @@ from worlds.AutoWorld import World
 from worlds.LauncherComponents import Component, Type, components, launch_subprocess
 from Options import Option
 
-from .items import NepRb2Item, item_data, allItemData,apCharacterItemBaseID,eventItemList
-from .locations import NepRb2Location
+from .region import *
+from .items import NepRb2Item, item_table,progressiveGear
+from .region import loadLocations,Nep2RegionDeft
 from .options import NepRb2Options
-from .locations import all_locations, gathers, location_table
-from .names import ItemNames,progressiveGear
-from .Regions import Nep2RegionDef
-from .Rules import *
+from .names import ItemNames
+from .globals import ApNamesToRule
 
 
 class NepRb2World(World):
@@ -27,118 +26,82 @@ class NepRb2World(World):
     ut_can_gen_without_yaml = True
     options: NepRb2Options
     options_dataclass = NepRb2Options
-    location_name_to_id = {loc_data.name: loc_data.id for loc_data in all_locations}
+    location_name_to_id = {loc_data["LocationName"]: loc_data["LocationID"] for loc_data in loadLocations if loc_data["LocationID"] != 0}
 
-    item_name_to_id = {name: data.code for name, data in allItemData.items()}
+    item_name_to_id = {name: data.code for name, data in item_table.items()}
     item_pool: list[NepRb2Item] = []
 
     disabled_locations = Set[str]
+    def __init__(self, multiworld, player):
+        super().__init__(multiworld, player)
+        self.item_quantities = {name: 0 for name, data in item_table.items()}
 
     def create_item(self, name:str) -> NepRb2Item:
-        return NepRb2Item(name, allItemData[name].type, allItemData[name].code, self.player)
+        if name in item_table:
+            return NepRb2Item(name, item_table[name].classification, item_table[name].code, self.player)
+        name = ItemNames.healing_grass
+        return NepRb2Item(name, item_table[name].classification, item_table[name].code, self.player)
     
 
     def create_regions(self) -> None:
         self.disabled_locations = set()
+        a = Nep2RegionDeft(self.multiworld,self.player,self.options)
+        a.set_regions()
+        a.connect_regions()
+        a.set_locations()
         # Create
-        devin = Nep2RegionDef(self.multiworld,self.player,self.options)
-        devin.setup_regions()
-        devin.setup_dungeon_entrace()
-        devin.setup_locations()
-        set_win_condition(self)
+        #devin = Nep2RegionDef(self.multiworld,self.player,self.options)
+        #devin.setup_regions()
+        #devin.setup_dungeon_entrace()
+        #devin.setup_locations()
+        #set_win_condition(self)
+        #self.createJsonFiles()
 
     def create_items(self) -> None:
         item_pool= []
         item_pool.append(self.create_item(ItemNames.key_old_sword))
-        for QuestName in enemyDungeonList.keys():
-            item_pool.append(self.create_item(QuestName))
-        for DungeonName in dungeonItemList.keys():
-            if DungeonName == "Dungeon Unlock - Virtua Forest":
-                self.multiworld.push_precollected(self.create_item(DungeonName)) # nvm i lied
-            else:
-                item_pool.append(self.create_item(DungeonName))
-        for cg in eventItemList.keys():
-            item_pool.append(self.create_item(cg))
-            
-        if self.options.random_character.value > 0:
-            starting_character = self.random.choice(list(characterItemList.keys()))
-        else:
-            starting_character = CharacterNames.nepgear
-        self.multiworld.push_precollected(self.create_item(starting_character))
-        self.starting_character = characterItemList[starting_character].code - apCharacterItemBaseID
 
-        for CharacterName in characterItemList.keys():
-            if starting_character == CharacterName: continue
-            item_pool.append(self.create_item(CharacterName))
-            
-        for i in range(0,6):
-            item_pool.append(self.create_item(progressiveGear.nepgear_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.IF_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.compa_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.red_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.broccoli_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.fivepb_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.cave_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.falcom_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.neptune_progressive_gear))
-        for i in range(0,5):
-            item_pool.append(self.create_item(progressiveGear.noire_progressive_gear))
-        for i in range(0,5):
-            item_pool.append(self.create_item(progressiveGear.blanc_progressive_gear))
-        for i in range(0,5):
-            item_pool.append(self.create_item(progressiveGear.vert_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.marvy_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.cyberconnect2_progressive_gear))
-        for i in range(0,4):
-            item_pool.append(self.create_item(progressiveGear.tekken_progressive_gear))
-        for i in range(0,6):
-            item_pool.append(self.create_item(progressiveGear.uni_progressive_gear))
-        for i in range(0,6):
-            item_pool.append(self.create_item(progressiveGear.rom_progressive_gear))
-        for i in range(0,6):
-            item_pool.append(self.create_item(progressiveGear.ram_progressive_gear))
-        for i in range(0,5):
-            item_pool.append(self.create_item(progressiveGear.progressive_armor))
+        for name, data in item_table.items():
+            self.item_quantities[name] = data.default_quantity
+
+        if self.options.random_character.value > 0:
+            self.starting_character = self.random.choice(list(ApNamesToRule["Character"].keys()))
+        else:
+            self.starting_character = "Character - Nepgear"
+        del self.item_quantities[self.starting_character]
+        self.multiworld.push_precollected(self.create_item(self.starting_character))
+        self.multiworld.push_precollected(self.create_item("Dungeon - Virtua Forest"))
 
         numbersOfItemsInTheGame = len(self.multiworld.get_unfilled_locations(self.player))
-        itemCreated = []
+
+        for item,quantity in self.item_quantities.items():
+            item_pool += [self.create_item(item) for _ in range(0, quantity)]
+
         while numbersOfItemsInTheGame > len(item_pool):
-            if self.random.randrange(0,100) > 55:
-                item = useful_items[self.random.randrange(0,len(useful_items))]
-                if allItemData[item].unique and item in itemCreated:
-                    continue
-                itemCreated.append(item)
-                item_pool.append(self.create_item(item))
-            else:
-                item = filler_items[self.random.randrange(0,len(filler_items))]
-                if allItemData[item].unique and item in itemCreated:
-                    continue
-                itemCreated.append(item)
-                item_pool.append(self.create_item(item))
+            chosen = self.random.choice(list(self.item_quantities.items()))
+            if item_table[chosen[0]].max_quantity <= chosen[1]:
+                del self.item_quantities[chosen[0]]
+                continue
+            self.item_quantities[chosen[0]] += 1
+            item_pool.append(self.create_item(chosen[0]))
+
         self.multiworld.itempool += item_pool
 
+    def set_rules(self) -> None:
+        """
+        Set remaining rules (for now this is just the win condition). 
+        """
+        self.multiworld.completion_condition[self.player] = \
+            lambda state: state.has("VICTORY",self.player)
+        
     def get_filler_item_name(self) -> str:
         return
     
-    def set_rules(self) -> None:
-
-        return
-    #Its gotten worse somehow lol
-
     def fill_slot_data(self) -> dict:
         return {
-            "start_character":self.starting_character,
             "options":self.options.get_options(),
+            "gear_progression":progressiveGear,
+            "start_character":ApNamesToRule["Character"][self.starting_character]["ID"]
         }
     @staticmethod
     def interpret_slot_data(slot_data: dict[str, Any]) -> dict[str, Any]:

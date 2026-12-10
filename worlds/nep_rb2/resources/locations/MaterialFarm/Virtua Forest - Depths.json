@@ -1,0 +1,437 @@
+[
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 1 in Virtua Forest - Depths ItemID:702",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 1 in Virtua Forest - Depths ItemID:717",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RPG",
+        "LocationName": "Farm Gatherspot 1 in Virtua Forest - Depths ItemID:4106",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 2 in Virtua Forest - Depths ItemID:717",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FUNGUSS_SPORES",
+        "LocationName": "Farm Gatherspot 2 in Virtua Forest - Depths ItemID:871",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JUMP",
+        "LocationName": "Farm Gatherspot 2 in Virtua Forest - Depths ItemID:4202",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 3 in Virtua Forest - Depths ItemID:723",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 3 in Virtua Forest - Depths ItemID:717",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IDOL",
+        "LocationName": "Farm Gatherspot 3 in Virtua Forest - Depths ItemID:4157",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 4 in Virtua Forest - Depths ItemID:701",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 4 in Virtua Forest - Depths ItemID:702",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RIPPED_MACHO",
+        "LocationName": "Farm Gatherspot 4 in Virtua Forest - Depths ItemID:4178",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 5 in Virtua Forest - Depths ItemID:702",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 5 in Virtua Forest - Depths ItemID:701",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SIMULATION",
+        "LocationName": "Farm Gatherspot 5 in Virtua Forest - Depths ItemID:4141",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "[Change Items] Farm Gather 1 in Virtua Forest - Depths ItemID:702",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RPG",
+        "LocationName": "[Change Items] Farm Gather 1 in Virtua Forest - Depths ItemID:4106",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PIRANHA_PETAL",
+        "LocationName": "[Change Items] Farm Gather 2 in Virtua Forest - Depths ItemID:876",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JUMP",
+        "LocationName": "[Change Items] Farm Gather 2 in Virtua Forest - Depths ItemID:4202",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HOININ_TENTACLES",
+        "LocationName": "[Change Items] Farm Gather 3 in Virtua Forest - Depths ItemID:925",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IDOL",
+        "LocationName": "[Change Items] Farm Gather 3 in Virtua Forest - Depths ItemID:4157",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "[Change Items] Farm Gather 4 in Virtua Forest - Depths ItemID:717",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RIPPED_MACHO",
+        "LocationName": "[Change Items] Farm Gather 4 in Virtua Forest - Depths ItemID:4178",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPIDER_WEB",
+        "LocationName": "[Change Items] Farm Gather 5 in Virtua Forest - Depths ItemID:919",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SIMULATION",
+        "LocationName": "[Change Items] Farm Gather 5 in Virtua Forest - Depths ItemID:4141",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TRUE_STORY_BRO",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Virtua Forest - Depths ItemID:4261",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JAPANESE_TASTE",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Virtua Forest - Depths ItemID:4214",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RAINBOW_WING",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Virtua Forest - Depths ItemID:945",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SCI_FI",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Virtua Forest - Depths ItemID:4199",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHOOTING_RPG",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Virtua Forest - Depths ItemID:4107",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGICAL_FRAGMENT",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Virtua Forest - Depths ItemID:946",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BIG_ONLINE",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in Virtua Forest - Depths ItemID:4233",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MYSTERIOUS_RED_BALL",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in Virtua Forest - Depths ItemID:947",
+        "Region": [
+            "Virtua Forest - Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 3 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

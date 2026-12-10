@@ -1,0 +1,852 @@
+[
+    {
+        "Name": "NEPTUNE",
+        "DisplayName": "Neptune - Progressive Weapons",
+        "Default_Quantity": 5,
+        "Maximum_Quantity": 5,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 1,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            275,
+            550,
+            900,
+            1150,
+            1500,
+            2200
+        ],
+        "Gear": [
+            [
+                "WOODEN_SWORD"
+            ],
+            [
+                "BASTARD_SWORD"
+            ],
+            [
+                "CLAIOMH_SOLAIS"
+            ],
+            [
+                "EXCALIBUR"
+            ],
+            [
+                "AIRGEATLAMH"
+            ],
+            [
+                "KIRYU_SWORD"
+            ]
+        ]
+    },
+    {
+        "Name": "NEPGEAR",
+        "DisplayName": "Nepgear - Progressive Weapons",
+        "Default_Quantity": 6,
+        "Maximum_Quantity": 6,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 6,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            50,
+            400,
+            750,
+            1050,
+            1250,
+            1950,
+            2350
+        ],
+        "Gear": [
+            [
+                "BEAM_SABER"
+            ],
+            [
+                "GRAMBLAZE"
+            ],
+            [
+                "SCHWERTGEWEHR"
+            ],
+            [
+                "GEHABURN"
+            ],
+            [
+                "HYPER_BEAM_SABER"
+            ],
+            [
+                "HEISEN_SLAY"
+            ],
+            [
+                "SHARE_BLADE"
+            ]
+        ]
+    },
+    {
+        "Name": "NOIRE",
+        "DisplayName": "Noire - Progressive Weapons",
+        "Default_Quantity": 5,
+        "Maximum_Quantity": 5,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 3,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            275,
+            550,
+            900,
+            1150,
+            1500,
+            2200
+        ],
+        "Gear": [
+            [
+                "SHORT_SWORD"
+            ],
+            [
+                "RAPIER"
+            ],
+            [
+                "MAIL_BREAKER"
+            ],
+            [
+                "PHANTOM_BLADE"
+            ],
+            [
+                "ELYSDEON"
+            ],
+            [
+                "CALIBURN"
+            ]
+        ]
+    },
+    {
+        "Name": "BLANC",
+        "DisplayName": "Blanc - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 4,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            275,
+            550,
+            900,
+            1150,
+            1500,
+            2200
+        ],
+        "Gear": [
+            [
+                "HAMMER"
+            ],
+            [
+                "HEAVY_HAMMER"
+            ],
+            [
+                "MJOLLNIR"
+            ],
+            [
+                "THE_MEDIATOR"
+            ],
+            [
+                "PLANET_CRUSHER"
+            ],
+            [
+                "CPU_CRUSHER"
+            ]
+        ]
+    },
+    {
+        "Name": "VERT",
+        "DisplayName": "Vert - Progressive Weapons",
+        "Default_Quantity": 5,
+        "Maximum_Quantity": 5,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 5,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            275,
+            550,
+            900,
+            1150,
+            1500,
+            2200
+        ],
+        "Gear": [
+            [
+                "PIKE"
+            ],
+            [
+                "JAVELIN"
+            ],
+            [
+                "HALBERD"
+            ],
+            [
+                "IRON_LANCE"
+            ],
+            [
+                "SWORD_LANCE"
+            ],
+            [
+                "GUNGNIR"
+            ]
+        ]
+    },
+    {
+        "Name": "UNI",
+        "DisplayName": "Uni - Progressive Weapons",
+        "Default_Quantity": 6,
+        "Maximum_Quantity": 6,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 8,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            50,
+            400,
+            750,
+            1050,
+            1250,
+            1950,
+            2350
+        ],
+        "Gear": [
+            [
+                "RIFLE"
+            ],
+            [
+                "SNIPER_RIFLE"
+            ],
+            [
+                "VIBRANT_BLUE"
+            ],
+            [
+                "HUNTING_MODEL"
+            ],
+            [
+                "BLACKRAIN"
+            ],
+            [
+                "RED_RADIANCE"
+            ],
+            [
+                "LINEAR_RAILGUN"
+            ]
+        ]
+    },
+    {
+        "Name": "ROM",
+        "DisplayName": "Rom - Progressive Weapons",
+        "Default_Quantity": 6,
+        "Maximum_Quantity": 6,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 9,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            350,
+            750,
+            950,
+            1300,
+            1800,
+            2200
+        ],
+        "Gear": [
+            [
+                "WHITE"
+            ],
+            [
+                "YELLOW"
+            ],
+            [
+                "MAGENTA_WAND"
+            ],
+            [
+                "BLUE_WAND"
+            ],
+            [
+                "BLACK_WAND_2"
+            ],
+            [
+                "BROWN"
+            ],
+            [
+                "MELEE_PENCIL_G"
+            ]
+        ]
+    },
+    {
+        "Name": "RAM",
+        "DisplayName": "Ram - Progressive Weapons",
+        "Default_Quantity": 6,
+        "Maximum_Quantity": 6,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 10,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            350,
+            750,
+            950,
+            1300,
+            1800,
+            2200
+        ],
+        "Gear": [
+            [
+                "NATURAL_WHITE"
+            ],
+            [
+                "GRAY_ROD"
+            ],
+            [
+                "GREEN_ROD"
+            ],
+            [
+                "YELLOW_STAFF"
+            ],
+            [
+                "BLACK_STAFF"
+            ],
+            [
+                "CLASSIC_BROWN"
+            ],
+            [
+                "METAL_DOGOO_PENCIL"
+            ]
+        ]
+    },
+    {
+        "Name": "IF",
+        "DisplayName": "IF - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 11,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "QATAR"
+            ],
+            [
+                "ASSASSIN_BLADE"
+            ],
+            [
+                "TRUE_FREAK_DIAMOND"
+            ],
+            [
+                "DUAL_BLADE_NEPTUNE"
+            ],
+            [
+                "KINGS_CLAW"
+            ]
+        ]
+    },
+    {
+        "Name": "COMPA",
+        "DisplayName": "Compa - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 12,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "TEST_POTION"
+            ],
+            [
+                "ALKALOID"
+            ],
+            [
+                "TERATOXIN"
+            ],
+            [
+                "MYSTERIOUS_LIQUID"
+            ],
+            [
+                "MUTANT_BLOOD"
+            ]
+        ]
+    },
+    {
+        "Name": "RED",
+        "DisplayName": "Red - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 20,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "TOY_SET"
+            ],
+            [
+                "SILVER_TOY_SET"
+            ],
+            [
+                "BLESSED_TOY_SET"
+            ],
+            [
+                "GOLD_TOY_SET"
+            ],
+            [
+                "ROYAL_TOY_SET"
+            ]
+        ]
+    },
+    {
+        "Name": "BROCCOLI",
+        "DisplayName": "Broccoli - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 16,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "GEMA"
+            ],
+            [
+                "ANGRY_GEMA"
+            ],
+            [
+                "SAD_MAJIN_GAPPS"
+            ],
+            [
+                "CRYING_MAJIN_GAPPS"
+            ],
+            [
+                "LAUGHING_GEMA"
+            ]
+        ]
+    },
+    {
+        "Name": "FIVEPB",
+        "DisplayName": "FivePB - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 22,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "PLA_01_SL"
+            ],
+            [
+                "V_001_PK"
+            ],
+            [
+                "PB_600_RD"
+            ],
+            [
+                "RAS_02_PL"
+            ],
+            [
+                "V_000_BL"
+            ]
+        ]
+    },
+    {
+        "Name": "CAVE",
+        "DisplayName": "Cave - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 21,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "SCISSORS"
+            ],
+            [
+                "FEATHER_SWORD"
+            ],
+            [
+                "ANGEL_FEATHER"
+            ],
+            [
+                "JILBALARD"
+            ],
+            [
+                "BLACKWIND"
+            ]
+        ]
+    },
+    {
+        "Name": "FALCOM",
+        "DisplayName": "Falcom - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 13,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "DRAGONSLAYER"
+            ],
+            [
+                "SILVERFANG_SWORD"
+            ],
+            [
+                "BRANDISH"
+            ],
+            [
+                "GRAND_DRAGONSLAYER"
+            ],
+            [
+                "DEATH_DRAGONSLAYER"
+            ]
+        ]
+    },
+    {
+        "Name": "CYBERCONNECT2",
+        "DisplayName": "CyberConnect2 - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 15,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "CYBER_EDGE"
+            ],
+            [
+                "TWIN_AZURES"
+            ],
+            [
+                "TWIN_PURGATORY"
+            ],
+            [
+                "MAGICAL_TWINS"
+            ],
+            [
+                "MAGIC_BLOOD_TWINS"
+            ]
+        ]
+    },
+    {
+        "Name": "MARVY",
+        "DisplayName": "Marvy - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 17,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "NINJA_SWORD"
+            ],
+            [
+                "KURA"
+            ],
+            [
+                "KURENAI"
+            ],
+            [
+                "HEBI"
+            ],
+            [
+                "YUUGA"
+            ]
+        ]
+    },
+    {
+        "Name": "TEKKEN",
+        "DisplayName": "Tekken - Progressive Weapons",
+        "Default_Quantity": 4,
+        "Maximum_Quantity": 4,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 18,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            200,
+            400,
+            750,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "BRAWL_KARATE"
+            ],
+            [
+                "B_K_1ST_DAN"
+            ],
+            [
+                "B_K_TEACHER"
+            ],
+            [
+                "B_K_TEKKEN_DEITY"
+            ],
+            [
+                "B_K_TRUE_DEITY"
+            ]
+        ]
+    },
+    {
+        "Name": "KEI",
+        "DisplayName": "Kei - Progressive Weapons",
+        "Default_Quantity": 3,
+        "Maximum_Quantity": 3,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 23,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            550,
+            900,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "SHORT_BLADE"
+            ],
+            [
+                "JEWEL_SWORD"
+            ],
+            [
+                "SUPERIOR_BLADE"
+            ],
+            [
+                "GATE_KEEPER_ALPHA"
+            ]
+        ]
+    },
+    {
+        "Name": "HISTOIRE",
+        "DisplayName": "Histoire - Progressive Weapons",
+        "Default_Quantity": 3,
+        "Maximum_Quantity": 3,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 19,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            550,
+            900,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "HISTORY_TOME"
+            ],
+            [
+                "STRATEGY_GUIDE"
+            ],
+            [
+                "HARD_COVER"
+            ],
+            [
+                "HISTOIRE"
+            ]
+        ]
+    },
+    {
+        "Name": "CHIKA",
+        "DisplayName": "Chika - Progressive Weapons",
+        "Default_Quantity": 3,
+        "Maximum_Quantity": 3,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 25,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            550,
+            900,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "LIGHT_SPEAR"
+            ],
+            [
+                "GLORIOUS_SPEAR"
+            ],
+            [
+                "ARCADE_SPEAR"
+            ],
+            [
+                "ELITE_SPEAR"
+            ]
+        ]
+    },
+    {
+        "Name": "MINA",
+        "DisplayName": "Mina - Progressive Weapons",
+        "Default_Quantity": 3,
+        "Maximum_Quantity": 3,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 24,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [
+            550,
+            900,
+            1250,
+            2250
+        ],
+        "Gear": [
+            [
+                "LIGHT_STAFF"
+            ],
+            [
+                "COMPACT_WAND"
+            ],
+            [
+                "THREE_D_WAND"
+            ],
+            [
+                "STAR_ROD"
+            ]
+        ]
+    },
+    {
+        "Name": "ARMOR",
+        "DisplayName": "Progressive Armor",
+        "Default_Quantity": 5,
+        "Maximum_Quantity": 5,
+        "Classification": "progression",
+        "Weight": 100,
+        "ID": 26,
+        "Group": "ProgressiveGear",
+        "DLC": 0,
+        "Power": [100,500,1100,1450,17450,2350],
+        "Gear": [
+            [
+                "STEEL_BRACELET",
+                "STEEL_ARMLET"
+            ],
+            [
+                "STUDDED_BRACELET",
+                "STUDDED_ARMLET"
+            ],
+            [
+                "HADES_BANGLE",
+                "PEARL_BRACELET",
+                "PEARL_ARMLET"
+            ],
+            [
+                "ARCHEBANGLE",
+                "ARCHEARMLET",
+                "GODDESS_BANGLE"
+            ],
+            [
+                "V_CRYSTAL",
+                "HUNTERS_CHARM",
+                "BLAZE_EMBLEM",
+                "TRIANGLE_FORCE",
+                "MONKEY_BRACELET",
+                "WHITE_KITTY_STRAP",
+                "SHIITAKE_BRACELET",
+                "NUNCHUK_STRAP"
+            ],
+            [
+                "TRAPEZOHEDRON",
+                "CELESTIA_BANGLE",
+                "TRINITY_BANGLE",
+                "TWIN_BANGLE"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,317 @@
+[
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 1 in Atari Marsh Depths ItemID:707",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "Farm Gatherspot 1 in Atari Marsh Depths ItemID:704",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ZOMBIE",
+        "LocationName": "Farm Gatherspot 1 in Atari Marsh Depths ItemID:4165",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 2 in Atari Marsh Depths ItemID:703",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILVER_ORE",
+        "LocationName": "Farm Gatherspot 2 in Atari Marsh Depths ItemID:708",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BEARDED_ITALIAN",
+        "LocationName": "Farm Gatherspot 2 in Atari Marsh Depths ItemID:4159",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 3 in Atari Marsh Depths ItemID:703",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILVER_ORE",
+        "LocationName": "Farm Gatherspot 3 in Atari Marsh Depths ItemID:708",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ALL_NIGHTER",
+        "LocationName": "Farm Gatherspot 3 in Atari Marsh Depths ItemID:4235",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 4 in Atari Marsh Depths ItemID:707",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 4 in Atari Marsh Depths ItemID:703",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_THE_HELLIS_ALLTHIS",
+        "LocationName": "Farm Gatherspot 4 in Atari Marsh Depths ItemID:4249",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 5 in Atari Marsh Depths ItemID:707",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 5 in Atari Marsh Depths ItemID:703",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NOVEL",
+        "LocationName": "Farm Gatherspot 5 in Atari Marsh Depths ItemID:4122",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WHITE_EARS",
+        "LocationName": "[Change Items] Farm Gather 1 in Atari Marsh Depths ItemID:827",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ZOMBIE",
+        "LocationName": "[Change Items] Farm Gather 1 in Atari Marsh Depths ItemID:4165",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_EGGPLANTER_PIT",
+        "LocationName": "[Change Items] Farm Gather 2 in Atari Marsh Depths ItemID:875",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BEARDED_ITALIAN",
+        "LocationName": "[Change Items] Farm Gather 2 in Atari Marsh Depths ItemID:4159",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VENOMOUS_SPIDER_WEB",
+        "LocationName": "[Change Items] Farm Gather 3 in Atari Marsh Depths ItemID:920",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ALL_NIGHTER",
+        "LocationName": "[Change Items] Farm Gather 3 in Atari Marsh Depths ItemID:4235",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "[Change Items] Farm Gather 4 in Atari Marsh Depths ItemID:704",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_THE_HELLIS_ALLTHIS",
+        "LocationName": "[Change Items] Farm Gather 4 in Atari Marsh Depths ItemID:4249",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "[Change Items] Farm Gather 5 in Atari Marsh Depths ItemID:704",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NOVEL",
+        "LocationName": "[Change Items] Farm Gather 5 in Atari Marsh Depths ItemID:4122",
+        "Region": [
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 19 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

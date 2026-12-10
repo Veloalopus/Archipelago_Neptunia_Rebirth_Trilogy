@@ -1,0 +1,317 @@
+[
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 1 in Gamindustri Graveyard ItemID:729",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILVER_ORE",
+        "LocationName": "Farm Gatherspot 1 in Gamindustri Graveyard ItemID:708",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_EMOTIONAL_GAME",
+        "LocationName": "Farm Gatherspot 1 in Gamindustri Graveyard ItemID:4208",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 2 in Gamindustri Graveyard ItemID:726",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DISC_SHARD",
+        "LocationName": "Farm Gatherspot 2 in Gamindustri Graveyard ItemID:877",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIDE_MARKET",
+        "LocationName": "Farm Gatherspot 2 in Gamindustri Graveyard ItemID:4254",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 3 in Gamindustri Graveyard ItemID:726",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 3 in Gamindustri Graveyard ItemID:727",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPECIAL_DLC_CODE",
+        "LocationName": "Farm Gatherspot 3 in Gamindustri Graveyard ItemID:4259",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 4 in Gamindustri Graveyard ItemID:729",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 4 in Gamindustri Graveyard ItemID:726",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SERIES",
+        "LocationName": "Farm Gatherspot 4 in Gamindustri Graveyard ItemID:4138",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILVER_ORE",
+        "LocationName": "Farm Gatherspot 5 in Gamindustri Graveyard ItemID:708",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 5 in Gamindustri Graveyard ItemID:727",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_KUUDERE",
+        "LocationName": "Farm Gatherspot 5 in Gamindustri Graveyard ItemID:4168",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DISC_SHARD",
+        "LocationName": "[Change Items] Farm Gather 1 in Gamindustri Graveyard ItemID:877",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_EMOTIONAL_GAME",
+        "LocationName": "[Change Items] Farm Gather 1 in Gamindustri Graveyard ItemID:4208",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VENOM_RIBBON",
+        "LocationName": "[Change Items] Farm Gather 2 in Gamindustri Graveyard ItemID:859",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIDE_MARKET",
+        "LocationName": "[Change Items] Farm Gather 2 in Gamindustri Graveyard ItemID:4254",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WRIGGLING_TAIL",
+        "LocationName": "[Change Items] Farm Gather 3 in Gamindustri Graveyard ItemID:828",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPECIAL_DLC_CODE",
+        "LocationName": "[Change Items] Farm Gather 3 in Gamindustri Graveyard ItemID:4259",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "[Change Items] Farm Gather 4 in Gamindustri Graveyard ItemID:727",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SERIES",
+        "LocationName": "[Change Items] Farm Gather 4 in Gamindustri Graveyard ItemID:4138",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VENOMOUS_CLOTH",
+        "LocationName": "[Change Items] Farm Gather 5 in Gamindustri Graveyard ItemID:852",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_KUUDERE",
+        "LocationName": "[Change Items] Farm Gather 5 in Gamindustri Graveyard ItemID:4168",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 20 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

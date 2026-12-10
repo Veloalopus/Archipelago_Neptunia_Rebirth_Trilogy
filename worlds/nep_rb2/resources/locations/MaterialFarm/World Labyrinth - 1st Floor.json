@@ -1,0 +1,359 @@
+[
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 1st Floor ItemID:726",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 1st Floor ItemID:706",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FAMOUS_VOICE",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 1st Floor ItemID:4248",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 1st Floor ItemID:706",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 1st Floor ItemID:707",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LINEAR",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 1st Floor ItemID:4268",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 1st Floor ItemID:729",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 1st Floor ItemID:726",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHOT",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 1st Floor ItemID:4203",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 1st Floor ItemID:707",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 1st Floor ItemID:726",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHOOTING_RPG",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 1st Floor ItemID:4107",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROUND_ANTENNA",
+        "LocationName": "[Change Items] Farm Gather 1 in World Labyrinth - 1st Floor ItemID:815",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FAMOUS_VOICE",
+        "LocationName": "[Change Items] Farm Gather 1 in World Labyrinth - 1st Floor ItemID:4248",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLUE_BLOCK",
+        "LocationName": "[Change Items] Farm Gather 2 in World Labyrinth - 1st Floor ItemID:839",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LINEAR",
+        "LocationName": "[Change Items] Farm Gather 2 in World Labyrinth - 1st Floor ItemID:4268",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "[Change Items] Farm Gather 3 in World Labyrinth - 1st Floor ItemID:707",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHOT",
+        "LocationName": "[Change Items] Farm Gather 3 in World Labyrinth - 1st Floor ItemID:4203",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TOKIMEKI",
+        "LocationName": "[Change Items] Farm Gather 4 in World Labyrinth - 1st Floor ItemID:887",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHOOTING_RPG",
+        "LocationName": "[Change Items] Farm Gather 4 in World Labyrinth - 1st Floor ItemID:4107",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HORROR",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in World Labyrinth - 1st Floor ItemID:4201",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HARD_MET_PIECE",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in World Labyrinth - 1st Floor ItemID:848",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HARDCORE_ORIENTED",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in World Labyrinth - 1st Floor ItemID:4237",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGICAL_CONTRACT",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in World Labyrinth - 1st Floor ItemID:949",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REMAKE",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in World Labyrinth - 1st Floor ItemID:4140",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MILLION_AIM",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in World Labyrinth - 1st Floor ItemID:4256",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CAT_PAW",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in World Labyrinth - 1st Floor ItemID:929",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 10 2"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

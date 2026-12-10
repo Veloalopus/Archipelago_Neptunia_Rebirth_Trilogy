@@ -1,0 +1,369 @@
+[
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 1 in Iris Field ItemID:701",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 1 in Iris Field ItemID:702",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SUPER_SECRET_MOVE",
+        "LocationName": "Farm Gatherspot 1 in Iris Field ItemID:4206",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 2 in Iris Field ItemID:723",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 2 in Iris Field ItemID:703",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TSUNDERE",
+        "LocationName": "Farm Gatherspot 2 in Iris Field ItemID:4166",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 3 in Iris Field ItemID:701",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 3 in Iris Field ItemID:703",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BUSINESS_SIM",
+        "LocationName": "Farm Gatherspot 3 in Iris Field ItemID:4145",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 4 in Iris Field ItemID:702",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RED_SEED",
+        "LocationName": "Farm Gatherspot 4 in Iris Field ItemID:868",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HAREM",
+        "LocationName": "Farm Gatherspot 4 in Iris Field ItemID:4282",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 5 in Iris Field ItemID:723",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 5 in Iris Field ItemID:702",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WAR",
+        "LocationName": "Farm Gatherspot 5 in Iris Field ItemID:4267",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 6 in Iris Field ItemID:702",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ALL_STAR",
+        "LocationName": "Farm Gatherspot 6 in Iris Field ItemID:4176",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "[Change Items] Farm Gather 1 in Iris Field ItemID:723",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SUPER_SECRET_MOVE",
+        "LocationName": "[Change Items] Farm Gather 1 in Iris Field ItemID:4206",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SOCCER_BALL",
+        "LocationName": "[Change Items] Farm Gather 2 in Iris Field ItemID:901",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TSUNDERE",
+        "LocationName": "[Change Items] Farm Gather 2 in Iris Field ItemID:4166",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEOW_CLAWS",
+        "LocationName": "[Change Items] Farm Gather 3 in Iris Field ItemID:927",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BUSINESS_SIM",
+        "LocationName": "[Change Items] Farm Gather 3 in Iris Field ItemID:4145",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RED_SEED",
+        "LocationName": "[Change Items] Farm Gather 4 in Iris Field ItemID:868",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HAREM",
+        "LocationName": "[Change Items] Farm Gather 4 in Iris Field ItemID:4282",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "[Change Items] Farm Gather 5 in Iris Field ItemID:703",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WAR",
+        "LocationName": "[Change Items] Farm Gather 5 in Iris Field ItemID:4267",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "[Change Items] Farm Gather 6 in Iris Field ItemID:702",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ALL_STAR",
+        "LocationName": "[Change Items] Farm Gather 6 in Iris Field ItemID:4176",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 17 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

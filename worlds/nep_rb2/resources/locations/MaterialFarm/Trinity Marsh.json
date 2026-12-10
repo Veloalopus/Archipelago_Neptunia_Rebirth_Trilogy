@@ -1,0 +1,317 @@
+[
+    {
+        "Item": "FARM_SEA_BEAD",
+        "LocationName": "Farm Gatherspot 1 in Trinity Marsh ItemID:733",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 1 in Trinity Marsh ItemID:732",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MANY_RESETS",
+        "LocationName": "Farm Gatherspot 1 in Trinity Marsh ItemID:4272",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 2 in Trinity Marsh ItemID:732",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEA_BEAD",
+        "LocationName": "Farm Gatherspot 2 in Trinity Marsh ItemID:733",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLDWIDE",
+        "LocationName": "Farm Gatherspot 2 in Trinity Marsh ItemID:4257",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLD_TREE_LEAF",
+        "LocationName": "Farm Gatherspot 3 in Trinity Marsh ItemID:705",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TIAMAT_HORN",
+        "LocationName": "Farm Gatherspot 3 in Trinity Marsh ItemID:734",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEAMLESS",
+        "LocationName": "Farm Gatherspot 3 in Trinity Marsh ItemID:4221",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEASHELL",
+        "LocationName": "Farm Gatherspot 4 in Trinity Marsh ItemID:732",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FROSTIMADITE",
+        "LocationName": "Farm Gatherspot 4 in Trinity Marsh ItemID:716",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HUNTING",
+        "LocationName": "Farm Gatherspot 4 in Trinity Marsh ItemID:4150",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEA_BEAD",
+        "LocationName": "Farm Gatherspot 5 in Trinity Marsh ItemID:733",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLD_TREE_LEAF",
+        "LocationName": "Farm Gatherspot 5 in Trinity Marsh ItemID:705",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PRETTY_GIRL_GAME",
+        "LocationName": "Farm Gatherspot 5 in Trinity Marsh ItemID:4125",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TIAMAT_HORN",
+        "LocationName": "[Change Items] Farm Gather 1 in Trinity Marsh ItemID:734",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MANY_RESETS",
+        "LocationName": "[Change Items] Farm Gather 1 in Trinity Marsh ItemID:4272",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLD_TREE_LEAF",
+        "LocationName": "[Change Items] Farm Gather 2 in Trinity Marsh ItemID:705",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLDWIDE",
+        "LocationName": "[Change Items] Farm Gather 2 in Trinity Marsh ItemID:4257",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FROSTIMADITE",
+        "LocationName": "[Change Items] Farm Gather 3 in Trinity Marsh ItemID:716",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SEAMLESS",
+        "LocationName": "[Change Items] Farm Gather 3 in Trinity Marsh ItemID:4221",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TIAMAT_HORN",
+        "LocationName": "[Change Items] Farm Gather 4 in Trinity Marsh ItemID:734",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HUNTING",
+        "LocationName": "[Change Items] Farm Gather 4 in Trinity Marsh ItemID:4150",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FROSTIMADITE",
+        "LocationName": "[Change Items] Farm Gather 5 in Trinity Marsh ItemID:716",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PRETTY_GIRL_GAME",
+        "LocationName": "[Change Items] Farm Gather 5 in Trinity Marsh ItemID:4125",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 35 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

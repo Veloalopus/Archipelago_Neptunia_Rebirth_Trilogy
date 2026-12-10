@@ -1,0 +1,254 @@
+[
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension Depths ItemID:726",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension Depths ItemID:727",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_METAFICTION",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension Depths ItemID:4200",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension Depths ItemID:717",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension Depths ItemID:727",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STEALTH",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension Depths ItemID:4147",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension Depths ItemID:717",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAONI_BASE",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension Depths ItemID:730",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ADVENTURE_RPG",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension Depths ItemID:4109",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 4 in Severed Dimension Depths ItemID:726",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAONI_BASE",
+        "LocationName": "Farm Gatherspot 4 in Severed Dimension Depths ItemID:730",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CORE_USER_ORIENTED",
+        "LocationName": "Farm Gatherspot 4 in Severed Dimension Depths ItemID:4241",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERETICAL_JELLY",
+        "LocationName": "[Change Items] Farm Gather 1 in Severed Dimension Depths ItemID:804",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_METAFICTION",
+        "LocationName": "[Change Items] Farm Gather 1 in Severed Dimension Depths ItemID:4200",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEART_FRAMES",
+        "LocationName": "[Change Items] Farm Gather 2 in Severed Dimension Depths ItemID:899",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STEALTH",
+        "LocationName": "[Change Items] Farm Gather 2 in Severed Dimension Depths ItemID:4147",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HOODLUM_MASK",
+        "LocationName": "[Change Items] Farm Gather 3 in Severed Dimension Depths ItemID:931",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ADVENTURE_RPG",
+        "LocationName": "[Change Items] Farm Gather 3 in Severed Dimension Depths ItemID:4109",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_ROM",
+        "LocationName": "[Change Items] Farm Gather 4 in Severed Dimension Depths ItemID:912",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CORE_USER_ORIENTED",
+        "LocationName": "[Change Items] Farm Gather 4 in Severed Dimension Depths ItemID:4241",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

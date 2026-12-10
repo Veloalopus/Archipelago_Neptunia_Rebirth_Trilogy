@@ -1,0 +1,317 @@
+[
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "Farm Gatherspot 1 in Panan Jungle ItemID:704",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ORICHALCUM",
+        "LocationName": "Farm Gatherspot 1 in Panan Jungle ItemID:710",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LIFE_GAME",
+        "LocationName": "Farm Gatherspot 1 in Panan Jungle ItemID:4210",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 2 in Panan Jungle ItemID:703",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_REFRESH_HERB",
+        "LocationName": "Farm Gatherspot 2 in Panan Jungle ItemID:704",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SURPRISE_ENCOUNTER",
+        "LocationName": "Farm Gatherspot 2 in Panan Jungle ItemID:4220",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ORICHALCUM",
+        "LocationName": "Farm Gatherspot 3 in Panan Jungle ItemID:710",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 3 in Panan Jungle ItemID:703",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WHATEVER",
+        "LocationName": "Farm Gatherspot 3 in Panan Jungle ItemID:4236",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GLOWGRASS",
+        "LocationName": "Farm Gatherspot 4 in Panan Jungle ItemID:703",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLD_TREE_LEAF",
+        "LocationName": "Farm Gatherspot 4 in Panan Jungle ItemID:705",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RACING",
+        "LocationName": "Farm Gatherspot 4 in Panan Jungle ItemID:4118",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLD_TREE_LEAF",
+        "LocationName": "Farm Gatherspot 5 in Panan Jungle ItemID:705",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ORICHALCUM",
+        "LocationName": "Farm Gatherspot 5 in Panan Jungle ItemID:710",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LEARN_BY_DYING",
+        "LocationName": "Farm Gatherspot 5 in Panan Jungle ItemID:4276",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HAREM",
+        "LocationName": "[Change Items] Farm Gather 1 in Panan Jungle ItemID:4282",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LIFE_GAME",
+        "LocationName": "[Change Items] Farm Gather 1 in Panan Jungle ItemID:4210",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WORLD_TREE_LEAF",
+        "LocationName": "[Change Items] Farm Gather 2 in Panan Jungle ItemID:705",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SURPRISE_ENCOUNTER",
+        "LocationName": "[Change Items] Farm Gather 2 in Panan Jungle ItemID:4220",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FAMOUS_PERSON",
+        "LocationName": "[Change Items] Farm Gather 3 in Panan Jungle ItemID:4161",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WHATEVER",
+        "LocationName": "[Change Items] Farm Gather 3 in Panan Jungle ItemID:4236",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ORICHALCUM",
+        "LocationName": "[Change Items] Farm Gather 4 in Panan Jungle ItemID:710",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RACING",
+        "LocationName": "[Change Items] Farm Gather 4 in Panan Jungle ItemID:4118",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ONE_PLAYER_ONLINE",
+        "LocationName": "[Change Items] Farm Gather 5 in Panan Jungle ItemID:4153",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LEARN_BY_DYING",
+        "LocationName": "[Change Items] Farm Gather 5 in Panan Jungle ItemID:4276",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 31 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]
