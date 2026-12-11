@@ -41,7 +41,7 @@ class NepRB2Logic():
         characterPower = []
         for ruleChar,info in RuleToApNames["Character"].items():
             if state.has(info["DisplayName"],player):
-                tier = state.count(RuleToApNames["ProgressiveGear"][ruleChar]["DisplayName"],player)
+                tier = min(state.count(RuleToApNames["ProgressiveGear"][ruleChar]["DisplayName"],player),len(RuleToApNames["ProgressiveGear"][ruleChar]["Power"])-1)
                 characterPower.append(RuleToApNames["ProgressiveGear"][ruleChar]["Power"][tier])
         characterPower.sort(reverse=True)
         playerStrength = 0
