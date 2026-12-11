@@ -10,6 +10,30 @@ from worlds.AutoWorld import LogicMixin
 from typing import Dict,Set
 from .globals import RuleToApNames,ApNamesToRule,DungeonIdDict,EnemyDict
 
+
+class NepRB2LogicMixing(LogicMixin):
+    def init_mixin(self,multiworld: MultiWorld):
+        self._nepRB2_character_power = {
+            player:{ ruleChar:0 for ruleChar in RuleToApNames["Character"].keys()} for player in multiworld.get_game_players("Hyperdimension Neptunia Re;Birth2 Sisters Generation")
+        }
+        self._nepRB2_current_power = {
+            player:0 for player in multiworld.get_game_players("Hyperdimension Neptunia Re;Birth2 Sisters Generation")
+        }
+        self._nepRB2_check_character_power = {
+            player:[ruleChar for ruleChar in RuleToApNames["Character"].keys()] for player in multiworld.get_game_players("Hyperdimension Neptunia Re;Birth2 Sisters Generation")
+        }
+    def copy_mixin(self, new_state: CollectionState) -> CollectionState:
+        new_state._NepRB2_Character_Power = {
+            player: powerDict for player, powerDict in self._nepRB2_character_power.items()
+        }
+        new_state._nepRB2_current_power = {
+            player: currentPowerValue for player, currentPowerValue in self._nepRB2_current_power.items()
+        }
+        new_state._nepRB2_check_character_power = {
+            player: currentPowerValue for player, currentPowerValue in self._nepRB2_check_character_power.items()
+        }
+        return new_state
+
 class NepRB2Logic():
 
     def can_reach_enemy(enemy:int,state:CollectionState,player:int):
@@ -37,7 +61,7 @@ class NepRB2Logic():
     def has_level(level:int,state:CollectionState,player:int):
         return state.has(f"LEVEL_{level}",player)
 
-    def has_power(power:int,state:CollectionState,player:int):
+    def calculate_power(state:CollectionState,player:int):
         characterPower = []
         for ruleChar,info in RuleToApNames["Character"].items():
             if state.has(info["DisplayName"],player):
@@ -48,7 +72,29 @@ class NepRB2Logic():
         for i in range(0,4):
             if i >= len(characterPower): break
             playerStrength += characterPower[i]
-        return playerStrength >= power
+        state._nepRB2_current_power[player] = playerStrength
+
+    def has_power(power:int,state:CollectionState,player:int):
+        has_tier_changed = False
+        deletion = []
+        for ruleChar in state._nepRB2_check_character_power[player]:
+            if state.has(RuleToApNames["Character"][ruleChar]["DisplayName"],player):
+                length = len(RuleToApNames["ProgressiveGear"][ruleChar]["Power"])-1
+                tier = min(state.count(RuleToApNames["ProgressiveGear"][ruleChar]["DisplayName"],player),length)
+                if state._nepRB2_character_power[player][ruleChar] < tier:
+                    has_tier_changed = True
+                    state._nepRB2_character_power[player][ruleChar] = tier
+                if tier == length:
+                    deletion.append(ruleChar)
+
+        for char in deletion:
+            state._nepRB2_check_character_power[player].remove(char)
+
+        if has_tier_changed:
+            NepRB2Logic.calculate_power(state,player)
+
+
+        return state._nepRB2_current_power[player] >= power
 
     def has_defense(armor:int,state:CollectionState,player:int):
         return state.has(RuleToApNames["ProgressiveGear"]["ARMOR"]["DisplayName"],player,armor)
