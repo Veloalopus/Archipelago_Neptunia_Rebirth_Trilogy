@@ -1,0 +1,73 @@
+[
+    {
+        "Item": "",
+        "LocationName": "Enemy - Dogoo",
+        "Region": [
+            "Virtua Forest"
+        ],
+        "Requirement": [
+            {
+                "Method": ""
+            }
+        ],
+        "LocationID": 101,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Area Breaker",
+        "Region": [
+            "Virtua Forest",
+            "Monster Cave",
+            "Fantasy Zone",
+            "Neo-Geofront",
+            "Neo-Geofront Depths",
+            "West Wind Valley",
+            "Thelad Sanctuary",
+            "Avenir Storage No.3",
+            "MS Mountain",
+            "MS Mountain Peak",
+            "Marubaco Forest",
+            "Halo Mountain",
+            "Halo Mountain Peak",
+            "Lowee Snowfield",
+            "Avenir Storage No.4",
+            "Hyrarule Snowfield",
+            "Stella Plains",
+            "Soulsac Cave",
+            "Factory No.459",
+            "Factory No.459 Depths",
+            "M-Frontier Cave",
+            "Gheytz Forest",
+            "Road to Celestia",
+            "Zeca Ruins No.1",
+            "Mechtro Factory",
+            "Ortan Fields",
+            "Toh-Kiden Cave",
+            "Gravidaze Ruins",
+            "Gunbreak Underground Cavern",
+            "Duty Space",
+            "Donkong Ruins",
+            "Naasne Volcano",
+            "Millenium Labryinth",
+            "Kinest Range",
+            "Yukawa Ruins",
+            "Adjiten Forest Pass",
+            "Uwii Ruins",
+            "Zeca Ruins No.2",
+            "Dees Snow Forest",
+            "Graphic Pass",
+            "Graphic Pass Peak",
+            "Naasne Volcano Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 999 && Power 99999 && Defense 99"
+            }
+        ],
+        "LocationID": 15426,
+        "Type": "Enemy",
+        "DLC": 0
+    }
+]
