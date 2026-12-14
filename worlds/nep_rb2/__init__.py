@@ -22,7 +22,7 @@ from .globals import ApNamesToRule
 class NepRb2World(World):
     """Nep"""
 
-    game="Hyperdimension Neptunia Re;Birth2 Sisters Generation"
+    game="Hyperdimension Neptunia Re;Birth 2 Sisters Generation"
     ut_can_gen_without_yaml = True
     options: NepRb2Options
     options_dataclass = NepRb2Options

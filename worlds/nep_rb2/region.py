@@ -11,7 +11,7 @@ from .options import NepRb2Options
 from .logic_parser import parse_expression_logic,evaluate_rule
 from .items import NepRb2Item
 class Rb2Location(Location):
-    game: str = "Hyperdimension Neptunia Re;birth 2 Sisters Generation"
+    game: str = "Hyperdimension Neptunia Re;Birth 2 Sisters Generation"
 
 
 
