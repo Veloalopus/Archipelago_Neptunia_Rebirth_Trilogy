@@ -9,7 +9,8 @@ class TestApWorld(Nep2RBTestBase):
         region = "Darkness 60"
         items = [self.get_item_by_name("Dungeon - Darkness 60")]
         self.assertFalse(self.can_reach_region(region))
-        self.collect([self.get_item_by_name("Character - Nepgear")])
+        #is already precollected
+        #self.collect([self.get_item_by_name("Character - Nepgear")])
         self.assertFalse(self.can_reach_region(region))
         self.collect(items)
         self.assertTrue(self.can_reach_region(region))
@@ -21,13 +22,14 @@ class TestApWorld(Nep2RBTestBase):
         file.close
         failedChar = []
         for character in progessiveGear:
-            if len(character["Power"]) != len(character["Weapon"]):
+            if len(character["Power"]) != len(character["Gear"]):
                 failedChar.append(character["Name"])
         self.assertTrue(len(failedChar) == 0,"Not every Weapon tier has a power value!"+",".join(failedChar))
         for character in progessiveGear:
-            if character["Maximum_Quantity"] < len(character["Weapon"]):
+            # Quantity - 1 because Tier 0 is always available
+            if character["Maximum_Quantity"] < len(character["Gear"])-1:
                 failedChar.append(character["Name"])
-        self.assertTrue(len(failedChar) == 0,"Not enough Weapons in pool!"+",".join(failedChar))
+        self.assertTrue(len(failedChar) == 0,"Not enough Weapons in pool!  "+",".join(failedChar))
         
     def test_Goal(self) -> None:
         self.collect_all_but([])

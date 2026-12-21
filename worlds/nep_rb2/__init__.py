@@ -6,7 +6,7 @@ import typing
 import settings
 from typing import Set, Dict, Any, Callable, Optional
 
-from BaseClasses import CollectionState, Region
+from BaseClasses import CollectionState, Region,Item
 from worlds.AutoWorld import World
 from worlds.LauncherComponents import Component, Type, components, launch_subprocess
 from Options import Option
@@ -17,6 +17,7 @@ from .region import loadLocations,Nep2RegionDeft
 from .options import NepRb2Options
 from .names import ItemNames
 from .globals import ApNamesToRule
+from .logic_rules import NepRB2Logic
 
 
 class NepRb2World(World):
@@ -42,6 +43,38 @@ class NepRb2World(World):
         name = ItemNames.healing_grass
         return NepRb2Item(name, item_table[name].classification, item_table[name].code, self.player)
     
+    def collect(self, state: CollectionState, item: Item) -> bool:
+        change = super().collect(state, item)
+        if change and item.name in ApNamesToRule["Character"]:
+            character_info = ApNamesToRule["Character"][item.name]
+            weapon_info = RuleToApNames["ProgressiveGear"][character_info["Name"]]
+            #if character_info["Name"] in state._NepRB2_Character_Power[self.player]["characterTier"]:
+            #    raise ValueError("[NepRB2_State] Character entry duplicated")
+            state._NepRB2_Character_Power[self.player]["characterTier"][character_info["Name"]] = state.count(weapon_info["DisplayName"],self.player)
+            NepRB2Logic.calculate_power(state,self.player)
+        elif change and item.name in ApNamesToRule["ProgressiveGear"]:
+            weapon_info = ApNamesToRule["ProgressiveGear"][item.name]
+            if weapon_info["Name"] in state._NepRB2_Character_Power[self.player]["characterTier"]:
+                state._NepRB2_Character_Power[self.player]["characterTier"][weapon_info["Name"]] = state.count(weapon_info["DisplayName"],self.player)
+                NepRB2Logic.calculate_power(state,self.player)
+        return change
+
+    def remove(self, state: CollectionState, item: Item) -> bool:
+        change = super().remove(state, item)
+        if change and item.name in ApNamesToRule["Character"]:
+            info = ApNamesToRule["Character"][item.name]
+            weapon_info = RuleToApNames["ProgressiveGear"][info["Name"]]
+            if info["Name"] not in state._NepRB2_Character_Power[self.player]["characterTier"]:
+                raise ValueError("[NepRB2_State] Character entry missing")
+            if state.count(item.name,self.player) <= 0:
+                del(state._NepRB2_Character_Power[self.player]["characterTier"][info["Name"]])
+                NepRB2Logic.calculate_power(state,self.player)
+        elif change and item.name in ApNamesToRule["ProgressiveGear"]:
+            weapon_info = ApNamesToRule["ProgressiveGear"][item.name]
+            if weapon_info["Name"] in state._NepRB2_Character_Power[self.player]["characterTier"]:
+                state._NepRB2_Character_Power[self.player]["characterTier"][weapon_info["Name"]] = state.count(weapon_info["DisplayName"],self.player)
+                NepRB2Logic.calculate_power(state,self.player)
+        return change 
 
     def create_regions(self) -> None:
         self.disabled_locations = set()

@@ -43,6 +43,9 @@ def loadResources():
 
 loadLocations = loadResources()
 
+loadregions = json.loads((files(__name__) / "resources").joinpath("region.json").read_text())
+
+
 class Nep2RegionDeft:
     """
     This class provides methods associated with defining and connecting regions, locations,
@@ -55,10 +58,9 @@ class Nep2RegionDeft:
         self.player = player
         self.multiworld = multiworld
         self.options = options
-        self.locations = loadResources()
+        self.locations = loadLocations
         resourcesFiles = files(__name__) / "resources"
-
-        self.regions = json.loads(resourcesFiles.joinpath("region.json").read_text())
+        self.regions = loadregions
 
 
 
