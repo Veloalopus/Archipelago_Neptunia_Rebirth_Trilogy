@@ -36,7 +36,7 @@ class NepRb2World(World):
     def __init__(self, multiworld, player):
         super().__init__(multiworld, player)
         self.item_quantities = {name: 0 for name, data in item_table.items()}
-        self.available_items = []
+        self.available_items = [item for item,quantity in self.item_quantities.items() if item_table[item].max_quantity > quantity]
 
     def create_item(self, name:str) -> NepRb2Item:
         if name in item_table:
