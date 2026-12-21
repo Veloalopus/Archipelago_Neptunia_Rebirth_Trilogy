@@ -1014,21 +1014,6 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Fire Phoenix",
-        "Region": [
-            "Hellfire Hollow"
-        ],
-        "Requirement": [
-            {
-                "Method": "Level 80 && Power 4850 && Defense 5"
-            }
-        ],
-        "LocationID": 305,
-        "Type": "Enemy",
-        "DLC": 0
-    },
-    {
-        "Item": "",
         "LocationName": "Enemy - King Cardbird",
         "Region": [
             "Icicle Pathway"
@@ -4091,7 +4076,8 @@
         "LocationName": "Enemy - Phoenix",
         "Region": [
             "World Labyrinth - 2nd Floor",
-            "World Labyrinth - 1st Floor"
+            "World Labyrinth - 1st Floor",
+            "Hellfire Hollow"
         ],
         "Requirement": [
             {
