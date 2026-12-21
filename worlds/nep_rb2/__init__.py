@@ -36,6 +36,7 @@ class NepRb2World(World):
     def __init__(self, multiworld, player):
         super().__init__(multiworld, player)
         self.item_quantities = {name: 0 for name, data in item_table.items()}
+        self.available_items = []
 
     def create_item(self, name:str) -> NepRb2Item:
         if name in item_table:
@@ -101,22 +102,22 @@ class NepRb2World(World):
             self.starting_character = self.random.choice(list(ApNamesToRule["Character"].keys()))
         else:
             self.starting_character = "Character - Nepgear"
-        del self.item_quantities[self.starting_character]
         self.multiworld.push_precollected(self.create_item(self.starting_character))
         self.multiworld.push_precollected(self.create_item("Dungeon - Virtua Forest"))
+        del self.item_quantities[self.starting_character]
+        del self.item_quantities["Dungeon - Virtua Forest"]
 
         numbersOfItemsInTheGame = len(self.multiworld.get_unfilled_locations(self.player))
 
         for item,quantity in self.item_quantities.items():
             item_pool += [self.create_item(item) for _ in range(0, quantity)]
 
+
+        numbersOfItemsInTheGame = len(self.multiworld.get_unfilled_locations(self.player))
+        self.available_items = [item for item,quantity in self.item_quantities.items() if item_table[item].max_quantity > quantity]
+
         while numbersOfItemsInTheGame > len(item_pool):
-            chosen = self.random.choice(list(self.item_quantities.items()))
-            if item_table[chosen[0]].max_quantity <= chosen[1]:
-                del self.item_quantities[chosen[0]]
-                continue
-            self.item_quantities[chosen[0]] += 1
-            item_pool.append(self.create_item(chosen[0]))
+            item_pool.append(self.create_item(self.get_filler_item_name()))
 
         self.multiworld.itempool += item_pool
 
@@ -128,7 +129,13 @@ class NepRb2World(World):
             lambda state: state.has("VICTORY",self.player)
         
     def get_filler_item_name(self) -> str:
-        return
+        if len(self.available_items) == 0:
+            raise RuntimeError("No items available as filler")
+        chosen = self.random.choice(self.available_items)
+        self.item_quantities[chosen] += 1
+        if self.item_quantities[chosen] >= item_table[chosen].max_quantity:
+            self.available_items.remove(chosen)
+        return chosen
     
     def fill_slot_data(self) -> dict:
         return {
