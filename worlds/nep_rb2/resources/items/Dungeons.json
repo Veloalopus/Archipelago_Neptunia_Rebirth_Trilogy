@@ -2,8 +2,8 @@
     {
         "Name": "VIRTUA_FOREST",
         "DisplayName": "Dungeon - Virtua Forest",
-        "Default_Quantity": 0,
-        "Maximum_Quantity": 0,
+        "Default_Quantity": 1,
+        "Maximum_Quantity": 1,
         "Classification": "progression",
         "Weight": 100,
         "ID": 1,

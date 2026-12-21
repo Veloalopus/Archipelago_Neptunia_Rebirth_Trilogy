@@ -123,8 +123,8 @@
     {
         "Name": "BLANC",
         "DisplayName": "Blanc - Progressive Weapons",
-        "Default_Quantity": 4,
-        "Maximum_Quantity": 4,
+        "Default_Quantity": 5,
+        "Maximum_Quantity": 5,
         "Classification": "progression",
         "Weight": 100,
         "ID": 4,
