@@ -18,7 +18,7 @@ from .options import NepRb2Options
 from .names import ItemNames
 from .globals import ApNamesToRule
 from .logic_rules import NepRB2Logic
-
+from .Web import Rb2Web
 
 class NepRb2World(World):
     """Nep"""
@@ -31,8 +31,10 @@ class NepRb2World(World):
 
     item_name_to_id = {name: data.code for name, data in item_table.items()}
     item_pool: list[NepRb2Item] = []
-
     disabled_locations = Set[str]
+
+    web = Rb2Web()
+
     def __init__(self, multiworld, player):
         super().__init__(multiworld, player)
         self.item_quantities = {name: 0 for name, data in item_table.items()}
