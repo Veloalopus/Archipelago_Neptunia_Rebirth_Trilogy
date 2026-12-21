@@ -1,7 +1,7 @@
 [
     {
         "Item": "",
-        "LocationName": "Enemy - Calicovader",
+        "LocationName": "Arfoire's Factory - Enemy - Calicovader",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -16,7 +16,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Calicovader",
+        "LocationName": "Arfoire's Factory - Enemy - Viral Calicovader",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -31,7 +31,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Aimable",
+        "LocationName": "Arfoire's Factory - Enemy - Aimable",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -46,7 +46,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ganglord Panther",
+        "LocationName": "Arfoire's Factory - Enemy - Ganglord Panther",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -61,7 +61,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lady Sun",
+        "LocationName": "Arfoire's Factory - Enemy - Lady Sun",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -76,7 +76,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Lady Sun",
+        "LocationName": "Arfoire's Factory - Enemy - Viral Lady Sun",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -91,7 +91,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Self-Defense System",
+        "LocationName": "Arfoire's Factory - Enemy - Self-Defense System",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -106,7 +106,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Eggplant Rider",
+        "LocationName": "Arfoire's Factory - Enemy - Add Enemies - Eggplant Rider",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -121,7 +121,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Deus Ex Machina",
+        "LocationName": "Arfoire's Factory - Enemy - Add Enemies - Deus Ex Machina",
         "Region": [
             "Arfoire's Factory"
         ],
@@ -136,7 +136,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Harevader",
+        "LocationName": "Atari Marsh Depths - Enemy - Harevader",
         "Region": [
             "Atari Marsh Depths"
         ],
@@ -151,7 +151,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Harevader",
+        "LocationName": "Atari Marsh Depths - Enemy - Viral Harevader",
         "Region": [
             "Atari Marsh Depths"
         ],
@@ -166,7 +166,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Eggplanter",
+        "LocationName": "Atari Marsh Depths - Enemy - Eggplanter",
         "Region": [
             "Atari Marsh Depths"
         ],
@@ -181,7 +181,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tarantula",
+        "LocationName": "Atari Marsh Depths - Enemy - Tarantula",
         "Region": [
             "Atari Marsh Depths"
         ],
@@ -196,7 +196,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Fat Horsebird",
+        "LocationName": "Atari Marsh Depths - Enemy - Fat Horsebird",
         "Region": [
             "Atari Marsh Depths"
         ],
@@ -211,7 +211,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Poison Horsebird",
+        "LocationName": "Atari Marsh Depths - Enemy - Poison Horsebird",
         "Region": [
             "Atari Marsh Depths"
         ],
@@ -226,7 +226,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Plaid Dolphin",
+        "LocationName": "Atari Marsh (Depths) / Gamindustri Graveyard - Enemy - Plaid Dolphin",
         "Region": [
             "Gamindustri Graveyard",
             "Atari Marsh",
@@ -243,7 +243,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Meowvader",
+        "LocationName": "Atari Marsh - Enemy - Meowvader",
         "Region": [
             "Atari Marsh"
         ],
@@ -258,7 +258,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Meowvader",
+        "LocationName": "Atari Marsh - Enemy - Viral Meowvader",
         "Region": [
             "Atari Marsh"
         ],
@@ -273,7 +273,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Met Froggy",
+        "LocationName": "Atari Marsh - Enemy - Met Froggy",
         "Region": [
             "Atari Marsh"
         ],
@@ -288,7 +288,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Matango",
+        "LocationName": "Atari Marsh - Enemy - Matango",
         "Region": [
             "Atari Marsh"
         ],
@@ -303,7 +303,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Matango",
+        "LocationName": "Atari Marsh - Enemy - Viral Matango",
         "Region": [
             "Atari Marsh"
         ],
@@ -318,7 +318,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Obese Dogoo",
+        "LocationName": "Atari Marsh (Dephths) - Enemy - Add Enemies - Obese Dogoo",
         "Region": [
             "Atari Marsh",
             "Atari Marsh Depths"
@@ -334,7 +334,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Undisputed Peon",
+        "LocationName": "Atari Marsh (Dephths) - Enemy - Add Enemies - Undisputed Peon",
         "Region": [
             "Atari Marsh",
             "Atari Marsh Depths"
@@ -350,7 +350,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Pixelvader",
+        "LocationName": "Darkness 60 - Enemy - Pixelvader",
         "Region": [
             "Darkness 60"
         ],
@@ -365,7 +365,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Clyde",
+        "LocationName": "Darkness 60 - Enemy - Clyde",
         "Region": [
             "Darkness 60"
         ],
@@ -380,7 +380,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ms. Clyde",
+        "LocationName": "Darkness 60 - Enemy - Ms. Clyde",
         "Region": [
             "Darkness 60"
         ],
@@ -395,7 +395,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - M-3",
+        "LocationName": "Darkness 60 - Enemy - M-3",
         "Region": [
             "Darkness 60"
         ],
@@ -410,7 +410,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Bit",
+        "LocationName": "Endless Zone / Midcompany - Enemy - Bit",
         "Region": [
             "Midcompany",
             "Endless Zone"
@@ -426,7 +426,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Delinquent Cat",
+        "LocationName": "Endless Zone / Rebeat Resort - Enemy - Delinquent Cat",
         "Region": [
             "Rebeat Resort",
             "Endless Zone"
@@ -442,7 +442,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Bomb-omburai",
+        "LocationName": "Endless Zone - Enemy - Bomb-omburai",
         "Region": [
             "Endless Zone"
         ],
@@ -457,7 +457,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Fenrisulfr",
+        "LocationName": "Endless Zone / Virtua Forest - Depths - Enemy - Fenrisulfr",
         "Region": [
             "Virtua Forest - Depths",
             "Endless Zone"
@@ -473,7 +473,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Huge Dogoo",
+        "LocationName": "Endless Zone - Enemy - Add Enemies - Huge Dogoo",
         "Region": [
             "Endless Zone"
         ],
@@ -488,7 +488,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Cyber Whale",
+        "LocationName": "Endless Zone - Enemy - Add Enemies - Cyber Whale",
         "Region": [
             "Endless Zone"
         ],
@@ -503,7 +503,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Swinevader",
+        "LocationName": "Gamindustri Graveyard - Enemy - Swinevader",
         "Region": [
             "Gamindustri Graveyard"
         ],
@@ -518,7 +518,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Swinevader",
+        "LocationName": "Gamindustri Graveyard - Enemy - Viral Swinevader",
         "Region": [
             "Gamindustri Graveyard"
         ],
@@ -533,7 +533,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Inky",
+        "LocationName": "Gamindustri Graveyard - Enemy - Inky",
         "Region": [
             "Gamindustri Graveyard"
         ],
@@ -548,7 +548,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ms. Inky",
+        "LocationName": "Gamindustri Graveyard - Enemy - Ms. Inky",
         "Region": [
             "Gamindustri Graveyard"
         ],
@@ -563,7 +563,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Disc",
+        "LocationName": "Gamindustri Graveyard - Enemy - Disc",
         "Region": [
             "Gamindustri Graveyard"
         ],
@@ -578,7 +578,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - God of Woe",
+        "LocationName": "Gamindustri Graveyard - Enemy - Add Enemies - God of Woe",
         "Region": [
             "Gamindustri Graveyard"
         ],
@@ -593,7 +593,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Rival Craft",
+        "LocationName": "Gamindustri Graveyard - Enemy - Add Enemies - Rival Craft",
         "Region": [
             "Gamindustri Graveyard"
         ],
@@ -608,7 +608,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Cardbird",
+        "LocationName": "Gapain Field - Enemy - Cardbird",
         "Region": [
             "Gapain Field"
         ],
@@ -623,7 +623,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Sunflowery",
+        "LocationName": "Gapain Field - Enemy - Sunflowery",
         "Region": [
             "Gapain Field"
         ],
@@ -638,7 +638,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Sunflowery",
+        "LocationName": "Gapain Field - Enemy - Viral Sunflowery",
         "Region": [
             "Gapain Field"
         ],
@@ -653,7 +653,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Pumpkimon",
+        "LocationName": "Gapain Field - Enemy - Pumpkimon",
         "Region": [
             "Gapain Field"
         ],
@@ -668,7 +668,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Pumpkimon",
+        "LocationName": "Gapain Field - Enemy - Viral Pumpkimon",
         "Region": [
             "Gapain Field"
         ],
@@ -683,7 +683,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Elemental Dragon",
+        "LocationName": "Gapain Field - Enemy - Elemental Dragon",
         "Region": [
             "Gapain Field"
         ],
@@ -698,7 +698,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Death Stalker",
+        "LocationName": "Gapain Field - Enemy - Dungeon Change - Death Stalker",
         "Region": [
             "Gapain Field"
         ],
@@ -713,7 +713,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Death Stalker",
+        "LocationName": "Gapain Field - Enemy - Dungeon Change - Viral Death Stalker",
         "Region": [
             "Gapain Field"
         ],
@@ -728,7 +728,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Speckle",
+        "LocationName": "Gapain Field - Enemy - Dungeon Change - Speckle",
         "Region": [
             "Gapain Field"
         ],
@@ -743,7 +743,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Speckle",
+        "LocationName": "Gapain Field - Enemy - Dungeon Change - Viral Speckle",
         "Region": [
             "Gapain Field"
         ],
@@ -758,7 +758,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - A2 - i",
+        "LocationName": "Gapain Field - Enemy - Dungeon Change - A2-i",
         "Region": [
             "Gapain Field"
         ],
@@ -773,7 +773,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Crescent Dragon",
+        "LocationName": "Gapain Field - Enemy - Dungeon Change - Crescent Dragon",
         "Region": [
             "Gapain Field"
         ],
@@ -788,7 +788,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Saint Whale",
+        "LocationName": "Gapain Field - Enemy - Dungeon Change - Saint Whale",
         "Region": [
             "Gapain Field"
         ],
@@ -803,7 +803,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Nurse Binder",
+        "LocationName": "Gapain Field - Enemy - Add Enemies - Nurse Binder",
         "Region": [
             "Gapain Field"
         ],
@@ -818,7 +818,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Forest Whale",
+        "LocationName": "Gapain Field - Enemy - Add Enemies - Forest Whale",
         "Region": [
             "Gapain Field"
         ],
@@ -833,7 +833,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Prince Cardbird",
+        "LocationName": "Graveyard Depths - Enemy - Prince Cardbird",
         "Region": [
             "Graveyard Depths"
         ],
@@ -848,7 +848,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dark Disc",
+        "LocationName": "Graveyard Depths - Enemy - Dark Disc",
         "Region": [
             "Graveyard Depths"
         ],
@@ -863,7 +863,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Spotted Plum-met",
+        "LocationName": "Graveyard Depths - Enemy - Spotted Plum-met",
         "Region": [
             "Graveyard Depths"
         ],
@@ -878,7 +878,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dolichorhynchops",
+        "LocationName": "Graveyard Depths / LAN Castle - Underground - Enemy - Dolichorhynchops",
         "Region": [
             "LAN Castle - Underground",
             "Graveyard Depths"
@@ -894,7 +894,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Killachine Mk-2",
+        "LocationName": "Graveyard Depths - Enemy - Add Enemies - Killachine Mk-2",
         "Region": [
             "Graveyard Depths"
         ],
@@ -909,7 +909,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - 1000-Year Turtle",
+        "LocationName": "Graveyard Depths - Enemy - Add Enemies - 1000-Year Turtle",
         "Region": [
             "Graveyard Depths"
         ],
@@ -924,7 +924,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Magma Boy",
+        "LocationName": "Hellfire Hollow - Enemy - Magma Boy",
         "Region": [
             "Hellfire Hollow"
         ],
@@ -939,7 +939,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Magma Girl",
+        "LocationName": "Hellfire Hollow - Enemy - Magma Girl",
         "Region": [
             "Hellfire Hollow"
         ],
@@ -954,7 +954,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Floristan",
+        "LocationName": "Hellfire Hollow - Enemy - Floristan",
         "Region": [
             "Hellfire Hollow"
         ],
@@ -969,7 +969,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Bushidama",
+        "LocationName": "Hellfire Hollow - Enemy - Bushidama",
         "Region": [
             "Hellfire Hollow"
         ],
@@ -984,7 +984,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Blaze Whale",
+        "LocationName": "Hellfire Hollow - Enemy - Add Enemies - Blaze Whale",
         "Region": [
             "Hellfire Hollow"
         ],
@@ -999,7 +999,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Opportune",
+        "LocationName": "Hellfire Hollow - Enemy - Add Enemies - Opportune",
         "Region": [
             "Hellfire Hollow"
         ],
@@ -1014,7 +1014,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - King Cardbird",
+        "LocationName": "Icicle Pathway - Enemy - King Cardbird",
         "Region": [
             "Icicle Pathway"
         ],
@@ -1029,7 +1029,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Shrotamon",
+        "LocationName": "Icicle Pathway - Enemy - Shrotamon",
         "Region": [
             "Icicle Pathway"
         ],
@@ -1044,7 +1044,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Shirotamon",
+        "LocationName": "Icicle Pathway - Enemy - Viral Shirotamon",
         "Region": [
             "Icicle Pathway"
         ],
@@ -1059,7 +1059,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Monkey Balancer",
+        "LocationName": "Icicle Pathway - Enemy - Monkey Balancer",
         "Region": [
             "Icicle Pathway"
         ],
@@ -1074,7 +1074,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Vanargandr",
+        "LocationName": "Icicle Pathway - Enemy - Vanargandr",
         "Region": [
             "Icicle Pathway"
         ],
@@ -1089,7 +1089,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Thunderbird",
+        "LocationName": "Icicle Pathway - Enemy - Add Enemies - Thunderbird",
         "Region": [
             "Icicle Pathway"
         ],
@@ -1104,7 +1104,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ice Whale",
+        "LocationName": "Icicle Pathway - Enemy - Add Enemies - Ice Whale",
         "Region": [
             "Icicle Pathway"
         ],
@@ -1119,7 +1119,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Betavader",
+        "LocationName": "Infinite Corridor - Enemy - Betavader",
         "Region": [
             "Infinite Corridor"
         ],
@@ -1134,7 +1134,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tesrit",
+        "LocationName": "Infinite Corridor - Enemy - Tesrit",
         "Region": [
             "Infinite Corridor"
         ],
@@ -1149,7 +1149,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Plom-met",
+        "LocationName": "Infinite Corridor - Enemy - Plom-met",
         "Region": [
             "Infinite Corridor"
         ],
@@ -1164,7 +1164,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Guardragon",
+        "LocationName": "Infinite Corridor - Enemy - Guardragon",
         "Region": [
             "Infinite Corridor"
         ],
@@ -1179,7 +1179,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Horsebird Rider",
+        "LocationName": "Infinite Corridor - Enemy - Add Enemies - Horsebird Rider",
         "Region": [
             "Infinite Corridor"
         ],
@@ -1194,7 +1194,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Peacock",
+        "LocationName": "Infinite Corridor - Enemy - Add Enemies - Peacock",
         "Region": [
             "Infinite Corridor"
         ],
@@ -1209,7 +1209,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Rabbit Balancer",
+        "LocationName": "Iris Field - Enemy - Rabbit Balancer",
         "Region": [
             "Iris Field"
         ],
@@ -1224,7 +1224,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Moulin Rouge",
+        "LocationName": "Iris Field - Enemy - Moulin Rouge",
         "Region": [
             "Iris Field"
         ],
@@ -1239,7 +1239,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Moulin Rouge",
+        "LocationName": "Iris Field - Enemy - Viral Moulin Rouge",
         "Region": [
             "Iris Field"
         ],
@@ -1254,7 +1254,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Meow",
+        "LocationName": "Iris Field - Enemy - Meow",
         "Region": [
             "Iris Field"
         ],
@@ -1269,7 +1269,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Forest Turtle",
+        "LocationName": "Iris Field - Enemy - Forest Turtle",
         "Region": [
             "Iris Field"
         ],
@@ -1284,7 +1284,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Child Whale",
+        "LocationName": "Iris Field - Enemy - Add Enemies - Child Whale",
         "Region": [
             "Iris Field"
         ],
@@ -1299,7 +1299,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Panzer",
+        "LocationName": "Iris Field - Enemy - Add Enemies - Panzer",
         "Region": [
             "Iris Field"
         ],
@@ -1314,7 +1314,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Nanovader",
+        "LocationName": "Junk Box - Enemy - Nanovader",
         "Region": [
             "Junk Box"
         ],
@@ -1329,7 +1329,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Testri",
+        "LocationName": "Junk Box - Enemy - Testri",
         "Region": [
             "Junk Box"
         ],
@@ -1344,7 +1344,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Plam-met",
+        "LocationName": "Junk Box - Enemy - Plam-met",
         "Region": [
             "Junk Box"
         ],
@@ -1359,7 +1359,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Stalking Sister",
+        "LocationName": "Junk Box - Enemy - Stalking Sister",
         "Region": [
             "Junk Box"
         ],
@@ -1374,7 +1374,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dagon",
+        "LocationName": "Junk Box - Enemy - Dagon",
         "Region": [
             "Junk Box"
         ],
@@ -1389,7 +1389,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - God of Catastrophe",
+        "LocationName": "Junk Box - Enemy - Add Enemies - God of Catastrophe",
         "Region": [
             "Junk Box"
         ],
@@ -1404,7 +1404,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tank Type-99",
+        "LocationName": "Junk Box - Enemy - Add Enemies - Tank Type-99",
         "Region": [
             "Junk Box"
         ],
@@ -1419,7 +1419,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Blue Sun",
+        "LocationName": "LAN Castle Depths - Enemy - Blue Sun",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1434,7 +1434,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Blue Sun",
+        "LocationName": "LAN Castle Depths - Enemy - Viral Blue Sun",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1449,7 +1449,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Numbing Spider",
+        "LocationName": "LAN Castle Depths - Enemy - Numbing Spider",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1464,7 +1464,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Metal Dogoo",
+        "LocationName": "LAN Castle Depths - Enemy - Metal Dogoo",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1479,7 +1479,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Deadly Spider",
+        "LocationName": "LAN Castle - Underground - Enemy - Deadly Spider",
         "Region": [
             "LAN Castle - Underground"
         ],
@@ -1494,7 +1494,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Pinky",
+        "LocationName": "LAN Castle - Underground - Enemy - Pinky",
         "Region": [
             "LAN Castle - Underground"
         ],
@@ -1509,7 +1509,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ms. Pinky",
+        "LocationName": "LAN Castle - Underground - Enemy - Ms. Pinky",
         "Region": [
             "LAN Castle - Underground"
         ],
@@ -1524,7 +1524,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Special Dogoo",
+        "LocationName": "LAN Castle - Underground - Enemy - Add Enemies - Special Dogoo",
         "Region": [
             "LAN Castle - Underground"
         ],
@@ -1539,7 +1539,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Cat Knight",
+        "LocationName": "LAN Castle - Underground - Enemy - Add Enemies - Cat Knight",
         "Region": [
             "LAN Castle - Underground"
         ],
@@ -1554,7 +1554,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Baconvader",
+        "LocationName": "LAN Castle - Enemy - Baconvader",
         "Region": [
             "LAN Castle"
         ],
@@ -1569,7 +1569,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Baconvader",
+        "LocationName": "LAN Castle - Enemy - Viral Baconvader",
         "Region": [
             "LAN Castle"
         ],
@@ -1584,7 +1584,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Leovader",
+        "LocationName": "LAN Castle - Enemy - Leovader",
         "Region": [
             "LAN Castle"
         ],
@@ -1599,7 +1599,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Leovader",
+        "LocationName": "LAN Castle - Enemy - Viral Leovader",
         "Region": [
             "LAN Castle"
         ],
@@ -1614,7 +1614,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Speedy",
+        "LocationName": "LAN Castle - Enemy - Speedy",
         "Region": [
             "LAN Castle"
         ],
@@ -1629,7 +1629,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ms. Speedy",
+        "LocationName": "LAN Castle - Enemy - Ms. Speedy",
         "Region": [
             "LAN Castle"
         ],
@@ -1644,7 +1644,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Nidhogg",
+        "LocationName": "LAN Castle - Enemy - Nidhogg",
         "Region": [
             "LAN Castle"
         ],
@@ -1659,7 +1659,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Gargoyle",
+        "LocationName": "LAN Castle (Depths) - Enemy - Dungeon Change - Gargoyle",
         "Region": [
             "LAN Castle",
             "LAN Castle Depths"
@@ -1675,7 +1675,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Okuricap",
+        "LocationName": "LAN Castle (Depths) - Enemy - Dungeon Change - Okuricap",
         "Region": [
             "LAN Castle",
             "LAN Castle Depths"
@@ -1691,7 +1691,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lost Boy",
+        "LocationName": "LAN Castle Depths - Enemy - Dungeon Change - Lost Boy",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1706,7 +1706,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lost Girl",
+        "LocationName": "LAN Castle Depths - Enemy - Dungeon Change - Lost Girl",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1721,7 +1721,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Missile Golem",
+        "LocationName": "LAN Castle Depths - Enemy - Dungeon Change - Missile Golem",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1736,7 +1736,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Missile Golem",
+        "LocationName": "LAN Castle Depths - Enemy - Dungeon Change - Viral Missile Golem",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1751,7 +1751,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Shimamo's Brother",
+        "LocationName": "LAN Castle Depths - Enemy - Dungeon Change - Shimamo's Brother",
         "Region": [
             "LAN Castle Depths"
         ],
@@ -1766,7 +1766,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Magic Dogoo",
+        "LocationName": "LAN Castle - Enemy - Dungeon Change - Magic Dogoo",
         "Region": [
             "LAN Castle"
         ],
@@ -1781,7 +1781,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Sentientree",
+        "LocationName": "LAN Castle - Enemy - Dungeon Change - Sentientree",
         "Region": [
             "LAN Castle"
         ],
@@ -1796,7 +1796,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Sentientree",
+        "LocationName": "LAN Castle - Enemy - Dungeon Change - Viral Sentientree",
         "Region": [
             "LAN Castle"
         ],
@@ -1811,7 +1811,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lost Dragon",
+        "LocationName": "LAN Castle - Enemy - Dungeon Change - Lost Dragon",
         "Region": [
             "LAN Castle"
         ],
@@ -1826,7 +1826,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dreadnaught Dogoo",
+        "LocationName": "LAN Castle - Enemy - Dungeon Change - Dreadnaught Dogoo",
         "Region": [
             "LAN Castle"
         ],
@@ -1841,7 +1841,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Next-gen Ricky",
+        "LocationName": "LAN Castle - Enemy - Dungeon Change - Next-gen Ricky",
         "Region": [
             "LAN Castle"
         ],
@@ -1856,7 +1856,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dinosauroid",
+        "LocationName": "LAN Castle - Enemy - Dungeon Change - Dinosauroid",
         "Region": [
             "LAN Castle"
         ],
@@ -1871,7 +1871,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Dinosauroid",
+        "LocationName": "LAN Castle - Enemy - Dungeon Change - Viral Dinosauroid",
         "Region": [
             "LAN Castle"
         ],
@@ -1886,7 +1886,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Custom Bit",
+        "LocationName": "Lost Ruins - Enemy - Custom Bit",
         "Region": [
             "Lost Ruins"
         ],
@@ -1901,7 +1901,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Malvader",
+        "LocationName": "Lost Ruins - Enemy - Malvader",
         "Region": [
             "Lost Ruins"
         ],
@@ -1916,7 +1916,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Killer Spider",
+        "LocationName": "Lost Ruins - Enemy - Killer Spider",
         "Region": [
             "Lost Ruins"
         ],
@@ -1931,7 +1931,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Boxer Cat",
+        "LocationName": "Lost Ruins - Enemy - Boxer Cat",
         "Region": [
             "Lost Ruins"
         ],
@@ -1946,7 +1946,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Heavy Tank",
+        "LocationName": "Lost Ruins - Enemy - Heavy Tank",
         "Region": [
             "Lost Ruins"
         ],
@@ -1961,7 +1961,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Antares",
+        "LocationName": "Lost Ruins - Enemy - Add Enemies - Antares",
         "Region": [
             "Lost Ruins"
         ],
@@ -1976,7 +1976,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ruins Dragon",
+        "LocationName": "Lost Ruins - Enemy - Add Enemies - Ruins Dragon",
         "Region": [
             "Lost Ruins"
         ],
@@ -1991,7 +1991,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Bunnyvader",
+        "LocationName": "Lowee Global Expo - East - Enemy - Bunnyvader",
         "Region": [
             "Lowee Global Expo - East"
         ],
@@ -2006,7 +2006,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Bunnyvader",
+        "LocationName": "Lowee Global Expo - East - Enemy - Viral Bunnyvader",
         "Region": [
             "Lowee Global Expo - East"
         ],
@@ -2021,7 +2021,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Kupokitty",
+        "LocationName": "Lowee Global Expo - East - Enemy - Kupokitty",
         "Region": [
             "Lowee Global Expo - East"
         ],
@@ -2036,7 +2036,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Terits",
+        "LocationName": "Lowee Global Expo - East - Enemy - Terits",
         "Region": [
             "Lowee Global Expo - East"
         ],
@@ -2051,7 +2051,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ice Fenrir",
+        "LocationName": "Lowee Global Expo - (East / West) / Powerlevel Island - Enemy - Ice Fenrir",
         "Region": [
             "Powerlevel Island",
             "Lowee Global Expo - West",
@@ -2068,7 +2068,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Fetigal",
+        "LocationName": "Lowee Global Expo - East - Enemy - Dungeon Change - Fetigal",
         "Region": [
             "Lowee Global Expo - East"
         ],
@@ -2083,7 +2083,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lean Tuna",
+        "LocationName": "Lowee Global Expo - East - Enemy - Dungeon Change - Lean Tuna",
         "Region": [
             "Lowee Global Expo - East"
         ],
@@ -2098,7 +2098,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Frozen Skull",
+        "LocationName": "Lowee Global Expo - East - Enemy - Dungeon Change - Frozen Skull",
         "Region": [
             "Lowee Global Expo - East"
         ],
@@ -2113,7 +2113,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Ice Fenrir",
+        "LocationName": "Lowee Global Expo - East - Enemy - Dungeon Change - Tough Ice Fenrir",
         "Region": [
             "Lowee Global Expo - East"
         ],
@@ -2128,7 +2128,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Minivader",
+        "LocationName": "Lowee Global Expo - West - Enemy - Minivader",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2143,7 +2143,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Bear Balancer",
+        "LocationName": "Lowee Global Expo - West - Enemy - Bear Balancer",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2158,7 +2158,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - DSTT",
+        "LocationName": "Lowee Global Expo - West - Enemy - DSTT",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2173,7 +2173,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Ice Garuda",
+        "LocationName": "Lowee Global Expo - West - Enemy - Dungeon Change - Tough Ice Garuda",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2188,7 +2188,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Eggplaladin",
+        "LocationName": "Lowee Global Expo - West - Enemy - Dungeon Change - Tough Eggplaladin",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2203,7 +2203,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ice Golem",
+        "LocationName": "Lowee Global Expo - West - Enemy - Dungeon Change - Ice Golem",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2218,7 +2218,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Ice Golem",
+        "LocationName": "Lowee Global Expo - West - Enemy - Dungeon Change - Viral Ice Golem",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2233,7 +2233,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - High Heal Dogoo",
+        "LocationName": "Lowee Global Expo - West - Enemy - Dungeon Change - High Heal Dogoo",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2248,7 +2248,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Magic Stone",
+        "LocationName": "Lowee Global Expo - West - Enemy - Dungeon Change - Magic Stone",
         "Region": [
             "Lowee Global Expo - West"
         ],
@@ -2263,7 +2263,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Red Dogoo",
+        "LocationName": "Midcompany - Enemy - Red Dogoo",
         "Region": [
             "Midcompany"
         ],
@@ -2278,7 +2278,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Elephantvader",
+        "LocationName": "Midcompany - Enemy - Elephantvader",
         "Region": [
             "Midcompany"
         ],
@@ -2293,7 +2293,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Elephantvader",
+        "LocationName": "Midcompany - Enemy - Viral Elephantvader",
         "Region": [
             "Midcompany"
         ],
@@ -2308,7 +2308,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - R-4",
+        "LocationName": "Midcompany - Enemy - R-4",
         "Region": [
             "Midcompany"
         ],
@@ -2323,7 +2323,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - R4i-SDHC",
+        "LocationName": "Midcompany - Enemy - R4i-SDHC",
         "Region": [
             "Midcompany"
         ],
@@ -2338,7 +2338,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Boxbird",
+        "LocationName": "Midcompany - Enemy - Dungeon Change - Boxbird",
         "Region": [
             "Midcompany"
         ],
@@ -2353,7 +2353,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Fairyfly",
+        "LocationName": "Midcompany - Enemy - Dungeon Change - Fairyfly",
         "Region": [
             "Midcompany"
         ],
@@ -2368,7 +2368,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Fairyfly",
+        "LocationName": "Midcompany - Enemy - Dungeon Change - Viral Fairyfly",
         "Region": [
             "Midcompany"
         ],
@@ -2383,7 +2383,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - SDHC",
+        "LocationName": "Midcompany - Enemy - Dungeon Change - SDHC",
         "Region": [
             "Midcompany"
         ],
@@ -2398,7 +2398,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough R4i-SDHC",
+        "LocationName": "Midcompany - Enemy - Dungeon Change - Tough R4i-SDHC",
         "Region": [
             "Midcompany"
         ],
@@ -2413,7 +2413,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Killachine",
+        "LocationName": "Midcompany - Enemy - Dungeon Change - Tough Killachine",
         "Region": [
             "Midcompany"
         ],
@@ -2428,7 +2428,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Hero Craft",
+        "LocationName": "Midcompany - Enemy - Dungeon Change - Tough Hero Craft",
         "Region": [
             "Midcompany"
         ],
@@ -2443,7 +2443,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Killmochine",
+        "LocationName": "Midcompany - Enemy - Add Enemies - Killmochine",
         "Region": [
             "Midcompany"
         ],
@@ -2458,7 +2458,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Hero Craft",
+        "LocationName": "Midcompany - Enemy - Add Enemies - Hero Craft",
         "Region": [
             "Midcompany"
         ],
@@ -2473,7 +2473,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Carroteer",
+        "LocationName": "Panan Jungle - Enemy - Carroteer",
         "Region": [
             "Panan Jungle"
         ],
@@ -2488,7 +2488,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Spacevader",
+        "LocationName": "Panan Jungle - Enemy - Spacevader",
         "Region": [
             "Panan Jungle"
         ],
@@ -2503,7 +2503,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Armor Shell",
+        "LocationName": "Panan Jungle - Enemy - Armor Shell",
         "Region": [
             "Panan Jungle"
         ],
@@ -2518,7 +2518,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tricky Horsebird",
+        "LocationName": "Panan Jungle - Enemy - Tricky Horsebird",
         "Region": [
             "Panan Jungle"
         ],
@@ -2533,7 +2533,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Blazing Horsebird",
+        "LocationName": "Panan Jungle - Enemy - Blazing Horsebird",
         "Region": [
             "Panan Jungle"
         ],
@@ -2548,7 +2548,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Forest Crab",
+        "LocationName": "Panan Jungle - Enemy - Forest Crab",
         "Region": [
             "Panan Jungle"
         ],
@@ -2563,7 +2563,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Cat Squirrel Rider",
+        "LocationName": "Panan Jungle - Enemy - Add Enemies - Cat Squirrel Rider",
         "Region": [
             "Panan Jungle"
         ],
@@ -2578,7 +2578,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ultra Shampuru",
+        "LocationName": "Panan Jungle - Enemy - Add Enemies - - Ultra Shampuru",
         "Region": [
             "Panan Jungle"
         ],
@@ -2593,7 +2593,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Skeleton",
+        "LocationName": "Powerlevel Island - Enemy - Skeleton",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2608,7 +2608,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Child Wolf",
+        "LocationName": "Powerlevel Island - Enemy - Child Wolf",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2623,7 +2623,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Child Wolf",
+        "LocationName": "Powerlevel Island - Enemy - Viral Child Wolf",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2638,7 +2638,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Boomerang",
+        "LocationName": "Powerlevel Island - Enemy - Boomerang",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2653,7 +2653,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Strange Person",
+        "LocationName": "Powerlevel Island - Enemy - Strange Person",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2668,7 +2668,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Mega Turtle",
+        "LocationName": "Powerlevel Island - Enemy - Add Enemies - Mega Turtle",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2683,7 +2683,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Eggplaladin",
+        "LocationName": "Lowee Global Expo - (East / West) / Powerlevel Island - Enemy - Add Enemies - Eggplaladin",
         "Region": [
             "Powerlevel Island",
             "Lowee Global Expo - East",
@@ -2700,7 +2700,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ice Garuda",
+        "LocationName": "Lowee Global Expo - (East / West) - Enemy - Add Enemies - Ice Garuda",
         "Region": [
             "Lowee Global Expo - East",
             "Lowee Global Expo - West"
@@ -2716,7 +2716,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Rigvader",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Rigvader",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2731,7 +2731,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Rigvader",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Viral Rigvader",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2746,7 +2746,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Watermemon",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Watermemon",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2761,7 +2761,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Watermemon",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Viral Watermemon",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2776,7 +2776,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Sergeant Froggy",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Sergeant Froggy",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2791,7 +2791,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Coelacanth",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Coelacanth",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2806,7 +2806,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Coelacanth",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Viral Coelacanth",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2821,7 +2821,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Cyber Dolphin",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Cyber Dolphin",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2836,7 +2836,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lizard King",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Lizard King",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2851,7 +2851,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Cerberus",
+        "LocationName": "Powerlevel Island - Enemy - Dungeon Change - Cerberus",
         "Region": [
             "Powerlevel Island"
         ],
@@ -2866,7 +2866,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Babyvader",
+        "LocationName": "Rebeat Resort - Enemy - Babyvader",
         "Region": [
             "Rebeat Resort"
         ],
@@ -2881,7 +2881,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Frog-in-the-box",
+        "LocationName": "Rebeat Resort - Enemy - Frog-in-the-box",
         "Region": [
             "Rebeat Resort"
         ],
@@ -2896,7 +2896,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Fish Zombie",
+        "LocationName": "Rebeat Resort / Septent Resort - Enemy - Fish Zombie",
         "Region": [
             "Rebeat Resort",
             "Septent Resort"
@@ -2912,7 +2912,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Fish Zombie",
+        "LocationName": "Rebeat Resort / Septent Resort - Enemy - Viral Fish Zombie",
         "Region": [
             "Septent Resort",
             "Rebeat Resort"
@@ -2928,7 +2928,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - King Crab",
+        "LocationName": "Rebeat Resort - Enemy - King Crab",
         "Region": [
             "Rebeat Resort"
         ],
@@ -2943,7 +2943,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Boss Lizard",
+        "LocationName": "Rebeat Resort - Enemy - Add Enemies - Boss Lizard",
         "Region": [
             "Rebeat Resort"
         ],
@@ -2958,7 +2958,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Crazy Buff Shampuru",
+        "LocationName": "Rebeat Resort - Enemy - Add Enemies - Crazy Buff Shampuru",
         "Region": [
             "Rebeat Resort"
         ],
@@ -2973,7 +2973,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - West Point",
+        "LocationName": "Septent Resort - Enemy - West Point",
         "Region": [
             "Septent Resort"
         ],
@@ -2988,7 +2988,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral West Point",
+        "LocationName": "Septent Resort - Enemy - Viral West Point",
         "Region": [
             "Septent Resort"
         ],
@@ -3003,7 +3003,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Bashful",
+        "LocationName": "Septent Resort - Enemy - Bashful",
         "Region": [
             "Septent Resort"
         ],
@@ -3018,7 +3018,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ms. Bashful",
+        "LocationName": "Septent Resort - Enemy - Ms. Bashful",
         "Region": [
             "Septent Resort"
         ],
@@ -3033,7 +3033,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dolphin",
+        "LocationName": "Septent Resort - Enemy - Dolphin",
         "Region": [
             "Septent Resort"
         ],
@@ -3048,7 +3048,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - King Boxbird",
+        "LocationName": "Septent Resort - Enemy - Dungeon Change - King Boxbird",
         "Region": [
             "Septent Resort"
         ],
@@ -3063,7 +3063,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Penguin",
+        "LocationName": "Septent Resort - Enemy - Dungeon Change - Penguin",
         "Region": [
             "Septent Resort"
         ],
@@ -3078,7 +3078,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Rafflesia",
+        "LocationName": "Septent Resort - Enemy - Dungeon Change - Rafflesia",
         "Region": [
             "Septent Resort"
         ],
@@ -3093,7 +3093,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Rafflesia",
+        "LocationName": "Septent Resort - Enemy - Dungeon Change - Viral Rafflesia",
         "Region": [
             "Septent Resort"
         ],
@@ -3108,7 +3108,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - 1000 Year Dolphin",
+        "LocationName": "Septent Resort - Enemy - Dungeon Change - 1000 Year Dolphin",
         "Region": [
             "Septent Resort"
         ],
@@ -3123,7 +3123,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Blue Whale",
+        "LocationName": "Septent Resort - Enemy - Dungeon Change - Blue Whale",
         "Region": [
             "Septent Resort"
         ],
@@ -3138,7 +3138,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Volcano Turtle",
+        "LocationName": "Septent Resort - Enemy - Dungeon Change - Volcano Turtle",
         "Region": [
             "Septent Resort"
         ],
@@ -3153,7 +3153,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Whale",
+        "LocationName": "Septent Resort - Enemy - Add Enemies - Whale",
         "Region": [
             "Septent Resort"
         ],
@@ -3168,7 +3168,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Turtle",
+        "LocationName": "Septent Resort - Enemy - Add Enemies - Turtle",
         "Region": [
             "Septent Resort"
         ],
@@ -3183,7 +3183,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Heretical Dogoo",
+        "LocationName": "Severed Dimension Depths - Enemy - Heretical Dogoo",
         "Region": [
             "Severed Dimension Depths"
         ],
@@ -3198,7 +3198,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Super FX Doctor",
+        "LocationName": "Severed Dimension (Depths) - Enemy - Super FX Doctor",
         "Region": [
             "Severed Dimension",
             "Severed Dimension Depths"
@@ -3214,7 +3214,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ruffian Cat",
+        "LocationName": "Severed Dimension Depths - Enemy - Ruffian Cat",
         "Region": [
             "Severed Dimension Depths"
         ],
@@ -3229,7 +3229,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - EDGE",
+        "LocationName": "Severed Dimension Depths - Enemy - EDGE",
         "Region": [
             "Severed Dimension Depths"
         ],
@@ -3244,7 +3244,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Demonic Fenrir",
+        "LocationName": "Severed Dimension (Depths) - Enemy - Demonic Fenrir",
         "Region": [
             "Severed Dimension",
             "Severed Dimension Depths"
@@ -3260,7 +3260,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Weirdo Shadow",
+        "LocationName": "Severed Dimension - Enemy - Weirdo Shadow",
         "Region": [
             "Severed Dimension"
         ],
@@ -3275,7 +3275,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Sicko Shadow",
+        "LocationName": "Severed Dimension - Enemy - Sicko Shadow",
         "Region": [
             "Severed Dimension"
         ],
@@ -3290,7 +3290,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Greedy Shadow",
+        "LocationName": "Severed Dimension - Enemy - Greedy Shadow",
         "Region": [
             "Severed Dimension"
         ],
@@ -3305,7 +3305,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - ASCII Orchestra",
+        "LocationName": "Severed Dimension - Enemy - ASCII Orchestra",
         "Region": [
             "Severed Dimension"
         ],
@@ -3320,7 +3320,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dogoo France",
+        "LocationName": "Sublie Road - Enemy - Dogoo France",
         "Region": [
             "Sublie Road"
         ],
@@ -3335,7 +3335,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - R-4 Custom",
+        "LocationName": "Sublie Road - Enemy - R-4 Custom",
         "Region": [
             "Sublie Road"
         ],
@@ -3350,7 +3350,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Super FX Professor",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Super FX Professor",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -3365,7 +3365,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Nemesis Spider",
+        "LocationName": "Sublie Road - Enemy - Nemesis Spider",
         "Region": [
             "Sublie Road"
         ],
@@ -3380,7 +3380,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tortoise",
+        "LocationName": "Sublie Road - Enemy - Tortoise",
         "Region": [
             "Sublie Road"
         ],
@@ -3395,7 +3395,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Yayozu Hinokami",
+        "LocationName": "Sublie Road - Enemy - Add Enemies - Yayozu Hinokami",
         "Region": [
             "Sublie Road"
         ],
@@ -3410,7 +3410,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dominance Machine",
+        "LocationName": "Sublie Road - Enemy - Add Enemies - Dominance Machine",
         "Region": [
             "Sublie Road"
         ],
@@ -3425,7 +3425,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tote",
+        "LocationName": "Trinity Marsh - Enemy - Tote",
         "Region": [
             "Trinity Marsh"
         ],
@@ -3440,7 +3440,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tempo",
+        "LocationName": "Trinity Marsh - Enemy - Tempo",
         "Region": [
             "Trinity Marsh"
         ],
@@ -3455,7 +3455,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Empole",
+        "LocationName": "Trinity Marsh - Enemy - Empole",
         "Region": [
             "Trinity Marsh"
         ],
@@ -3470,7 +3470,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Pole",
+        "LocationName": "Trinity Marsh - Enemy - Pole",
         "Region": [
             "Trinity Marsh"
         ],
@@ -3485,7 +3485,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Totempole",
+        "LocationName": "Trinity Marsh - Enemy - Totempole",
         "Region": [
             "Trinity Marsh"
         ],
@@ -3500,7 +3500,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Royal Dragon",
+        "LocationName": "Trinity Marsh - Enemy - Royal Dragon",
         "Region": [
             "Trinity Marsh"
         ],
@@ -3515,7 +3515,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Unplanned Dogoo",
+        "LocationName": "Trinity Marsh - Enemy - Add Enemies - Unplanned Dogoo",
         "Region": [
             "Trinity Marsh"
         ],
@@ -3530,7 +3530,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Legacy",
+        "LocationName": "Trinity Marsh - Enemy - Add Enemies - Legacy",
         "Region": [
             "Trinity Marsh"
         ],
@@ -3545,7 +3545,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ms. Bomb-omburai",
+        "LocationName": "Underverse Depths - Enemy - Ms. Bomb-omburai",
         "Region": [
             "Underverse Depths"
         ],
@@ -3560,7 +3560,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Apeldoom",
+        "LocationName": "Underverse Depths - Enemy - Apeldoom",
         "Region": [
             "Underverse Depths"
         ],
@@ -3575,7 +3575,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Pal Shell",
+        "LocationName": "Underverse Depths - Enemy - Pal Shell",
         "Region": [
             "Underverse Depths"
         ],
@@ -3590,7 +3590,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Plumindigo",
+        "LocationName": "Underverse - Enemy - Plumindigo",
         "Region": [
             "Underverse"
         ],
@@ -3605,7 +3605,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Red Babyvader",
+        "LocationName": "Underverse - Enemy - Red Babyvader",
         "Region": [
             "Underverse"
         ],
@@ -3620,7 +3620,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Blinky",
+        "LocationName": "Underverse - Enemy - Blinky",
         "Region": [
             "Underverse"
         ],
@@ -3635,7 +3635,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Ms. Blinky",
+        "LocationName": "Underverse - Enemy - Ms. Blinky",
         "Region": [
             "Underverse"
         ],
@@ -3650,7 +3650,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Flame Fenrir",
+        "LocationName": "Underverse - Enemy - Flame Fenrir",
         "Region": [
             "Underverse"
         ],
@@ -3665,7 +3665,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lost Soldier",
+        "LocationName": "Underverse (Depths) - Enemy = Add Enemies - Lost Soldier",
         "Region": [
             "Underverse",
             "Underverse Depths"
@@ -3681,7 +3681,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Achilles",
+        "LocationName": "Underverse (Depths) - Enemy = Add Enemies - Achilles",
         "Region": [
             "Underverse",
             "Underverse Depths"
@@ -3697,7 +3697,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Lost Soldier",
+        "LocationName": "Underverse (Depths) - Enemy = Dungeon Change - Tough Lost Soldier",
         "Region": [
             "Underverse",
             "Underverse Depths"
@@ -3713,7 +3713,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Blaze Golem",
+        "LocationName": "Underverse - Enemy = Dungeon Change - Blaze Golem",
         "Region": [
             "Underverse"
         ],
@@ -3728,7 +3728,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Blaze Golem",
+        "LocationName": "Underverse - Enemy = Dungeon Change - Viral Blaze Golem",
         "Region": [
             "Underverse"
         ],
@@ -3743,7 +3743,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Rukh",
+        "LocationName": "Underverse - Enemy = Dungeon Change - Rukh",
         "Region": [
             "Underverse"
         ],
@@ -3758,7 +3758,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Rukh",
+        "LocationName": "Underverse - Enemy = Dungeon Change - Viral Rukh",
         "Region": [
             "Underverse"
         ],
@@ -3773,7 +3773,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Volcano Crab",
+        "LocationName": "Underverse - Enemy = Dungeon Change - Volcano Crab",
         "Region": [
             "Underverse"
         ],
@@ -3788,7 +3788,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Flame Skeleton",
+        "LocationName": "Underverse - Enemy = Dungeon Change - Flame Skeleton",
         "Region": [
             "Underverse"
         ],
@@ -3803,7 +3803,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Mega Spider",
+        "LocationName": "Underverse - Enemy = Dungeon Change - Mega Spider",
         "Region": [
             "Underverse"
         ],
@@ -3818,7 +3818,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Numb Dogoo",
+        "LocationName": "Underverse - Enemy = Dungeon Change - Numb Dogoo",
         "Region": [
             "Underverse"
         ],
@@ -3833,7 +3833,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Flame Fenrir",
+        "LocationName": "Underverse Depths - Enemy = Dungeon Change - Tough Flame Fenrir",
         "Region": [
             "Underverse Depths"
         ],
@@ -3848,7 +3848,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Achilles",
+        "LocationName": "Underverse Depths - Enemy = Dungeon Change - Tough Achilles",
         "Region": [
             "Underverse Depths"
         ],
@@ -3863,7 +3863,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Fungus",
+        "LocationName": "Virtua Forest - Depths - Enemy - Fungus",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -3878,7 +3878,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Fungus",
+        "LocationName": "Virtua Forest - Depths - Enemy - Viral Fungus",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -3893,7 +3893,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Piranha Flower",
+        "LocationName": "Virtua Forest - Depths - Enemy - Piranha Flower",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -3908,7 +3908,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Spider",
+        "LocationName": "Virtua Forest - Depths - Enemy - Spider",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -3923,7 +3923,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Hoinin",
+        "LocationName": "Virtua Forest - Depths - Enemy - Hoinin",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -3938,7 +3938,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dogoo",
+        "LocationName": "Virtua Forest - Enemy - Dogoo",
         "Region": [
             "Virtua Forest"
         ],
@@ -3953,7 +3953,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tulip",
+        "LocationName": "Virtua Forest - Enemy - Tulip",
         "Region": [
             "Virtua Forest"
         ],
@@ -3968,7 +3968,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Radisher",
+        "LocationName": "Virtua Forest - Enemy - Radisher",
         "Region": [
             "Virtua Forest"
         ],
@@ -3983,7 +3983,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Real Gamer",
+        "LocationName": "Virtua Forest - Enemy - Real Gamer",
         "Region": [
             "Virtua Forest"
         ],
@@ -3998,7 +3998,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Grandogoo",
+        "LocationName": "Virtua Forest - Enemy - Grandogoo",
         "Region": [
             "Virtua Forest"
         ],
@@ -4013,7 +4013,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Horsebird Leader",
+        "LocationName": "Virtua Forest - Enemy - Horsebird Leader",
         "Region": [
             "Virtua Forest"
         ],
@@ -4028,7 +4028,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Poxvader",
+        "LocationName": "World Labyrinth - 1st Floor - Enemy - Poxvader",
         "Region": [
             "World Labyrinth - 1st Floor"
         ],
@@ -4043,7 +4043,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tetsri",
+        "LocationName": "World Labyrinth - 1st Floor - Enemy - Tetsri",
         "Region": [
             "World Labyrinth - 1st Floor"
         ],
@@ -4058,7 +4058,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tokimeki Sister",
+        "LocationName": "World Labyrinth - 1st Floor - Enemy - Tokimeki Sister",
         "Region": [
             "World Labyrinth - 1st Floor"
         ],
@@ -4073,7 +4073,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Phoenix",
+        "LocationName": "World Labyrinth - (1st / 2nd) Floor / Hellfire Hollow - Enemy - Phoenix",
         "Region": [
             "World Labyrinth - 2nd Floor",
             "World Labyrinth - 1st Floor",
@@ -4090,7 +4090,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dogone",
+        "LocationName": "World Labyrinth - 1st Floor - Enemy - Dungeon Change - Dogone",
         "Region": [
             "World Labyrinth - 1st Floor"
         ],
@@ -4105,7 +4105,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Hachibei",
+        "LocationName": "World Labyrinth - 1st Floor - Enemy - Dungeon Change - Hachibei",
         "Region": [
             "World Labyrinth - 1st Floor"
         ],
@@ -4120,7 +4120,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tom",
+        "LocationName": "World Labyrinth - 1st Floor - Enemy - Dungeon Change - Tom",
         "Region": [
             "World Labyrinth - 1st Floor"
         ],
@@ -4135,7 +4135,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Hyakushiki Weapon",
+        "LocationName": "World Labyrinth - (1st / 2nd) Floor - Enemy - Dungeon Change - Hyakushiki Weapon",
         "Region": [
             "World Labyrinth - 1st Floor",
             "World Labyrinth - 2nd Floor"
@@ -4151,7 +4151,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Magatsu Hinokami",
+        "LocationName": "World Labyrinth - (1st / 2nd) Floor - Enemy - Dungeon Change - Magatsu Hinokami",
         "Region": [
             "World Labyrinth - 1st Floor",
             "World Labyrinth - 2nd Floor"
@@ -4167,7 +4167,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Fomalhaut",
+        "LocationName": "World Labyrinth - (1st / 2nd) Floor - Enemy - Dungeon Change - Fomalhaut",
         "Region": [
             "World Labyrinth - 1st Floor",
             "World Labyrinth - 2nd Floor"
@@ -4183,7 +4183,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Sealed Calamity",
+        "LocationName": "World Labyrinth - (1st / 2nd) Floor - Enemy - Add Enemies - Sealed Calamity",
         "Region": [
             "World Labyrinth - 1st Floor",
             "World Labyrinth - 2nd Floor"
@@ -4199,7 +4199,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Deneb",
+        "LocationName": "World Labyrinth - (1st / 2nd) Floor - Enemy - Add Enemies - Deneb",
         "Region": [
             "World Labyrinth - 1st Floor",
             "World Labyrinth - 2nd Floor"
@@ -4215,7 +4215,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lionvader",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Lionvader",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4230,7 +4230,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Lionvader",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Viral Lionvader",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4245,7 +4245,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Terist",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Terist",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4260,7 +4260,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Plum-met",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Plum-met",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4275,7 +4275,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Nue",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Nue",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4290,7 +4290,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Nue",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Viral Nue",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4305,7 +4305,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Gray Wolf",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Gray Wolf",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4320,7 +4320,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Gray Wolf",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Viral Gray Wolf",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4335,7 +4335,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Alfred",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Alfred",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4350,7 +4350,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Black Spider",
+        "LocationName": "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Black Spider",
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
@@ -4365,7 +4365,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Dangerous Shampuru",
+        "LocationName": "Darkness 60 - Enemy - Dungeon Change - Dangerous Shampuru",
         "Region": [
             "Darkness 60"
         ],
@@ -4380,7 +4380,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Maximus Dogoous",
+        "LocationName": "Darkness 60 - Enemy - Dungeon Change - Maximus Dogoous",
         "Region": [
             "Darkness 60"
         ],
@@ -4395,7 +4395,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Epsilon",
+        "LocationName": "Darkness 60 - Enemy - Dungeon Change - Epsilon",
         "Region": [
             "Darkness 60"
         ],
@@ -4410,7 +4410,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Crystal Golem",
+        "LocationName": "Darkness 60 - Enemy - Dungeon Change - Crystal Golem",
         "Region": [
             "Darkness 60"
         ],
@@ -4425,7 +4425,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Crystal Golem",
+        "LocationName": "Darkness 60 - Enemy - Dungeon Change - Viral Crystal Golem",
         "Region": [
             "Darkness 60"
         ],
@@ -4440,7 +4440,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Healing Dogoo",
+        "LocationName": "Darkness 60 - Enemy - Dungeon Change - Healing Dogoo",
         "Region": [
             "Darkness 60"
         ],
@@ -4455,7 +4455,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Paradise Avian",
+        "LocationName": "Virtua Forest - Depths - Enemy - Dungeon Change - Paradise Avian",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -4470,7 +4470,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Paradise Avian",
+        "LocationName": "Virtua Forest - Depths - Enemy - Dungeon Change - Viral Paradise Avian",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -4485,7 +4485,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Heavy Dragoon",
+        "LocationName": "Virtua Forest - Depths - Enemy - Dungeon Change - Heavy Dragoon",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -4500,7 +4500,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Heavy Dragoon",
+        "LocationName": "Virtua Forest - Depths - Enemy - Dungeon Change - Viral Heavy Dragoon",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -4515,7 +4515,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Lightbulb Angel",
+        "LocationName": "Virtua Forest - Depths - Enemy - Dungeon Change - Lightbulb Angel",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -4530,7 +4530,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Nihil",
+        "LocationName": "Virtua Forest - Depths - Enemy - Dungeon Change - Nihil",
         "Region": [
             "Virtua Forest - Depths"
         ],
@@ -4545,7 +4545,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Canopus",
+        "LocationName": "Severed Dimension (Depths) - Enemy - Add Enemies - Canopus",
         "Region": [
             "Severed Dimension",
             "Severed Dimension Depths"
@@ -4561,7 +4561,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Roc",
+        "LocationName": "Severed Dimension (Depths) - Enemy - Add Enemies - Roc",
         "Region": [
             "Severed Dimension",
             "Severed Dimension Depths"
@@ -4577,7 +4577,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Old Man Deus",
+        "LocationName": "Severed Dimension - Enemy - Dungeon Change - Old Man Deus",
         "Region": [
             "Severed Dimension"
         ],
@@ -4592,7 +4592,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Cuberial",
+        "LocationName": "Severed Dimension - Enemy - Dungeon Change - Cuberial",
         "Region": [
             "Severed Dimension"
         ],
@@ -4607,7 +4607,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Aluna",
+        "LocationName": "Severed Dimension - Enemy - Dungeon Change - Aluna",
         "Region": [
             "Severed Dimension"
         ],
@@ -4622,7 +4622,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Aluna",
+        "LocationName": "Severed Dimension - Enemy - Dungeon Change - Viral Aluna",
         "Region": [
             "Severed Dimension"
         ],
@@ -4637,7 +4637,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Demonic Fenrir",
+        "LocationName": "Severed Dimension (Depths) - Enemy - Dungeon Change - Tough Demonic Fenrir",
         "Region": [
             "Severed Dimension",
             "Severed Dimension Depths"
@@ -4653,7 +4653,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Auto Surveillance",
+        "LocationName": "Severed Dimension Depths - Enemy - Dungeon Change - Auto Surveillance",
         "Region": [
             "Severed Dimension Depths"
         ],
@@ -4668,7 +4668,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Rebirth Hand",
+        "LocationName": "Severed Dimension Depths - Enemy - Dungeon Change - Rebirth Hand",
         "Region": [
             "Severed Dimension Depths"
         ],
@@ -4683,7 +4683,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Wild Dog",
+        "LocationName": "Severed Dimension Depths - Enemy - Dungeon Change - Wild Dog",
         "Region": [
             "Severed Dimension Depths"
         ],
@@ -4698,7 +4698,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Wild Dog",
+        "LocationName": "Severed Dimension Depths - Enemy - Dungeon Change - Viral Wild Dog",
         "Region": [
             "Severed Dimension Depths"
         ],
@@ -4713,7 +4713,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Canopus",
+        "LocationName": "Severed Dimension - Enemy - Dungeon Change - Tough Canopus",
         "Region": [
             "Severed Dimension"
         ],
@@ -4728,7 +4728,7 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Tough Roc",
+        "LocationName": "Severed Dimension Depths - Enemy - Dungeon Change - Tough Roc",
         "Region": [
             "Severed Dimension Depths"
         ],
