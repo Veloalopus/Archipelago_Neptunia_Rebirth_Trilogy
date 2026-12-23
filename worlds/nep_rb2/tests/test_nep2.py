@@ -39,5 +39,5 @@ class TestApWorld(Nep2RBTestBase):
         items = ["Progressive Armor","Noire - Progressive Weapons","Character - Histoire","LEVEL_20","Dungeon - Midcompany","ADD_ENEMIES_MIDCOMPANY","CHANGE_ITEMS_MIDCOMPANY","CHANGE_DUNGEON_MIDCOMPANY"]
         self.collect_by_name(items)
         self.assertTrue(self.can_reach_region("Midcompany"))
-        self.assertFalse(self.can_reach_region("Enemy - Killmochine"))
+        self.assertFalse(self.can_reach_region("Midcompany - Add Enemies - Killmochine"))
         self.assertFalse(self.can_reach_location("Farm PACHIMON_CIRCUIT"))

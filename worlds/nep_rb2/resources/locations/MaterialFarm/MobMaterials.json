@@ -3,8 +3,8 @@
         "Item": "FARM_DOGOO_JELLY",
         "LocationName": "Farm DOGOO_JELLY",
         "Region": [
-            "Virtua Forest - Enemy - Dogoo",
-            "Sublie Road - Enemy - Dogoo France"
+           "Virtua Forest - Dogoo",
+           "Sublie Road - Dogoo France"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -15,7 +15,7 @@
         "Item": "FARM_GRAND_JELLY",
         "LocationName": "Farm GRAND_JELLY",
         "Region": [
-            "Virtua Forest - Enemy - Grandogoo"
+           "Virtua Forest - Grandogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -26,7 +26,7 @@
         "Item": "FARM_YELLOW_PETAL",
         "LocationName": "Farm YELLOW_PETAL",
         "Region": [
-            "Virtua Forest - Enemy - Tulip"
+           "Virtua Forest - Tulip"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -37,7 +37,7 @@
         "Item": "FARM_SQUARE_EYEGLASSES",
         "LocationName": "Farm SQUARE_EYEGLASSES",
         "Region": [
-            "Virtua Forest - Enemy - Real Gamer"
+           "Virtua Forest - Real Gamer"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -48,7 +48,7 @@
         "Item": "FARM_HORSEBIRD_WING",
         "LocationName": "Farm HORSEBIRD_WING",
         "Region": [
-            "Virtua Forest - Enemy - Horsebird Leader"
+           "Virtua Forest - Horsebird Leader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -59,7 +59,7 @@
         "Item": "FARM_RADISHER_LEAF",
         "LocationName": "Farm RADISHER_LEAF",
         "Region": [
-            "Virtua Forest - Enemy - Radisher"
+           "Virtua Forest - Radisher"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -70,7 +70,7 @@
         "Item": "FARM_DOT_ANTENNA",
         "LocationName": "Farm DOT_ANTENNA",
         "Region": [
-            "Darkness 60 - Enemy - Pixelvader"
+           "Darkness 60 - Pixelvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -81,7 +81,7 @@
         "Item": "FARM_RAG",
         "LocationName": "Farm RAG",
         "Region": [
-            "Darkness 60 - Enemy - Clyde"
+           "Darkness 60 - Clyde"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -92,7 +92,7 @@
         "Item": "FARM_BLUE_RIBBON",
         "LocationName": "Farm BLUE_RIBBON",
         "Region": [
-            "Darkness 60 - Enemy - Ms. Clyde"
+           "Darkness 60 - Ms. Clyde"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -103,7 +103,7 @@
         "Item": "FARM_ILLEGAL_CHIP",
         "LocationName": "Farm ILLEGAL_CHIP",
         "Region": [
-            "Darkness 60 - Enemy - M-3"
+           "Darkness 60 - M-3"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -114,8 +114,8 @@
         "Item": "FARM_CRYSTAL_SKULL",
         "LocationName": "Farm CRYSTAL_SKULL",
         "Region": [
-            "Darkness 60 - Enemy - Dungeon Change - Crystal Golem",
-            "Darkness 60 - Enemy - Dungeon Change - Viral Crystal Golem"
+           "Darkness 60 - Dungeon Change - Crystal Golem",
+           "Darkness 60 - Dungeon Change - Viral Crystal Golem"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -126,7 +126,7 @@
         "Item": "FARM_RED_GEL_FEELER",
         "LocationName": "Farm RED_GEL_FEELER",
         "Region": [
-            "Darkness 60 - Enemy - Dungeon Change - Healing Dogoo"
+           "Darkness 60 - Dungeon Change - Healing Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -137,8 +137,8 @@
         "Item": "FARM_FUNGUSS_SPORES",
         "LocationName": "Farm FUNGUSS_SPORES",
         "Region": [
-            "Virtua Forest - Depths - Enemy - Fungus",
-            "Virtua Forest - Depths - Enemy - Viral Fungus"
+           "Virtua Forest - Depths - Fungus",
+           "Virtua Forest - Depths - Viral Fungus"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -149,7 +149,7 @@
         "Item": "FARM_HOININ_TENTACLES",
         "LocationName": "Farm HOININ_TENTACLES",
         "Region": [
-            "Virtua Forest - Depths - Enemy - Hoinin"
+           "Virtua Forest - Depths - Hoinin"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -160,7 +160,7 @@
         "Item": "FARM_PIRANHA_PETAL",
         "LocationName": "Farm PIRANHA_PETAL",
         "Region": [
-            "Virtua Forest - Depths - Enemy - Piranha Flower"
+           "Virtua Forest - Depths - Piranha Flower"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -171,8 +171,8 @@
         "Item": "FARM_SPIDER_WEB",
         "LocationName": "Farm SPIDER_WEB",
         "Region": [
-            "Virtua Forest - Depths - Enemy - Spider",
-            "Lost Ruins - Enemy - Killer Spider"
+           "Virtua Forest - Depths - Spider",
+           "Lost Ruins - Killer Spider"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -183,7 +183,7 @@
         "Item": "FARM_EARTH_RIPPER",
         "LocationName": "Farm EARTH_RIPPER",
         "Region": [
-            "Endless Zone / Virtua Forest - Depths - Enemy - Fenrisulfr"
+           "Endless Zone / Virtua Forest - Depths - Fenrisulfr"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -194,8 +194,8 @@
         "Item": "FARM_RAINBOW_WING",
         "LocationName": "Farm RAINBOW_WING",
         "Region": [
-            "Virtua Forest - Depths - Enemy - Dungeon Change - Paradise Avian",
-            "Virtua Forest - Depths - Enemy - Dungeon Change - Viral Paradise Avian"
+           "Virtua Forest - Depths - Dungeon Change - Paradise Avian",
+           "Virtua Forest - Depths - Dungeon Change - Viral Paradise Avian"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -206,8 +206,8 @@
         "Item": "FARM_MAGICAL_FRAGMENT",
         "LocationName": "Farm MAGICAL_FRAGMENT",
         "Region": [
-            "Virtua Forest - Depths - Enemy - Dungeon Change - Heavy Dragoon",
-            "Virtua Forest - Depths - Enemy - Dungeon Change - Viral Heavy Dragoon"
+           "Virtua Forest - Depths - Dungeon Change - Heavy Dragoon",
+           "Virtua Forest - Depths - Dungeon Change - Viral Heavy Dragoon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -218,7 +218,7 @@
         "Item": "FARM_MYSTERIOUS_RED_BALL",
         "LocationName": "Farm MYSTERIOUS_RED_BALL",
         "Region": [
-            "Virtua Forest - Depths - Enemy - Dungeon Change - Lightbulb Angel"
+           "Virtua Forest - Depths - Dungeon Change - Lightbulb Angel"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -229,7 +229,7 @@
         "Item": "FARM_GREEN_PLATE",
         "LocationName": "Farm GREEN_PLATE",
         "Region": [
-            "Rebeat Resort - Enemy - Babyvader"
+           "Rebeat Resort - Babyvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -240,7 +240,7 @@
         "Item": "FARM_GANG_MASK",
         "LocationName": "Farm GANG_MASK",
         "Region": [
-            "Endless Zone / Rebeat Resort - Enemy - Delinquent Cat"
+           "Endless Zone / Rebeat Resort - Delinquent Cat"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -251,7 +251,7 @@
         "Item": "FARM_CARDBOARD",
         "LocationName": "Farm CARDBOARD",
         "Region": [
-            "Rebeat Resort - Enemy - Frog-in-the-box"
+           "Rebeat Resort - Frog-in-the-box"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -262,8 +262,8 @@
         "Item": "FARM_FISH_SKELETON",
         "LocationName": "Farm FISH_SKELETON",
         "Region": [
-            "Rebeat Resort / Septent Resort - Enemy - Fish Zombie",
-            "Rebeat Resort / Septent Resort - Enemy - Viral Fish Zombie"
+           "Rebeat Resort / Septent Resort - Fish Zombie",
+           "Rebeat Resort / Septent Resort - Viral Fish Zombie"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -274,7 +274,7 @@
         "Item": "FARM_LARGE_PINCER",
         "LocationName": "Farm LARGE_PINCER",
         "Region": [
-            "Rebeat Resort - Enemy - King Crab"
+           "Rebeat Resort - King Crab"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -285,7 +285,7 @@
         "Item": "FARM_SHAMPURU_EAR",
         "LocationName": "Farm SHAMPURU_EAR",
         "Region": [
-            "Rebeat Resort - Enemy - Add Enemies - Crazy Buff Shampuru"
+           "Rebeat Resort - Add Enemies - Crazy Buff Shampuru"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -296,7 +296,7 @@
         "Item": "FARM_SMALL_CONDUCTOR",
         "LocationName": "Farm SMALL_CONDUCTOR",
         "Region": [
-            "Endless Zone / Midcompany - Enemy - Bit"
+           "Endless Zone / Midcompany - Bit"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -307,7 +307,7 @@
         "Item": "FARM_BOMB_FUSE",
         "LocationName": "Farm BOMB_FUSE",
         "Region": [
-            "Endless Zone - Enemy - Bomb-omburai"
+           "Endless Zone - Bomb-omburai"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -318,7 +318,7 @@
         "Item": "FARM_PREMIUM_JELLY",
         "LocationName": "Farm PREMIUM_JELLY",
         "Region": [
-            "Endless Zone - Enemy - Add Enemies - Huge Dogoo"
+           "Endless Zone - Add Enemies - Huge Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -329,7 +329,7 @@
         "Item": "FARM_ORANGE_JELLY",
         "LocationName": "Farm ORANGE_JELLY",
         "Region": [
-            "Midcompany - Enemy - Red Dogoo"
+           "Midcompany - Red Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -340,8 +340,8 @@
         "Item": "FARM_BLOCK_NOSE",
         "LocationName": "Farm BLOCK_NOSE",
         "Region": [
-            "Midcompany - Enemy - Elephantvader",
-            "Midcompany - Enemy - Viral Elephantvader"
+           "Midcompany - Elephantvader",
+           "Midcompany - Viral Elephantvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -352,8 +352,8 @@
         "Item": "FARM_ILLEGAL_MEMORY",
         "LocationName": "Farm ILLEGAL_MEMORY",
         "Region": [
-            "Midcompany - Enemy - R-4",
-            "Sublie Road - Enemy - R-4 Custom"
+           "Midcompany - R-4",
+           "Sublie Road - R-4 Custom"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -364,8 +364,8 @@
         "Item": "FARM_MAGIC_STONE",
         "LocationName": "Farm MAGIC_STONE",
         "Region": [
-            "Midcompany - Enemy - R4i-SDHC",
-            "Panan Jungle - Enemy - Armor Shell"
+           "Midcompany - R4i-SDHC",
+           "Panan Jungle - Armor Shell"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -376,7 +376,7 @@
         "Item": "FARM_PACHIMON_CIRCUIT",
         "LocationName": "Farm PACHIMON_CIRCUIT",
         "Region": [
-            "Midcompany - Enemy - Add Enemies - Killmochine"
+           "Midcompany - Add Enemies - Killmochine"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -387,7 +387,7 @@
         "Item": "FARM_BOXBIRD_WING",
         "LocationName": "Farm BOXBIRD_WING",
         "Region": [
-            "Midcompany - Enemy - Dungeon Change - Boxbird"
+           "Midcompany - Dungeon Change - Boxbird"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -398,8 +398,8 @@
         "Item": "FARM_PHANTOM_WING",
         "LocationName": "Farm PHANTOM_WING",
         "Region": [
-            "Midcompany - Enemy - Dungeon Change - Fairyfly",
-            "Midcompany - Enemy - Dungeon Change - Viral Fairyfly"
+           "Midcompany - Dungeon Change - Fairyfly",
+           "Midcompany - Dungeon Change - Viral Fairyfly"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -410,10 +410,10 @@
         "Item": "FARM_ILLEGAL_ROM",
         "LocationName": "Farm ILLEGAL_ROM",
         "Region": [
-            "Midcompany - Enemy - Dungeon Change - SDHC",
-            "Gapain Field - Enemy - Dungeon Change - A2-i",
-            "Severed Dimension Depths - Enemy - EDGE",
-            "Severed Dimension Depths - Enemy - Dungeon Change - Auto Surveillance"
+           "Midcompany - Dungeon Change - SDHC",
+           "Gapain Field - Dungeon Change - A2-i",
+           "Severed Dimension Depths - EDGE",
+           "Severed Dimension Depths - Dungeon Change - Auto Surveillance"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -424,7 +424,7 @@
         "Item": "FARM_ENERGY_PACK",
         "LocationName": "Farm ENERGY_PACK",
         "Region": [
-            "Midcompany - Enemy - Dungeon Change - Tough R4i-SDHC"
+           "Midcompany - Dungeon Change - Tough R4i-SDHC"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -435,9 +435,9 @@
         "Item": "FARM_BLUE_PETAL",
         "LocationName": "Farm BLUE_PETAL",
         "Region": [
-            "Septent Resort - Enemy - West Point",
-            "Septent Resort - Enemy - Viral West Point",
-            "Underverse Depths - Enemy - Apeldoom"
+           "Septent Resort - West Point",
+           "Septent Resort - Viral West Point",
+           "Underverse Depths - Apeldoom"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -448,7 +448,7 @@
         "Item": "FARM_WATER_SOLUBLE_CLOTH",
         "LocationName": "Farm WATER_SOLUBLE_CLOTH",
         "Region": [
-            "Septent Resort - Enemy - Bashful"
+           "Septent Resort - Bashful"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -459,7 +459,7 @@
         "Item": "FARM_PINK_RIBBON",
         "LocationName": "Farm PINK_RIBBON",
         "Region": [
-            "Septent Resort - Enemy - Ms. Bashful"
+           "Septent Resort - Ms. Bashful"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -470,7 +470,7 @@
         "Item": "FARM_DOLPHIN_TAIL",
         "LocationName": "Farm DOLPHIN_TAIL",
         "Region": [
-            "Septent Resort - Enemy - Dolphin"
+           "Septent Resort - Dolphin"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -481,7 +481,7 @@
         "Item": "FARM_WHALE_BALL",
         "LocationName": "Farm WHALE_BALL",
         "Region": [
-            "Septent Resort - Enemy - Add Enemies - Whale"
+           "Septent Resort - Add Enemies - Whale"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -492,7 +492,7 @@
         "Item": "FARM_TURTLE_SHELL",
         "LocationName": "Farm TURTLE_SHELL",
         "Region": [
-            "Septent Resort - Enemy - Add Enemies - Turtle"
+           "Septent Resort - Add Enemies - Turtle"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -503,7 +503,7 @@
         "Item": "FARM_COOL_BOXBIRD_WING",
         "LocationName": "Farm COOL_BOXBIRD_WING",
         "Region": [
-            "Septent Resort - Enemy - Dungeon Change - King Boxbird"
+           "Septent Resort - Dungeon Change - King Boxbird"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -514,7 +514,7 @@
         "Item": "FARM_SLIPPERY_WING",
         "LocationName": "Farm SLIPPERY_WING",
         "Region": [
-            "Septent Resort - Enemy - Dungeon Change - Penguin"
+           "Septent Resort - Dungeon Change - Penguin"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -525,8 +525,8 @@
         "Item": "FARM_POISONOUS_PETAL",
         "LocationName": "Farm POISONOUS_PETAL",
         "Region": [
-            "Septent Resort - Enemy - Dungeon Change - Rafflesia",
-            "Septent Resort - Enemy - Dungeon Change - Viral Rafflesia"
+           "Septent Resort - Dungeon Change - Rafflesia",
+           "Septent Resort - Dungeon Change - Viral Rafflesia"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -537,7 +537,7 @@
         "Item": "FARM_QUALITY_DOLPHIN_TAIL",
         "LocationName": "Farm QUALITY_DOLPHIN_TAIL",
         "Region": [
-            "Septent Resort - Enemy - Dungeon Change - 1000 Year Dolphin"
+           "Septent Resort - Dungeon Change - 1000 Year Dolphin"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -548,7 +548,7 @@
         "Item": "FARM_LAVA_ROCK_SHELL",
         "LocationName": "Farm LAVA_ROCK_SHELL",
         "Region": [
-            "Septent Resort - Enemy - Dungeon Change - Volcano Turtle"
+           "Septent Resort - Dungeon Change - Volcano Turtle"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -559,7 +559,7 @@
         "Item": "FARM_KUPOKITTY_CLAWS",
         "LocationName": "Farm KUPOKITTY_CLAWS",
         "Region": [
-            "Lowee Global Expo - East - Enemy - Kupokitty"
+           "Lowee Global Expo - East - Kupokitty"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -570,8 +570,8 @@
         "Item": "FARM_DOT_EARS",
         "LocationName": "Farm DOT_EARS",
         "Region": [
-            "Lowee Global Expo - East - Enemy - Bunnyvader",
-            "Lowee Global Expo - East - Enemy - Viral Bunnyvader"
+           "Lowee Global Expo - East - Bunnyvader",
+           "Lowee Global Expo - East - Viral Bunnyvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -582,7 +582,7 @@
         "Item": "FARM_PURPLE_BLOCK",
         "LocationName": "Farm PURPLE_BLOCK",
         "Region": [
-            "Lowee Global Expo - East - Enemy - Terits"
+           "Lowee Global Expo - East - Terits"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -593,7 +593,7 @@
         "Item": "FARM_FREEZING_CLAWS",
         "LocationName": "Farm FREEZING_CLAWS",
         "Region": [
-            "Lowee Global Expo - (East / West) / Powerlevel Island - Enemy - Ice Fenrir"
+           "Lowee Global Expo - (East / West) / Powerlevel Island - Ice Fenrir"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -604,7 +604,7 @@
         "Item": "FARM_BLACK_BOX_SET",
         "LocationName": "Farm BLACK_BOX_SET",
         "Region": [
-            "Lowee Global Expo - East - Enemy - Dungeon Change - Fetigal"
+           "Lowee Global Expo - East - Dungeon Change - Fetigal"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -615,7 +615,7 @@
         "Item": "FARM_CAT_WHISKER",
         "LocationName": "Farm CAT_WHISKER",
         "Region": [
-            "Lowee Global Expo - East - Enemy - Dungeon Change - Lean Tuna"
+           "Lowee Global Expo - East - Dungeon Change - Lean Tuna"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -626,7 +626,7 @@
         "Item": "FARM_ICE_SKELETON",
         "LocationName": "Farm ICE_SKELETON",
         "Region": [
-            "Lowee Global Expo - East - Enemy - Dungeon Change - Frozen Skull"
+           "Lowee Global Expo - East - Dungeon Change - Frozen Skull"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -637,7 +637,7 @@
         "Item": "FARM_MOTTLED_ANTENNA",
         "LocationName": "Farm MOTTLED_ANTENNA",
         "Region": [
-            "Lowee Global Expo - West - Enemy - Minivader"
+           "Lowee Global Expo - West - Minivader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -648,7 +648,7 @@
         "Item": "FARM_POLYHEDRON",
         "LocationName": "Farm POLYHEDRON",
         "Region": [
-            "Lowee Global Expo - West - Enemy - Bear Balancer"
+           "Lowee Global Expo - West - Bear Balancer"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -659,8 +659,8 @@
         "Item": "FARM_ILLEGAL_CONDUCTOR",
         "LocationName": "Farm ILLEGAL_CONDUCTOR",
         "Region": [
-            "Lowee Global Expo - West - Enemy - DSTT",
-            "Lost Ruins - Enemy - Custom Bit"
+           "Lowee Global Expo - West - DSTT",
+           "Lost Ruins - Custom Bit"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -671,8 +671,8 @@
         "Item": "FARM_ICE_CRYSTAL",
         "LocationName": "Farm ICE_CRYSTAL",
         "Region": [
-            "Lowee Global Expo - West - Enemy - Dungeon Change - Ice Golem",
-            "Lowee Global Expo - West - Enemy - Dungeon Change - Viral Ice Golem"
+           "Lowee Global Expo - West - Dungeon Change - Ice Golem",
+           "Lowee Global Expo - West - Dungeon Change - Viral Ice Golem"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -683,7 +683,7 @@
         "Item": "FARM_BLACK_GEL_FEELER",
         "LocationName": "Farm BLACK_GEL_FEELER",
         "Region": [
-            "Lowee Global Expo - West - Enemy - Dungeon Change - High Heal Dogoo"
+           "Lowee Global Expo - West - Dungeon Change - High Heal Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -694,7 +694,7 @@
         "Item": "FARM_MAGICAL_STONE",
         "LocationName": "Farm MAGICAL_STONE",
         "Region": [
-            "Lowee Global Expo - West - Enemy - Dungeon Change - Magic Stone"
+           "Lowee Global Expo - West - Dungeon Change - Magic Stone"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -705,7 +705,7 @@
         "Item": "FARM_ROUND_ANTENNA",
         "LocationName": "Farm ROUND_ANTENNA",
         "Region": [
-            "World Labyrinth - 1st Floor - Enemy - Poxvader"
+           "World Labyrinth - 1st Floor - Poxvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -716,7 +716,7 @@
         "Item": "FARM_BLUE_BLOCK",
         "LocationName": "Farm BLUE_BLOCK",
         "Region": [
-            "World Labyrinth - 1st Floor - Enemy - Tetsri"
+           "World Labyrinth - 1st Floor - Tetsri"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -727,7 +727,7 @@
         "Item": "FARM_TOKIMEKI",
         "LocationName": "Farm TOKIMEKI",
         "Region": [
-            "World Labyrinth - 1st Floor - Enemy - Tokimeki Sister"
+           "World Labyrinth - 1st Floor - Tokimeki Sister"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -738,7 +738,7 @@
         "Item": "FARM_PHOENIX_WING",
         "LocationName": "Farm PHOENIX_WING",
         "Region": [
-            "World Labyrinth - (1st / 2nd) Floor / Hellfire Hollow - Enemy - Phoenix"
+           "World Labyrinth - (1st / 2nd) Floor / Hellfire Hollow - Phoenix"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -749,7 +749,7 @@
         "Item": "FARM_DRAGON_SOUL",
         "LocationName": "Farm DRAGON_SOUL",
         "Region": [
-            "World Labyrinth - (1st / 2nd) Floor - Enemy - Add Enemies - Sealed Calamity"
+           "World Labyrinth - (1st / 2nd) Floor - Add Enemies - Sealed Calamity"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -760,7 +760,7 @@
         "Item": "FARM_HARD_MET_PIECE",
         "LocationName": "Farm HARD_MET_PIECE",
         "Region": [
-            "World Labyrinth - 1st Floor - Enemy - Dungeon Change - Dogone"
+           "World Labyrinth - 1st Floor - Dungeon Change - Dogone"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -771,7 +771,7 @@
         "Item": "FARM_MAGICAL_CONTRACT",
         "LocationName": "Farm MAGICAL_CONTRACT",
         "Region": [
-            "World Labyrinth - 1st Floor - Enemy - Dungeon Change - Hachibei"
+           "World Labyrinth - 1st Floor - Dungeon Change - Hachibei"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -782,7 +782,7 @@
         "Item": "FARM_CAT_PAW",
         "LocationName": "Farm CAT_PAW",
         "Region": [
-            "World Labyrinth - 1st Floor - Enemy - Dungeon Change - Tom"
+           "World Labyrinth - 1st Floor - Dungeon Change - Tom"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -793,8 +793,8 @@
         "Item": "FARM_LIONS_MANE",
         "LocationName": "Farm LIONS_MANE",
         "Region": [
-            "World Labyrinth - 2nd Floor - Enemy - Lionvader",
-            "World Labyrinth - 2nd Floor - Enemy - Viral Lionvader"
+           "World Labyrinth - 2nd Floor - Lionvader",
+           "World Labyrinth - 2nd Floor - Viral Lionvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -805,7 +805,7 @@
         "Item": "FARM_GREEN_BLOCK",
         "LocationName": "Farm GREEN_BLOCK",
         "Region": [
-            "World Labyrinth - 2nd Floor - Enemy - Terist"
+           "World Labyrinth - 2nd Floor - Terist"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -816,7 +816,7 @@
         "Item": "FARM_PLUM_MET_PIECE",
         "LocationName": "Farm PLUM_MET_PIECE",
         "Region": [
-            "World Labyrinth - 2nd Floor - Enemy - Plum-met"
+           "World Labyrinth - 2nd Floor - Plum-met"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -827,7 +827,7 @@
         "Item": "FARM_STELLAR_FRAMES",
         "LocationName": "Farm STELLAR_FRAMES",
         "Region": [
-            "World Labyrinth - 2nd Floor - Enemy - Super FX Professor"
+           "World Labyrinth - 2nd Floor - Super FX Professor"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -838,8 +838,8 @@
         "Item": "FARM_MAGICAL_BEAK",
         "LocationName": "Farm MAGICAL_BEAK",
         "Region": [
-            "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Nue",
-            "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Viral Nue"
+           "World Labyrinth - 2nd Floor - Dungeon Change - Nue",
+           "World Labyrinth - 2nd Floor - Dungeon Change - Viral Nue"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -850,8 +850,8 @@
         "Item": "FARM_SOFT_WOLF_FUR",
         "LocationName": "Farm SOFT_WOLF_FUR",
         "Region": [
-            "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Gray Wolf",
-            "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Viral Gray Wolf"
+           "World Labyrinth - 2nd Floor - Dungeon Change - Gray Wolf",
+           "World Labyrinth - 2nd Floor - Dungeon Change - Viral Gray Wolf"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -862,10 +862,10 @@
         "Item": "FARM_RED_PETAL",
         "LocationName": "Farm RED_PETAL",
         "Region": [
-            "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Alfred",
-            "Iris Field - Enemy - Moulin Rouge",
-            "Iris Field - Enemy - Viral Moulin Rouge",
-            "Hellfire Hollow - Enemy - Floristan"
+           "World Labyrinth - 2nd Floor - Dungeon Change - Alfred",
+           "Iris Field - Moulin Rouge",
+           "Iris Field - Viral Moulin Rouge",
+           "Hellfire Hollow - Floristan"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -876,7 +876,7 @@
         "Item": "FARM_STRONG_THREAD",
         "LocationName": "Farm STRONG_THREAD",
         "Region": [
-            "World Labyrinth - 2nd Floor - Enemy - Dungeon Change - Black Spider"
+           "World Labyrinth - 2nd Floor - Dungeon Change - Black Spider"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -887,7 +887,7 @@
         "Item": "FARM_BIRDS_BRONZE_CROWN",
         "LocationName": "Farm BIRDS_BRONZE_CROWN",
         "Region": [
-            "Gapain Field - Enemy - Cardbird"
+           "Gapain Field - Cardbird"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -898,8 +898,8 @@
         "Item": "FARM_SUNFLOWERY_SEED",
         "LocationName": "Farm SUNFLOWERY_SEED",
         "Region": [
-            "Gapain Field - Enemy - Sunflowery",
-            "Gapain Field - Enemy - Viral Sunflowery"
+           "Gapain Field - Sunflowery",
+           "Gapain Field - Viral Sunflowery"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -910,8 +910,8 @@
         "Item": "FARM_PUMPKIN_LANTERN",
         "LocationName": "Farm PUMPKIN_LANTERN",
         "Region": [
-            "Gapain Field - Enemy - Pumpkimon",
-            "Gapain Field - Enemy - Viral Pumpkimon"
+           "Gapain Field - Pumpkimon",
+           "Gapain Field - Viral Pumpkimon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -922,7 +922,7 @@
         "Item": "FARM_DRAGON_CLAWS",
         "LocationName": "Farm DRAGON_CLAWS",
         "Region": [
-            "Gapain Field - Enemy - Elemental Dragon"
+           "Gapain Field - Elemental Dragon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -933,7 +933,7 @@
         "Item": "FARM_NEWBIE_NURSE_CAP",
         "LocationName": "Farm NEWBIE_NURSE_CAP",
         "Region": [
-            "Gapain Field - Enemy - Add Enemies - Nurse Binder"
+           "Gapain Field - Add Enemies - Nurse Binder"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -944,8 +944,8 @@
         "Item": "FARM_JET_BLACK_SCALE",
         "LocationName": "Farm JET_BLACK_SCALE",
         "Region": [
-            "Gapain Field - Enemy - Dungeon Change - Death Stalker",
-            "Gapain Field - Enemy - Dungeon Change - Viral Death Stalker"
+           "Gapain Field - Dungeon Change - Death Stalker",
+           "Gapain Field - Dungeon Change - Viral Death Stalker"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -956,8 +956,8 @@
         "Item": "FARM_TINY_OUTFIT",
         "LocationName": "Farm TINY_OUTFIT",
         "Region": [
-            "Gapain Field - Enemy - Dungeon Change - Speckle",
-            "Gapain Field - Enemy - Dungeon Change - Viral Speckle"
+           "Gapain Field - Dungeon Change - Speckle",
+           "Gapain Field - Dungeon Change - Viral Speckle"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -968,7 +968,7 @@
         "Item": "FARM_OLD_DRAGON_HUH",
         "LocationName": "Farm OLD_DRAGON_HUH",
         "Region": [
-            "Gapain Field - Enemy - Dungeon Change - Crescent Dragon"
+           "Gapain Field - Dungeon Change - Crescent Dragon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -979,7 +979,7 @@
         "Item": "FARM_SMALL_WHALE_BALL",
         "LocationName": "Farm SMALL_WHALE_BALL",
         "Region": [
-            "Gapain Field - Enemy - Dungeon Change - Saint Whale"
+           "Gapain Field - Dungeon Change - Saint Whale"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -990,7 +990,7 @@
         "Item": "FARM_PLUMINDIGO_PIECE",
         "LocationName": "Farm PLUMINDIGO_PIECE",
         "Region": [
-            "Underverse - Enemy - Plumindigo"
+           "Underverse - Plumindigo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1001,7 +1001,7 @@
         "Item": "FARM_PINK_PLATE",
         "LocationName": "Farm PINK_PLATE",
         "Region": [
-            "Underverse - Enemy - Red Babyvader"
+           "Underverse - Red Babyvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1012,8 +1012,8 @@
         "Item": "FARM_HEAT_CLOTH",
         "LocationName": "Farm HEAT_CLOTH",
         "Region": [
-            "Underverse - Enemy - Blinky",
-            "Hellfire Hollow - Enemy - Magma Boy"
+           "Underverse - Blinky",
+           "Hellfire Hollow - Magma Boy"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1024,8 +1024,8 @@
         "Item": "FARM_BLACK_RIBBON",
         "LocationName": "Farm BLACK_RIBBON",
         "Region": [
-            "Underverse - Enemy - Ms. Blinky",
-            "Hellfire Hollow - Enemy - Magma Girl"
+           "Underverse - Ms. Blinky",
+           "Hellfire Hollow - Magma Girl"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1036,7 +1036,7 @@
         "Item": "FARM_BLAZE_CLAWS",
         "LocationName": "Farm BLAZE_CLAWS",
         "Region": [
-            "Underverse - Enemy - Flame Fenrir"
+           "Underverse - Flame Fenrir"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1047,8 +1047,8 @@
         "Item": "FARM_FIRE_CRYSTAL",
         "LocationName": "Farm FIRE_CRYSTAL",
         "Region": [
-            "Underverse - Enemy = Dungeon Change - Blaze Golem",
-            "Underverse - Enemy = Dungeon Change - Viral Blaze Golem"
+           "Underverse - Dungeon Change - Blaze Golem",
+           "Underverse - Dungeon Change - Viral Blaze Golem"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1059,8 +1059,8 @@
         "Item": "FARM_VERY_LARGE_BEAK",
         "LocationName": "Farm VERY_LARGE_BEAK",
         "Region": [
-            "Underverse - Enemy = Dungeon Change - Rukh",
-            "Underverse - Enemy = Dungeon Change - Viral Rukh"
+           "Underverse - Dungeon Change - Rukh",
+           "Underverse - Dungeon Change - Viral Rukh"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1071,7 +1071,7 @@
         "Item": "FARM_FLAMIN_BONE",
         "LocationName": "Farm FLAMIN_BONE",
         "Region": [
-            "Underverse - Enemy = Dungeon Change - Flame Skeleton"
+           "Underverse - Dungeon Change - Flame Skeleton"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1082,7 +1082,7 @@
         "Item": "FARM_BOMB_LIPS",
         "LocationName": "Farm BOMB_LIPS",
         "Region": [
-            "Underverse Depths - Enemy - Ms. Bomb-omburai"
+           "Underverse Depths - Ms. Bomb-omburai"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1093,7 +1093,7 @@
         "Item": "FARM_BUFF_STONE",
         "LocationName": "Farm BUFF_STONE",
         "Region": [
-            "Underverse Depths - Enemy - Pal Shell"
+           "Underverse Depths - Pal Shell"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1104,7 +1104,7 @@
         "Item": "FARM_BLAZING_ORE",
         "LocationName": "Farm BLAZING_ORE",
         "Region": [
-            "Underverse - Enemy = Dungeon Change - Volcano Crab"
+           "Underverse - Dungeon Change - Volcano Crab"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1115,7 +1115,7 @@
         "Item": "FARM_ELASTIC_THREAD",
         "LocationName": "Farm ELASTIC_THREAD",
         "Region": [
-            "Underverse - Enemy = Dungeon Change - Mega Spider"
+           "Underverse - Dungeon Change - Mega Spider"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1126,7 +1126,7 @@
         "Item": "FARM_NUMB_JELLY",
         "LocationName": "Farm NUMB_JELLY",
         "Region": [
-            "Underverse - Enemy = Dungeon Change - Numb Dogoo"
+           "Underverse - Dungeon Change - Numb Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1137,7 +1137,7 @@
         "Item": "FARM_I_FLUTE",
         "LocationName": "Farm I_FLUTE",
         "Region": [
-            "Severed Dimension - Enemy - Weirdo Shadow"
+           "Severed Dimension - Weirdo Shadow"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1148,7 +1148,7 @@
         "Item": "FARM_VIOLIN",
         "LocationName": "Farm VIOLIN",
         "Region": [
-            "Severed Dimension - Enemy - Sicko Shadow"
+           "Severed Dimension - Sicko Shadow"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1159,7 +1159,7 @@
         "Item": "FARM_CELLO",
         "LocationName": "Farm CELLO",
         "Region": [
-            "Severed Dimension - Enemy - Greedy Shadow"
+           "Severed Dimension - Greedy Shadow"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1170,7 +1170,7 @@
         "Item": "FARM_ASCII_BOND",
         "LocationName": "Farm ASCII_BOND",
         "Region": [
-            "Severed Dimension - Enemy - ASCII Orchestra"
+           "Severed Dimension - ASCII Orchestra"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1181,7 +1181,7 @@
         "Item": "FARM_HEART_FRAMES",
         "LocationName": "Farm HEART_FRAMES",
         "Region": [
-            "Severed Dimension (Depths) - Enemy - Super FX Doctor"
+           "Severed Dimension (Depths) - Super FX Doctor"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1192,7 +1192,7 @@
         "Item": "FARM_EVIL_RIPPER",
         "LocationName": "Farm EVIL_RIPPER",
         "Region": [
-            "Severed Dimension (Depths) - Enemy - Demonic Fenrir"
+           "Severed Dimension (Depths) - Demonic Fenrir"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1203,7 +1203,7 @@
         "Item": "FARM_PHANTOM_BIRD_WING",
         "LocationName": "Farm PHANTOM_BIRD_WING",
         "Region": [
-            "Severed Dimension (Depths) - Enemy - Add Enemies - Roc"
+           "Severed Dimension (Depths) - Add Enemies - Roc"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1214,7 +1214,7 @@
         "Item": "FARM_OLD_MANS_PATHOS",
         "LocationName": "Farm OLD_MANS_PATHOS",
         "Region": [
-            "Severed Dimension - Enemy - Dungeon Change - Old Man Deus"
+           "Severed Dimension - Dungeon Change - Old Man Deus"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1225,7 +1225,7 @@
         "Item": "FARM_SOUL_CONTRACT",
         "LocationName": "Farm SOUL_CONTRACT",
         "Region": [
-            "Severed Dimension - Enemy - Dungeon Change - Cuberial"
+           "Severed Dimension - Dungeon Change - Cuberial"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1236,8 +1236,8 @@
         "Item": "FARM_MYSTERIOUS_PETAL",
         "LocationName": "Farm MYSTERIOUS_PETAL",
         "Region": [
-            "Severed Dimension - Enemy - Dungeon Change - Aluna",
-            "Severed Dimension - Enemy - Dungeon Change - Viral Aluna"
+           "Severed Dimension - Dungeon Change - Aluna",
+           "Severed Dimension - Dungeon Change - Viral Aluna"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1248,7 +1248,7 @@
         "Item": "FARM_HERETICAL_JELLY",
         "LocationName": "Farm HERETICAL_JELLY",
         "Region": [
-            "Severed Dimension Depths - Enemy - Heretical Dogoo"
+           "Severed Dimension Depths - Heretical Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1259,7 +1259,7 @@
         "Item": "FARM_HOODLUM_MASK",
         "LocationName": "Farm HOODLUM_MASK",
         "Region": [
-            "Severed Dimension Depths - Enemy - Ruffian Cat"
+           "Severed Dimension Depths - Ruffian Cat"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1270,8 +1270,8 @@
         "Item": "FARM_SHARP_FANG",
         "LocationName": "Farm SHARP_FANG",
         "Region": [
-            "Severed Dimension Depths - Enemy - Dungeon Change - Wild Dog",
-            "Severed Dimension Depths - Enemy - Dungeon Change - Viral Wild Dog"
+           "Severed Dimension Depths - Dungeon Change - Wild Dog",
+           "Severed Dimension Depths - Dungeon Change - Viral Wild Dog"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1282,7 +1282,7 @@
         "Item": "FARM_STINKY_MUD",
         "LocationName": "Farm STINKY_MUD",
         "Region": [
-            "Severed Dimension Depths - Enemy - Dungeon Change - Rebirth Hand"
+           "Severed Dimension Depths - Dungeon Change - Rebirth Hand"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1293,7 +1293,7 @@
         "Item": "FARM_SOCCER_BALL",
         "LocationName": "Farm SOCCER_BALL",
         "Region": [
-            "Iris Field - Enemy - Rabbit Balancer"
+           "Iris Field - Rabbit Balancer"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1304,8 +1304,8 @@
         "Item": "FARM_RED_SEED",
         "LocationName": "Farm RED_SEED",
         "Region": [
-            "Iris Field - Enemy - Moulin Rouge",
-            "Iris Field - Enemy - Viral Moulin Rouge"
+           "Iris Field - Moulin Rouge",
+           "Iris Field - Viral Moulin Rouge"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1316,7 +1316,7 @@
         "Item": "FARM_MEOW_CLAWS",
         "LocationName": "Farm MEOW_CLAWS",
         "Region": [
-            "Iris Field - Enemy - Meow"
+           "Iris Field - Meow"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1327,7 +1327,7 @@
         "Item": "FARM_WOOD_SHELL",
         "LocationName": "Farm WOOD_SHELL",
         "Region": [
-            "Iris Field - Enemy - Forest Turtle"
+           "Iris Field - Forest Turtle"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1338,7 +1338,7 @@
         "Item": "FARM_HOLY_WHALE_BALL",
         "LocationName": "Farm HOLY_WHALE_BALL",
         "Region": [
-            "Iris Field - Enemy - Add Enemies - Child Whale"
+           "Iris Field - Add Enemies - Child Whale"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1349,7 +1349,7 @@
         "Item": "FARM_BIG_BOOM_SHELL",
         "LocationName": "Farm BIG_BOOM_SHELL",
         "Region": [
-            "Iris Field - Enemy - Add Enemies - Panzer"
+           "Iris Field - Add Enemies - Panzer"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1360,8 +1360,8 @@
         "Item": "FARM_MEOWVADER_WHISKER",
         "LocationName": "Farm MEOWVADER_WHISKER",
         "Region": [
-            "Atari Marsh - Enemy - Meowvader",
-            "Atari Marsh - Enemy - Viral Meowvader"
+           "Atari Marsh - Meowvader",
+           "Atari Marsh - Viral Meowvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1372,7 +1372,7 @@
         "Item": "FARM_HELMET",
         "LocationName": "Farm HELMET",
         "Region": [
-            "Atari Marsh - Enemy - Met Froggy"
+           "Atari Marsh - Met Froggy"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1383,8 +1383,8 @@
         "Item": "FARM_MATANGOS_SPORES",
         "LocationName": "Farm MATANGOS_SPORES",
         "Region": [
-            "Atari Marsh - Enemy - Matango",
-            "Atari Marsh - Enemy - Viral Matango"
+           "Atari Marsh - Matango",
+           "Atari Marsh - Viral Matango"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1395,7 +1395,7 @@
         "Item": "FARM_PLAID_DOLPHIN_TAIL",
         "LocationName": "Farm PLAID_DOLPHIN_TAIL",
         "Region": [
-            "Atari Marsh (Depths) / Gamindustri Graveyard - Enemy - Plaid Dolphin"
+           "Atari Marsh (Depths) / Gamindustri Graveyard - Plaid Dolphin"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1406,7 +1406,7 @@
         "Item": "FARM_PRIME_CUT_DOGOO",
         "LocationName": "Farm PRIME_CUT_DOGOO",
         "Region": [
-            "Atari Marsh (Dephths) - Enemy - Add Enemies - Obese Dogoo"
+           "Atari Marsh (Dephths) - Add Enemies - Obese Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1417,8 +1417,8 @@
         "Item": "FARM_WHITE_EARS",
         "LocationName": "Farm WHITE_EARS",
         "Region": [
-            "Atari Marsh Depths - Enemy - Harevader",
-            "Atari Marsh Depths - Enemy - Viral Harevader"
+           "Atari Marsh Depths - Harevader",
+           "Atari Marsh Depths - Viral Harevader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1429,7 +1429,7 @@
         "Item": "FARM_EGGPLANTER_PIT",
         "LocationName": "Farm EGGPLANTER_PIT",
         "Region": [
-            "Atari Marsh Depths - Enemy - Eggplanter"
+           "Atari Marsh Depths - Eggplanter"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1440,7 +1440,7 @@
         "Item": "FARM_VENOMOUS_SPIDER_WEB",
         "LocationName": "Farm VENOMOUS_SPIDER_WEB",
         "Region": [
-            "Atari Marsh Depths - Enemy - Tarantula"
+           "Atari Marsh Depths - Tarantula"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1451,8 +1451,8 @@
         "Item": "FARM_HORSEBIRD_TAIL",
         "LocationName": "Farm HORSEBIRD_TAIL",
         "Region": [
-            "Atari Marsh Depths - Enemy - Fat Horsebird",
-            "Atari Marsh Depths - Enemy - Poison Horsebird"
+           "Atari Marsh Depths - Fat Horsebird",
+           "Atari Marsh Depths - Poison Horsebird"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1463,8 +1463,8 @@
         "Item": "FARM_WRIGGLING_TAIL",
         "LocationName": "Farm WRIGGLING_TAIL",
         "Region": [
-            "Gamindustri Graveyard - Enemy - Swinevader",
-            "Gamindustri Graveyard - Enemy - Viral Swinevader"
+           "Gamindustri Graveyard - Swinevader",
+           "Gamindustri Graveyard - Viral Swinevader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1475,7 +1475,7 @@
         "Item": "FARM_VENOMOUS_CLOTH",
         "LocationName": "Farm VENOMOUS_CLOTH",
         "Region": [
-            "Gamindustri Graveyard - Enemy - Inky"
+           "Gamindustri Graveyard - Inky"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1486,7 +1486,7 @@
         "Item": "FARM_VENOM_RIBBON",
         "LocationName": "Farm VENOM_RIBBON",
         "Region": [
-            "Gamindustri Graveyard - Enemy - Ms. Inky"
+           "Gamindustri Graveyard - Ms. Inky"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1497,7 +1497,7 @@
         "Item": "FARM_DISC_SHARD",
         "LocationName": "Farm DISC_SHARD",
         "Region": [
-            "Gamindustri Graveyard - Enemy - Disc"
+           "Gamindustri Graveyard - Disc"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1508,7 +1508,7 @@
         "Item": "FARM_ALLOY_PLATE",
         "LocationName": "Farm ALLOY_PLATE",
         "Region": [
-            "Gamindustri Graveyard - Enemy - Add Enemies - Rival Craft"
+           "Gamindustri Graveyard - Add Enemies - Rival Craft"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1519,8 +1519,8 @@
         "Item": "FARM_CALICO_WHISKER",
         "LocationName": "Farm CALICO_WHISKER",
         "Region": [
-            "Arfoire's Factory - Enemy - Calicovader",
-            "Arfoire's Factory - Enemy - Viral Calicovader"
+           "Arfoire's Factory - Calicovader",
+           "Arfoire's Factory - Viral Calicovader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1531,7 +1531,7 @@
         "Item": "FARM_RAINBOW_PETAL",
         "LocationName": "Farm RAINBOW_PETAL",
         "Region": [
-            "Arfoire's Factory - Enemy - Aimable"
+           "Arfoire's Factory - Aimable"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1542,7 +1542,7 @@
         "Item": "FARM_GANGLORD_MASK",
         "LocationName": "Farm GANGLORD_MASK",
         "Region": [
-            "Arfoire's Factory - Enemy - Ganglord Panther"
+           "Arfoire's Factory - Ganglord Panther"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1553,8 +1553,8 @@
         "Item": "FARM_YELLOW_SEED",
         "LocationName": "Farm YELLOW_SEED",
         "Region": [
-            "Arfoire's Factory - Enemy - Lady Sun",
-            "Arfoire's Factory - Enemy - Viral Lady Sun"
+           "Arfoire's Factory - Lady Sun",
+           "Arfoire's Factory - Viral Lady Sun"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1565,8 +1565,8 @@
         "Item": "FARM_UNEXPLODED_SHELL",
         "LocationName": "Farm UNEXPLODED_SHELL",
         "Region": [
-            "Arfoire's Factory - Enemy - Self-Defense System",
-            "Lost Ruins - Enemy - Heavy Tank"
+           "Arfoire's Factory - Self-Defense System",
+           "Lost Ruins - Heavy Tank"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1577,7 +1577,7 @@
         "Item": "FARM_SIXFOLD_MAGIC_DAMP",
         "LocationName": "Farm SIXFOLD_MAGIC_DAMP",
         "Region": [
-            "Arfoire's Factory - Enemy - Add Enemies - Deus Ex Machina"
+           "Arfoire's Factory - Add Enemies - Deus Ex Machina"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1588,8 +1588,8 @@
         "Item": "FARM_WHIRLING_TAIL",
         "LocationName": "Farm WHIRLING_TAIL",
         "Region": [
-            "LAN Castle - Enemy - Baconvader",
-            "LAN Castle - Enemy - Viral Baconvader"
+           "LAN Castle - Baconvader",
+           "LAN Castle - Viral Baconvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1600,7 +1600,7 @@
         "Item": "FARM_MOONLIGHT_SHADOW",
         "LocationName": "Farm MOONLIGHT_SHADOW",
         "Region": [
-            "LAN Castle - Enemy - Speedy"
+           "LAN Castle - Speedy"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1611,7 +1611,7 @@
         "Item": "FARM_SHADOW_RIBBON",
         "LocationName": "Farm SHADOW_RIBBON",
         "Region": [
-            "LAN Castle - Enemy - Ms. Speedy"
+           "LAN Castle - Ms. Speedy"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1622,8 +1622,8 @@
         "Item": "FARM_LEOS_MANE",
         "LocationName": "Farm LEOS_MANE",
         "Region": [
-            "LAN Castle - Enemy - Leovader",
-            "LAN Castle - Enemy - Viral Leovader"
+           "LAN Castle - Leovader",
+           "LAN Castle - Viral Leovader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1634,7 +1634,7 @@
         "Item": "FARM_OLD_DRAGON_HORN",
         "LocationName": "Farm OLD_DRAGON_HORN",
         "Region": [
-            "LAN Castle - Enemy - Nidhogg"
+           "LAN Castle - Nidhogg"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1645,8 +1645,8 @@
         "Item": "FARM_SUPER_HARD_SCALE",
         "LocationName": "Farm SUPER_HARD_SCALE",
         "Region": [
-            "LAN Castle - Enemy - Dungeon Change - Dinosauroid",
-            "LAN Castle - Enemy - Dungeon Change - Viral Dinosauroid"
+           "LAN Castle - Dungeon Change - Dinosauroid",
+           "LAN Castle - Dungeon Change - Viral Dinosauroid"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1657,7 +1657,7 @@
         "Item": "FARM_MAGICAL_JELLY",
         "LocationName": "Farm MAGICAL_JELLY",
         "Region": [
-            "LAN Castle - Enemy - Dungeon Change - Magic Dogoo"
+           "LAN Castle - Dungeon Change - Magic Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1668,8 +1668,8 @@
         "Item": "FARM_NEGATIVE_ROOT",
         "LocationName": "Farm NEGATIVE_ROOT",
         "Region": [
-            "LAN Castle - Enemy - Dungeon Change - Sentientree",
-            "LAN Castle - Enemy - Dungeon Change - Viral Sentientree"
+           "LAN Castle - Dungeon Change - Sentientree",
+           "LAN Castle - Dungeon Change - Viral Sentientree"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1680,7 +1680,7 @@
         "Item": "FARM_ANCIENT_THING",
         "LocationName": "Farm ANCIENT_THING",
         "Region": [
-            "LAN Castle - Enemy - Dungeon Change - Lost Dragon"
+           "LAN Castle - Dungeon Change - Lost Dragon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1691,8 +1691,8 @@
         "Item": "FARM_BLUE_SEED",
         "LocationName": "Farm BLUE_SEED",
         "Region": [
-            "LAN Castle Depths - Enemy - Blue Sun",
-            "LAN Castle Depths - Enemy - Viral Blue Sun"
+           "LAN Castle Depths - Blue Sun",
+           "LAN Castle Depths - Viral Blue Sun"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1703,7 +1703,7 @@
         "Item": "FARM_PARALYSIS_WEB",
         "LocationName": "Farm PARALYSIS_WEB",
         "Region": [
-            "LAN Castle Depths - Enemy - Numbing Spider"
+           "LAN Castle Depths - Numbing Spider"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1714,7 +1714,7 @@
         "Item": "FARM_METAL_JELLY",
         "LocationName": "Farm METAL_JELLY",
         "Region": [
-            "LAN Castle Depths - Enemy - Metal Dogoo"
+           "LAN Castle Depths - Metal Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1725,7 +1725,7 @@
         "Item": "FARM_LOST_HOLY_CLOTH",
         "LocationName": "Farm LOST_HOLY_CLOTH",
         "Region": [
-            "LAN Castle Depths - Enemy - Dungeon Change - Lost Boy"
+           "LAN Castle Depths - Dungeon Change - Lost Boy"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1736,7 +1736,7 @@
         "Item": "FARM_LOST_RIBBON",
         "LocationName": "Farm LOST_RIBBON",
         "Region": [
-            "LAN Castle Depths - Enemy - Dungeon Change - Lost Girl"
+           "LAN Castle Depths - Dungeon Change - Lost Girl"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1747,8 +1747,8 @@
         "Item": "FARM_MITHRIL_ORE",
         "LocationName": "Farm MITHRIL_ORE",
         "Region": [
-            "LAN Castle Depths - Enemy - Dungeon Change - Missile Golem",
-            "LAN Castle Depths - Enemy - Dungeon Change - Viral Missile Golem"
+           "LAN Castle Depths - Dungeon Change - Missile Golem",
+           "LAN Castle Depths - Dungeon Change - Viral Missile Golem"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1759,7 +1759,7 @@
         "Item": "FARM_CONNECTING_HOOK",
         "LocationName": "Farm CONNECTING_HOOK",
         "Region": [
-            "LAN Castle Depths - Enemy - Dungeon Change - Shimamo's Brother"
+           "LAN Castle Depths - Dungeon Change - Shimamo's Brother"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1770,7 +1770,7 @@
         "Item": "FARM_BIRDS_SILVER_CROWN",
         "LocationName": "Farm BIRDS_SILVER_CROWN",
         "Region": [
-            "Graveyard Depths - Enemy - Prince Cardbird"
+           "Graveyard Depths - Prince Cardbird"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1781,7 +1781,7 @@
         "Item": "FARM_SHATTERED_DISC",
         "LocationName": "Farm SHATTERED_DISC",
         "Region": [
-            "Graveyard Depths - Enemy - Dark Disc"
+           "Graveyard Depths - Dark Disc"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1792,7 +1792,7 @@
         "Item": "FARM_S_PLUM_MET_PIECE",
         "LocationName": "Farm S_PLUM_MET_PIECE",
         "Region": [
-            "Graveyard Depths - Enemy - Spotted Plum-met"
+           "Graveyard Depths - Spotted Plum-met"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1803,7 +1803,7 @@
         "Item": "FARM_DOLPHIN_CHECK_TAIL",
         "LocationName": "Farm DOLPHIN_CHECK_TAIL",
         "Region": [
-            "Graveyard Depths / LAN Castle - Underground - Enemy - Dolichorhynchops"
+           "Graveyard Depths / LAN Castle - Underground - Dolichorhynchops"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1814,7 +1814,7 @@
         "Item": "FARM_NEW_MAGIC_DAMPENER",
         "LocationName": "Farm NEW_MAGIC_DAMPENER",
         "Region": [
-            "Graveyard Depths - Enemy - Add Enemies - Killachine Mk-2"
+           "Graveyard Depths - Add Enemies - Killachine Mk-2"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1825,7 +1825,7 @@
         "Item": "FARM_ANCIENT_SHELL",
         "LocationName": "Farm ANCIENT_SHELL",
         "Region": [
-            "Graveyard Depths - Enemy - Add Enemies - 1000-Year Turtle"
+           "Graveyard Depths - Add Enemies - 1000-Year Turtle"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1836,8 +1836,8 @@
         "Item": "FARM_LETHAL_SPIDER_WEB",
         "LocationName": "Farm LETHAL_SPIDER_WEB",
         "Region": [
-            "LAN Castle - Underground - Enemy - Deadly Spider",
-            "Sublie Road - Enemy - Nemesis Spider"
+           "LAN Castle - Underground - Deadly Spider",
+           "Sublie Road - Nemesis Spider"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1848,7 +1848,7 @@
         "Item": "FARM_INVISIBLE_CLOTH",
         "LocationName": "Farm INVISIBLE_CLOTH",
         "Region": [
-            "LAN Castle - Underground - Enemy - Pinky"
+           "LAN Castle - Underground - Pinky"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1859,7 +1859,7 @@
         "Item": "FARM_INVISIBLE_RIBBON",
         "LocationName": "Farm INVISIBLE_RIBBON",
         "Region": [
-            "LAN Castle - Underground - Enemy - Ms. Pinky"
+           "LAN Castle - Underground - Ms. Pinky"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1870,7 +1870,7 @@
         "Item": "FARM_ELECTRIC_SWITCH",
         "LocationName": "Farm ELECTRIC_SWITCH",
         "Region": [
-            "LAN Castle - Underground - Enemy - Add Enemies - Cat Knight"
+           "LAN Castle - Underground - Add Enemies - Cat Knight"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1881,7 +1881,7 @@
         "Item": "FARM_BIRDS_KINGLY_CROWN",
         "LocationName": "Farm BIRDS_KINGLY_CROWN",
         "Region": [
-            "Icicle Pathway - Enemy - King Cardbird"
+           "Icicle Pathway - King Cardbird"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1892,8 +1892,8 @@
         "Item": "FARM_NEWLY_LAID_EGG",
         "LocationName": "Farm NEWLY_LAID_EGG",
         "Region": [
-            "Icicle Pathway - Enemy - Shrotamon",
-            "Icicle Pathway - Enemy - Viral Shirotamon"
+           "Icicle Pathway - Shrotamon",
+           "Icicle Pathway - Viral Shirotamon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1904,7 +1904,7 @@
         "Item": "FARM_BLACK_DIE",
         "LocationName": "Farm BLACK_DIE",
         "Region": [
-            "Icicle Pathway - Enemy - Monkey Balancer"
+           "Icicle Pathway - Monkey Balancer"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1915,7 +1915,7 @@
         "Item": "FARM_BEHEMOTH_CLAWS",
         "LocationName": "Farm BEHEMOTH_CLAWS",
         "Region": [
-            "Icicle Pathway - Enemy - Vanargandr"
+           "Icicle Pathway - Vanargandr"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1926,7 +1926,7 @@
         "Item": "FARM_PEACE_BADGE",
         "LocationName": "Farm PEACE_BADGE",
         "Region": [
-            "Icicle Pathway - Enemy - Add Enemies - Thunderbird"
+           "Icicle Pathway - Add Enemies - Thunderbird"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1937,7 +1937,7 @@
         "Item": "FARM_BLUE_PLATE",
         "LocationName": "Farm BLUE_PLATE",
         "Region": [
-            "Infinite Corridor - Enemy - Betavader"
+           "Infinite Corridor - Betavader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1948,7 +1948,7 @@
         "Item": "FARM_RED_BLOCK",
         "LocationName": "Farm RED_BLOCK",
         "Region": [
-            "Infinite Corridor - Enemy - Tesrit"
+           "Infinite Corridor - Tesrit"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1959,7 +1959,7 @@
         "Item": "FARM_PLOM_MET_PIECE",
         "LocationName": "Farm PLOM_MET_PIECE",
         "Region": [
-            "Infinite Corridor - Enemy - Plom-met"
+           "Infinite Corridor - Plom-met"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1970,7 +1970,7 @@
         "Item": "FARM_DRAGON_FANG",
         "LocationName": "Farm DRAGON_FANG",
         "Region": [
-            "Infinite Corridor - Enemy - Guardragon"
+           "Infinite Corridor - Guardragon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1981,7 +1981,7 @@
         "Item": "FARM_CELL_ANTENNA",
         "LocationName": "Farm CELL_ANTENNA",
         "Region": [
-            "Junk Box - Enemy - Nanovader"
+           "Junk Box - Nanovader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -1992,7 +1992,7 @@
         "Item": "FARM_STALKING_STALK",
         "LocationName": "Farm STALKING_STALK",
         "Region": [
-            "Junk Box - Enemy - Stalking Sister"
+           "Junk Box - Stalking Sister"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2003,7 +2003,7 @@
         "Item": "FARM_PLAM_MET_PIECE",
         "LocationName": "Farm PLAM_MET_PIECE",
         "Region": [
-            "Junk Box - Enemy - Plam-met"
+           "Junk Box - Plam-met"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2014,12 +2014,12 @@
         "Item": "FARM_YELLOW_BLOCK",
         "LocationName": "Farm YELLOW_BLOCK",
         "Region": [
-            "Junk Box - Enemy - Testri",
-            "Trinity Marsh - Enemy - Tote",
-            "Trinity Marsh - Enemy - Tempo",
-            "Trinity Marsh - Enemy - Empole",
-            "Trinity Marsh - Enemy - Pole",
-            "Trinity Marsh - Enemy - Totempole"
+           "Junk Box - Testri",
+           "Trinity Marsh - Tote",
+           "Trinity Marsh - Tempo",
+           "Trinity Marsh - Empole",
+           "Trinity Marsh - Pole",
+           "Trinity Marsh - Totempole"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2030,7 +2030,7 @@
         "Item": "FARM_MEGATON_SHELL",
         "LocationName": "Farm MEGATON_SHELL",
         "Region": [
-            "Junk Box - Enemy - Add Enemies - Tank Type-99"
+           "Junk Box - Add Enemies - Tank Type-99"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2041,8 +2041,8 @@
         "Item": "FARM_FIRM_BLOCK_NOSE",
         "LocationName": "Farm FIRM_BLOCK_NOSE",
         "Region": [
-            "Powerlevel Island - Enemy - Dungeon Change - Rigvader",
-            "Powerlevel Island - Enemy - Dungeon Change - Viral Rigvader"
+           "Powerlevel Island - Dungeon Change - Rigvader",
+           "Powerlevel Island - Dungeon Change - Viral Rigvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2053,7 +2053,7 @@
         "Item": "FARM_TEPPACHI",
         "LocationName": "Farm TEPPACHI",
         "Region": [
-            "Powerlevel Island - Enemy - Dungeon Change - Sergeant Froggy"
+           "Powerlevel Island - Dungeon Change - Sergeant Froggy"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2064,8 +2064,8 @@
         "Item": "FARM_WATERMELON_SKIN",
         "LocationName": "Farm WATERMELON_SKIN",
         "Region": [
-            "Powerlevel Island - Enemy - Dungeon Change - Watermemon",
-            "Powerlevel Island - Enemy - Dungeon Change - Viral Watermemon"
+           "Powerlevel Island - Dungeon Change - Watermemon",
+           "Powerlevel Island - Dungeon Change - Viral Watermemon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2076,8 +2076,8 @@
         "Item": "FARM_FISH_FOSSIL",
         "LocationName": "Farm FISH_FOSSIL",
         "Region": [
-            "Powerlevel Island - Enemy - Dungeon Change - Coelacanth",
-            "Powerlevel Island - Enemy - Dungeon Change - Viral Coelacanth"
+           "Powerlevel Island - Dungeon Change - Coelacanth",
+           "Powerlevel Island - Dungeon Change - Viral Coelacanth"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2088,7 +2088,7 @@
         "Item": "FARM_ELECTRIC_FIN",
         "LocationName": "Farm ELECTRIC_FIN",
         "Region": [
-            "Powerlevel Island - Enemy - Dungeon Change - Cyber Dolphin"
+           "Powerlevel Island - Dungeon Change - Cyber Dolphin"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2099,7 +2099,7 @@
         "Item": "FARM_HELLS_MANE",
         "LocationName": "Farm HELLS_MANE",
         "Region": [
-            "Powerlevel Island - Enemy - Dungeon Change - Cerberus"
+           "Powerlevel Island - Dungeon Change - Cerberus"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2110,7 +2110,7 @@
         "Item": "FARM_BONE_FRAGMENT",
         "LocationName": "Farm BONE_FRAGMENT",
         "Region": [
-            "Powerlevel Island - Enemy - Skeleton"
+           "Powerlevel Island - Skeleton"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2121,8 +2121,8 @@
         "Item": "FARM_WOLF_FUR",
         "LocationName": "Farm WOLF_FUR",
         "Region": [
-            "Powerlevel Island - Enemy - Child Wolf",
-            "Powerlevel Island - Enemy - Viral Child Wolf"
+           "Powerlevel Island - Child Wolf",
+           "Powerlevel Island - Viral Child Wolf"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2133,7 +2133,7 @@
         "Item": "FARM_BLOODY_BOOMERANG",
         "LocationName": "Farm BLOODY_BOOMERANG",
         "Region": [
-            "Powerlevel Island - Enemy - Boomerang"
+           "Powerlevel Island - Boomerang"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2144,7 +2144,7 @@
         "Item": "FARM_WICKED_HEART",
         "LocationName": "Farm WICKED_HEART",
         "Region": [
-            "Powerlevel Island - Enemy - Strange Person"
+           "Powerlevel Island - Strange Person"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2155,7 +2155,7 @@
         "Item": "FARM_IRON_SHELL",
         "LocationName": "Farm IRON_SHELL",
         "Region": [
-            "Powerlevel Island - Enemy - Add Enemies - Mega Turtle"
+           "Powerlevel Island - Add Enemies - Mega Turtle"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2166,7 +2166,7 @@
         "Item": "FARM_CARROTEER_LEAF",
         "LocationName": "Farm CARROTEER_LEAF",
         "Region": [
-            "Panan Jungle - Enemy - Carroteer"
+           "Panan Jungle - Carroteer"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2177,7 +2177,7 @@
         "Item": "FARM_SPACE_ANTENNA",
         "LocationName": "Farm SPACE_ANTENNA",
         "Region": [
-            "Panan Jungle - Enemy - Spacevader"
+           "Panan Jungle - Spacevader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2188,8 +2188,8 @@
         "Item": "FARM_HORSEBIRD_MANE",
         "LocationName": "Farm HORSEBIRD_MANE",
         "Region": [
-            "Panan Jungle - Enemy - Tricky Horsebird",
-            "Panan Jungle - Enemy - Blazing Horsebird"
+           "Panan Jungle - Tricky Horsebird",
+           "Panan Jungle - Blazing Horsebird"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2200,7 +2200,7 @@
         "Item": "FARM_CRAB_SHELL",
         "LocationName": "Farm CRAB_SHELL",
         "Region": [
-            "Panan Jungle - Enemy - Forest Crab"
+           "Panan Jungle - Forest Crab"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2211,7 +2211,7 @@
         "Item": "FARM_NICE_ANTENNA",
         "LocationName": "Farm NICE_ANTENNA",
         "Region": [
-            "Lost Ruins - Enemy - Malvader"
+           "Lost Ruins - Malvader"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2222,7 +2222,7 @@
         "Item": "FARM_CAT_GLOVES",
         "LocationName": "Farm CAT_GLOVES",
         "Region": [
-            "Lost Ruins - Enemy - Boxer Cat"
+           "Lost Ruins - Boxer Cat"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2233,7 +2233,7 @@
         "Item": "FARM_PRONGED_MAGIC_DAMP",
         "LocationName": "Farm PRONGED_MAGIC_DAMP",
         "Region": [
-            "Lost Ruins - Enemy - Add Enemies - Antares"
+           "Lost Ruins - Add Enemies - Antares"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2244,7 +2244,7 @@
         "Item": "FARM_OLD_DRAGON_BALL",
         "LocationName": "Farm OLD_DRAGON_BALL",
         "Region": [
-            "Lost Ruins - Enemy - Add Enemies - Ruins Dragon"
+           "Lost Ruins - Add Enemies - Ruins Dragon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2255,7 +2255,7 @@
         "Item": "FARM_BOMB_BEARDS",
         "LocationName": "Farm BOMB_BEARDS",
         "Region": [
-            "Hellfire Hollow - Enemy - Bushidama"
+           "Hellfire Hollow - Bushidama"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2266,7 +2266,7 @@
         "Item": "FARM_RARE_PLATE",
         "LocationName": "Farm RARE_PLATE",
         "Region": [
-            "Hellfire Hollow - Enemy - Add Enemies - Opportune"
+           "Hellfire Hollow - Add Enemies - Opportune"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2277,7 +2277,7 @@
         "Item": "FARM_GOD_SOUL",
         "LocationName": "Farm GOD_SOUL",
         "Region": [
-            "Sublie Road - Enemy - Add Enemies - Yayozu Hinokami"
+           "Sublie Road - Add Enemies - Yayozu Hinokami"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2288,7 +2288,7 @@
         "Item": "FARM_MAGIC_SHELL",
         "LocationName": "Farm MAGIC_SHELL",
         "Region": [
-            "Sublie Road - Enemy - Add Enemies - Dominance Machine"
+           "Sublie Road - Add Enemies - Dominance Machine"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2299,7 +2299,7 @@
         "Item": "FARM_OLD_DRAGON_ORB",
         "LocationName": "Farm OLD_DRAGON_ORB",
         "Region": [
-            "Trinity Marsh - Enemy - Royal Dragon"
+           "Trinity Marsh - Royal Dragon"
         ],
         "Requirement": [],
         "LocationID": 0,
@@ -2310,7 +2310,7 @@
         "Item": "FARM_FANCY_JELLY",
         "LocationName": "Farm FANCY_JELLY",
         "Region": [
-            "Trinity Marsh - Enemy - Add Enemies - Unplanned Dogoo"
+           "Trinity Marsh - Add Enemies - Unplanned Dogoo"
         ],
         "Requirement": [],
         "LocationID": 0,
