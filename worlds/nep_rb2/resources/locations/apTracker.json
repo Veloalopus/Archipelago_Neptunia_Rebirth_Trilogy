@@ -66,7 +66,11 @@
         "Region": [
             "Arfoire's Factory"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 40"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -77,7 +81,11 @@
         "Region": [
             "Atari Marsh Depths"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 20"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -88,7 +96,11 @@
         "Region": [
             "Atari Marsh"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 20"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -121,7 +133,11 @@
         "Region": [
             "Gamindustri Graveyard"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 30"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -132,7 +148,11 @@
         "Region": [
             "Graveyard Depths"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 50"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -143,7 +163,11 @@
         "Region": [
             "Gapain Field"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 20"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -154,7 +178,11 @@
         "Region": [
             "Hellfire Hollow"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 70"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -165,7 +193,11 @@
         "Region": [
             "Icicle Pathway"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 60"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -176,7 +208,11 @@
         "Region": [
             "Infinite Corridor"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 60"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -187,7 +223,11 @@
         "Region": [
             "Iris Field"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 30"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -198,7 +238,11 @@
         "Region": [
             "Junk Box"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 60"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -209,7 +253,11 @@
         "Region": [
             "LAN Castle Depths"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 30"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -220,7 +268,11 @@
         "Region": [
             "LAN Castle"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 30"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -231,7 +283,11 @@
         "Region": [
             "LAN Castle - Underground"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 30"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -242,7 +298,11 @@
         "Region": [
             "Lost Ruins"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 70"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -253,7 +313,11 @@
         "Region": [
             "Lowee Global Expo - East"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 10"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -264,7 +328,11 @@
         "Region": [
             "Lowee Global Expo - West"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 10"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -286,7 +354,11 @@
         "Region": [
             "Panan Jungle"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 70"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -297,7 +369,11 @@
         "Region": [
             "Powerlevel Island"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 20"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -330,7 +406,11 @@
         "Region": [
             "Severed Dimension Depths"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 20"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -341,7 +421,11 @@
         "Region": [
             "Severed Dimension"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 20"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -352,7 +436,11 @@
         "Region": [
             "Sublie Road"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 60"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -363,7 +451,11 @@
         "Region": [
             "Trinity Marsh"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 70"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -374,7 +466,11 @@
         "Region": [
             "Underverse Depths"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 20"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -385,7 +481,11 @@
         "Region": [
             "Underverse"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 20"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -418,7 +518,11 @@
         "Region": [
             "World Labyrinth - 1st Floor"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 10"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
@@ -429,7 +533,11 @@
         "Region": [
             "World Labyrinth - 2nd Floor"
         ],
-        "Requirement": [],
+        "Requirement": [
+            {
+                "Method": "Level 10"
+            }
+        ],
         "LocationID": 0,
         "Type": "Tracker",
         "DLC": 0
